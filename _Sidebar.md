@@ -1,0 +1,16 @@
+**[Player guide](Home)**
+
+- [Install and uninstall](Install-and-uninstall)
+- [The menus](The-menus)
+- [Challenge mode](Challenge-mode)
+- [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost)
+- [The HUD and the HUD editor](The-HUD-and-the-HUD-editor)
+- [Practice mode](Practice-mode)
+- [Binds](Binds)
+- [Settings](Settings)
+- [Fullgame](Fullgame)
+- [Coop](Coop)
+- [Demos and the demo viewer](Demos-and-the-demo-viewer)
+- [Mods and modpacks](Mods-and-modpacks)
+- [What counts as a legal run](What-counts-as-a-legal-run)
+- [Troubleshooting](Troubleshooting)
