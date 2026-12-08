@@ -7,7 +7,7 @@ client: its status and its log.
 
 This is the one place the guide asks you to use the console.
 
-1. Open the console with the key you set for **Console** (*Settings > Binds > Game*).
+1. Open the console with the key you set for **Console** (*Settings > Controls > Game*).
 2. Type `p2sr_status` and press Enter.
 3. Select the lines it prints (or press Ctrl A) and press Ctrl C, or use the **Copy** button.
    Paste them into your report.

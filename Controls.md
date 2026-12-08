@@ -1,6 +1,14 @@
-![The Binds page](images/guide-binds.png)
+![The Controls page](images/guide-controls.png)
 
-*Settings > Binds* is the one page for every gameplay key, the client's actions included.
+*Settings > Controls* is the one page for the mouse and every gameplay key, the client's actions
+included. It is one list: **Mouse** first, then the key sections below, then **Setting binds**.
+
+## The mouse
+
+Section **Mouse**: **Mouse sensitivity** (how far the view turns for each count of the mouse, 0.01
+to 20), **Invert mouse** (moving the mouse forward looks down) and **Raw input** (reads the mouse
+directly, without the system's acceleration). Each has **Reset**, and **Mouse sensitivity** has
+**Key & conditions…** like the other numbers ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)).
 
 ## How the keys are saved
 
@@ -24,9 +32,9 @@ Each action lists the keys it has. An action can have several.
 - **Reset** puts an action back on the game's own keys (W for **Move forward**, Ctrl for **Duck**).
   It shows only while the keys differ. The client's actions and **Team chat** have no keys by
   default, so they have no **Reset**: **Clear** does that.
-- **Restore default binds** at the top does **Reset** for every action that has default keys. Keys
-  of the client's actions (**Restart**, the practice keys) and **Setting binds** stay. It can be
-  undone too.
+- **Restore defaults** at the top does **Reset** for every row of the page that has a default: the
+  three mouse rows and every action that has default keys. Keys of the client's actions
+  (**Restart**, the practice keys) and **Setting binds** stay. It can be undone too.
 - A row shows more than four keys as "+N".
 - One key can do several things. Adding a key that is in use keeps what it did, and a line under
   the row says what else it does ("W also does Remote view"), commands the page doesn't know
@@ -38,10 +46,10 @@ The search box at the top finds an action by name, and every other setting too. 
 list of all the groups below: click a section on the left to scroll to it, and the highlight
 follows as you scroll.
 
-The keyboard works as on the rest of Settings ([Settings](Settings#keys-reset-and-undo-on-video-audio-controls-and-binds)):
-Up and Down move between actions, Enter waits for a key to add, Delete clears the action, Page Up
+The keyboard works as on the rest of Settings ([Settings](Settings#keys-reset-and-undo-on-video-audio-and-controls)):
+Up and Down move between rows, Enter waits for a key to add, Delete clears the action, Page Up
 and Page Down scroll to the previous or next section, and Ctrl+Z undoes a Clear, a Reset or Restore
-default binds.
+defaults.
 
 ## The actions
 
@@ -56,9 +64,17 @@ default binds.
 | **Coop** | **Ping**, **Gestures**, **Remote view** (your partner's view), **Voice chat**, **Chat**, **Team chat** |
 | **Game** | **Quick save**, **Quick load**, **Pause**, **Screenshot**, **Console** (opens and closes the console, the client's own while its console is on) |
 
-Keys you gave to Settings rows are listed under **Setting binds**. You can clear them there or from
-the row's own menu ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)). A row goes away
-when its last key is cleared. A number's key is named by its values: "Console height: 40 / 60"
+## Setting binds
+
+![A new setting bind waiting for its key](images/guide-controls-setting-bind.png)
+
+**Setting binds**, the last section, lists the keys you gave to settings: a switch's **Toggle**,
+**On while held** or **Off while held**, and a number's two values. It is always in the list on the
+left; while it has none it says how to add one. When you pick a bind in a setting's key menu, or
+**Choose a key** in a number's **Key & conditions…** bar, Controls scrolls down to the new row,
+which waits for the key and stays in view until you press one or cancel. You can clear these keys
+there or from the row's own menu ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)). A row
+goes away when its last key is cleared. A number's key is named by its values: "Console height: 40 / 60"
 toggles between them, "Console height: 60 while held, else 40" holds one of them while the key
 is down.
 
@@ -72,8 +88,3 @@ and the old setting is cleared. The key then works as it did before.
 
 Earlier builds bound **Quick save** and **Quick load** to commands the game doesn't have. Those keys
 get the right command the first time a level starts; whatever else they do stays.
-
-## The other pages next to it
-
-*Settings > Controls* has only the mouse: **Mouse sensitivity**, **Invert mouse** and **Raw
-input**. See [Settings](Settings).

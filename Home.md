@@ -23,7 +23,7 @@ exception is sending a bug report, which asks you to copy the output of `p2sr_st
 | [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost) | What the timer measures and what it compares against |
 | [The HUD and the HUD editor](The-HUD-and-the-HUD-editor) | The on-screen elements and how to move them |
 | [Practice mode](Practice-mode) | Savestates, bookmarks, noclip, timescale, segment loops, trigger view and editor |
-| [Binds](Binds) | Every key page, and how the keys are saved |
+| [Controls](Controls) | The mouse and every key, and how the keys are saved |
 | [Settings](Settings) | Every Settings page and section, row by row |
 | [Fullgame](Fullgame) | Categories, the Vault and Container Ride saves, chapter and course runs |
 | [Coop](Coop) | The lobby, picking a chamber, resetting coop progress |

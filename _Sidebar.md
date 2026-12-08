@@ -6,7 +6,7 @@
 - [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost)
 - [The HUD and the HUD editor](The-HUD-and-the-HUD-editor)
 - [Practice mode](Practice-mode)
-- [Binds](Binds)
+- [Controls](Controls)
 - [Settings](Settings)
 - [Fullgame](Fullgame)
 - [Coop](Coop)

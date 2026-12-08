@@ -93,7 +93,7 @@ keys while you are in the panel.
 ## Playing a chamber
 
 The timer starts and stops by itself, from the game's ticks. Press your **Restart** key
-(Binds > Run; R by default) for an instant new attempt, or use **Restart chamber** in the
+(Controls > Run; R by default) for an instant new attempt, or use **Restart chamber** in the
 [pause menu](The-menus#pause-menu). Every attempt records a demo while **Auto demos** is on; your
 PBs are kept forever.
 

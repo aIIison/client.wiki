@@ -128,7 +128,7 @@ keys still work, and **H** brings everything back. So does the end of the demo.
 
 To keep the HUD but hide the playback bar, press **C** (or **Hide bar**). **C** brings the bar
 back; **H** still hides everything, and brings back the HUD without the bar. Both are also on the
-Binds page under **Demos**, for a key of your own.
+Controls page under **Demos**, for a key of your own.
 
 After either, a small **Show the bar** (or **Show the demo UI**) button at the bottom says which
 key brings it back. It fades out after a few seconds and comes back when you move the mouse; click

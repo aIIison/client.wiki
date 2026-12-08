@@ -63,10 +63,10 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
 
 ## The tools
 
-Each tool is a key. Set the keys on the [Binds page](Binds) under **Practice**. The tools
+Each tool is a key. Set the keys on the [Controls page](Controls) under **Practice**. The tools
 switch on and off in *Settings > Practice > Practice tools* and work only in Practice mode.
 
-| Tool | Binds row | What it does |
+| Tool | Controls row | What it does |
 |---|---|---|
 | Bookmarks | **Save bookmark**, **Load bookmark** | Saves your position, and takes you back to it. The **Bookmark slot** setting (1 to 9) picks which of nine |
 | Savestates | **Save savestate**, **Load savestate** | Saves the game, and loads it on the map it was saved on. The **Savestate slot** setting (1 to 9) picks which |
@@ -105,7 +105,7 @@ every other trigger of the map in grey. (Linux draws zones only, for now.)
 
 **Trigger editor** opens with **Edit triggers** in the [pause menu](The-menus#pause-menu) or on the
 Practice screen, with **Edit** on the [Triggers page](Settings#triggers-page) (*Settings >
-Triggers*, for the map you are playing), or with the **Trigger editor** key (Binds > Triggers, F7
+Triggers*, for the map you are playing), or with the **Trigger editor** key (Controls > Triggers, F7
 by default). The game shows beside the panel:
 
 ![The trigger editor](images/guide-trigger-editor.png)

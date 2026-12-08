@@ -7,14 +7,14 @@ button at the top right leaves; **Esc** does the same.
 
 The left side lists the pages, in this order: **Timer & splits**, **Practice**, **HUD & crosshair**,
 **Demos & boards**, **Performance**, **General**, **Mod settings** (while a mod has settings),
-**Video**, **Audio**, **Controls**, **Binds**, **Mods**, **Modpacks**, **Triggers** and **About**.
+**Video**, **Audio**, **Controls**, **Mods**, **Modpacks**, **Triggers** and **About**.
 Every page with sections (the client's own pages from **Timer & splits** to **Mod settings**, and
-**Video**, **Audio**, **Controls**, **Binds**, **Modpacks** and **Triggers**) is one list of all its
+**Video**, **Audio**, **Controls**, **Modpacks** and **Triggers**) is one list of all its
 sections, with a heading over each, and its sections are listed under the open page. Click a
 section to scroll the list to it. As you scroll, the section you are reading stays highlighted.
 
 - **Search all settings** at the top of the page finds rows on every page: the client's own
-  sections and mods, **Video**, **Audio**, **Controls** and **Binds**. It looks at a row's name,
+  sections and mods, **Video**, **Audio** and **Controls**. It looks at a row's name,
   its description and its section, and every word you type has to appear somewhere ("hud scale"
   and "scale hud" find the same row). Pages without rows of their own, like **Triggers**, are
   found by their name. Matches are grouped by page, then by section; "No settings match your
@@ -27,7 +27,7 @@ section to scroll the list to it. As you scroll, the section you are reading sta
   **Page Up** and **Page Down**) for ten steps at once, **Alt** for a tenth of one. The HUD layout
   editor's numbers work the same way.
 - **Ctrl+F** jumps to the search box, here and on every other screen that has one. The search box
-  on **Video**, **Audio**, **Controls** and **Binds** is the same one.
+  on **Video**, **Audio** and **Controls** is the same one.
 - A switch toggles with a click. A number has **-** and **+** buttons and can also be typed:
   press Enter or leave the field to apply it. A choice opens a dropdown.
 - A grey row is locked. Its note, which stays readable, says why: "Practice mode only: switch with Run / Practice in the
@@ -102,7 +102,8 @@ key button. A number key you made with an earlier build keeps working as **Toggl
 The menu opens above its button when there isn't room for it below, so a row at the bottom of a
 page shows all of it.
 
-Picking one opens [Binds](Binds) at **Setting binds**, already waiting for the key. Those keys
+Picking one opens [Controls](Controls) and scrolls it down to the new row under **Setting binds**,
+already waiting for the key. Those keys
 are listed there with every other key, so you can change or clear them later. A bound row's menu
 shows its keys too, with a **Remove** entry for each one and **Remove all binds** when there are
 several. A held key wins over
@@ -334,11 +335,11 @@ A mod can add its own settings. They are on this page, under the mod's name, and
 only while a mod has settings. Rows the client only uses to remember things for itself (your last
 chamber, your last practice map) are not listed.
 
-## Keys, Reset and undo on Video, Audio, Controls and Binds
+## Keys, Reset and undo on Video, Audio and Controls
 
 These pages use the keys of [By keyboard](#by-keyboard), the hints under the list name them: **Up**
 and **Down** go through the whole page, and **Page Up** and **Page Down** scroll from section to
-section. Two differ: **Delete** on [Binds](Binds) clears the action's keys, and **Shift+Enter** on a number opens
+section. Two differ: **Delete** on a key row of [Controls](Controls) clears the action's keys, and **Shift+Enter** on a number opens
 its **Key & conditions…** bar. **Ctrl+Z** undoes the last Clear, Reset of an action's keys or
 Restore defaults.
 
@@ -403,16 +404,8 @@ same ones:
 | A message that something worked, or failed | `ui/beepclear.wav`, `ui/menu_invalid.wav` |
 
 ## Controls
-Section **Mouse**.
-
-| Row | What it does |
-|---|---|
-| **Mouse sensitivity** | How far the view turns for each count of the mouse (0.01 to 20) |
-| **Invert mouse** | Moving the mouse forward looks down |
-| **Raw input** | Reads the mouse directly, without the system's acceleration |
-
-## Binds
-Every gameplay key. Described on its own page: [Binds](Binds).
+The mouse (**Mouse sensitivity**, **Invert mouse**, **Raw input**), then every gameplay key, then
+**Setting binds**. Described on its own page: [Controls](Controls).
 
 ## Mods
 The mods page: [Mods and modpacks](Mods-and-modpacks).
