@@ -21,7 +21,7 @@ makes those times differ from the stock game's.
 The **Selected category** card shows your **Personal best**, **Sum of best** and **Attempts**.
 
 **Stats** opens the category's attempt stats in place of the cards: **Attempts**, **Finished**,
-**Finish rate**, the **Average** of your last 64 finished runs (at most), your **Best time** and
+**Finish rate**, the **Median** of your last 64 finished runs (at most), your **Best time** and
 **Where attempts end**: your reset runs by the chapter split they were heading for, with the one
 you reset in most highlighted.
 They follow the category you pick. **Close** (Esc) goes back to the cards. A chapter's stats are

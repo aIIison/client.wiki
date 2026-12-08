@@ -29,7 +29,8 @@ bests and **Completed** counts the chambers you have finished. Type in **Search 
 a chamber across every chapter.
 
 The times of a chapter show together once the boards have answered, and stay as they are while you
-look at them. A newer answer shows the next time you open the chapter.
+look at them. Until then a dash stands in for each time and the panel says "Loading the board…". A
+newer answer shows the next time you open the chapter.
 
 **The panel on the right** shows the selected chamber. Its four tabs are:
 
@@ -38,11 +39,13 @@ look at them. A newer answer shows the next time you open the chapter.
   you reset in most.
 - **PB history**: your personal bests, newest first, from the boards and from this client.
 - **Stats**: every attempt this client has kept of the chamber. **Attempts**, **Finished** and
-  **Finish rate** count run and practice attempts alike. **Average** is the average of your last
+  **Finish rate** count run and practice attempts alike. **Median** is the median of your last
   64 finished runs (at most) and **Best time** your best finished run, both from Run mode only.
   **Where attempts end** shows each reset attempt by the split it was heading for, with a bar,
-  the count and its share; the segment you reset in most is highlighted.
-- **Board**: the chamber's leaderboard, with your place. Each row has **Compare** (make this run
+  the count and its share; the segment you reset in most is highlighted. A chamber without splits
+  has no such list.
+- **Board**: the chamber's leaderboard. On this tab and on **Stats** your PB, the world record,
+  your gap and your rank sit on one line at the top, so more of the board fits. Each row has **Compare** (make this run
   what your splits compare against, see [Timer, splits, comparisons and the
   ghost](Timer,-splits,-comparisons-and-the-ghost)), **Watch** (play its demo, see [Demos](Demos-and-the-demo-viewer)) and **Video**
   (opens its page in your browser). A coop run shows both players, Atlas in blue above P-body in
@@ -56,15 +59,14 @@ look at them. A newer answer shows the next time you open the chapter.
  A download shows its progress with a **Cancel** button. The
   tab only appears when the boards know the chamber.
 
-Below the **Your runs** and **PB history** tabs are four rows you can change without leaving the
-page:
+Under every tab, just above **Play**, are the run settings, always in view:
 
-| Row | What it does |
+| Setting | What it does |
 |---|---|
+| **Compare against** | What your splits are measured against. **vs PB** and **vs WR** switch in one click; the list next to them has every choice |
 | **Ghost** | Race the run your splits compare against |
 | **Auto-restart when behind** | Restarts once you fall behind PB pace |
 | **Record demo** | Saves every attempt, keeps PBs forever |
-| **Compare against** | What your splits are measured against |
 
 They are the same switches as *Settings > Client* ("Ghost", "Restart behind PB pace", "Auto demos",
 "Compare against").
@@ -73,13 +75,20 @@ They are the same switches as *Settings > Client* ("Ghost", "Restart behind PB p
 
 - **Play** (Enter) starts the chamber in the current mode. For a coop chamber it opens the
   [coop lobby](Coop) to invite a partner.
-- **Practice** starts the chamber in [Practice mode](Practice-mode).
-- **Watch PB demo** plays your best run's demo: the one on the boards when that run is faster than
+- **Practice** (P) starts the chamber in [Practice mode](Practice-mode).
+- **Watch PB demo** (W) plays your best run's demo: the one on the boards when that run is faster than
   the PB on this computer, which is downloaded first, else the one on this computer. The demo's title
   says which. Offline, you get the one on this computer.
 
-Keys: the up and down arrows pick a chamber, left and right change the chapter, **G** toggles the
-ghost, **B** opens the board, **Esc** goes back.
+Keys: the up and down arrows pick a chamber, left and right change the chapter, **1** to **4**
+switch the panel's tabs, **B** opens the board, **G** toggles the ghost, **C** switches between
+vs PB and vs WR, **Ctrl+F** jumps to the search box and **Esc** goes back.
+
+**Tab** walks through the panel: the board's rows (on the Board tab), then **Compare against** and
+the three switches; **Shift+Tab** goes back. The one you are on has a blue outline. Up and down move
+between them, left and right change it (the comparison, a switch, or which button of a board row),
+Enter or Space selects, and Esc leaves the panel. The hints at the bottom of the screen show these
+keys while you are in the panel.
 
 ## Playing a chamber
 
