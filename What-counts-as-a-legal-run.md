@@ -16,7 +16,13 @@ control.
 
 ## The run badge
 
-The badge sits at the top right of the menus and in the HUD's **Status chips**. It reads:
+The badge sits at the top right of the menus and in the HUD's **Status chips**. In the menus its
+colour tells the level at a glance: blue with a check mark when the run is legal, amber when
+something isn't verified, orange when the run isn't legal, and grey in Practice mode.
+
+![The run badge: legal, unverified, not legal and Practice](images/run-badge-levels.png)
+
+It reads:
 
 | Badge | Meaning |
 |---|---|
