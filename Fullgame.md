@@ -1,6 +1,6 @@
-![The Fullgame screen](images/guide-fullgame.png)
+![The Full game screen](images/guide-fullgame.png)
 
-The **Fullgame** screen (main menu) times full game, chapter and course runs. It splits on map
+The **Full game** screen (main menu) times full game, chapter and course runs. It splits on map
 changes and removes load time, so your time is the game's own: the time its demos hold.
 
 ## Choosing a category
@@ -20,7 +20,7 @@ makes those times differ from the stock game's.
 
 The **Selected category** card shows your **Personal best**, **Sum of best** and **Attempts**.
 
-**Stats** opens the category's attempt stats in place of the cards: **Attempts**, **Finished**,
+**Stats** (S) opens the category's attempt stats in place of the cards: **Attempts**, **Finished**,
 **Finish rate**, the **Median** of your last 64 finished runs (at most), your **Best time** and
 **Where attempts end**: your reset runs by the chapter split they were heading for, with the one
 you reset in most highlighted.
@@ -30,11 +30,13 @@ those of the setups it starts with now, like its PB.
 ## Starting a run
 
 **Play** (Enter) starts the category in the current mode, and **Practice** (P) in Practice mode.
-**Continue** (C) loads the game's newest save in the current mode.
+**Continue** (C) loads the game's newest save in the current mode. The line under it names that
+save ("Quicksave", "Autosave" or the save's file name) and how old it is.
 
 ### The start, and the bundled saves
 
-For **Single Player** full game and chapter 1, the **Start** switch picks how the run begins:
+For **Single Player** full game and chapter 1, the **Start** switch picks how the run begins (Tab
+goes to the next start the client has):
 
 | Start | What it is |
 |---|---|
