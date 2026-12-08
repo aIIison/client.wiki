@@ -19,16 +19,27 @@ Each action lists the keys it has. An action can have several.
 - **Add key**: click it, then press a key, a mouse button or the mouse wheel. The button says
   **Press a key** while it waits, and Esc cancels.
 - The small **x** on a key removes just that key.
-- **Clear** removes all of the action's keys. A row with none says **Not bound**.
+- **Clear** removes all of the action's keys. A row with none says **Not bound**. A bar at the top
+  then says what was cleared, with **Undo**, for a few seconds.
+- **Reset** puts an action back on the game's own keys (W for **Move forward**, Ctrl for **Duck**).
+  It shows only while the keys differ. The client's actions and **Team chat** have no keys by
+  default, so they have no **Reset**: **Clear** does that.
+- **Restore default binds** at the top does **Reset** for every action that has default keys. Keys
+  of the client's actions (**Restart**, the practice keys) and **Setting binds** stay. It can be
+  undone too.
 - A row shows more than four keys as "+N".
-- One key can do several things. Adding a key that is in use keeps what it did, and an **Also** line
-  under the row lists the rest ("W: Remote view"), commands the page doesn't know included. The
-  **x** there takes one of them off the key, and **Clear W** empties the key.
+- One key can do several things. Adding a key that is in use keeps what it did, and a line under
+  the row says what else it does ("W also does Remote view"), commands the page doesn't know
+  included. **Unbind there** takes that one off the key.
 - The client lets go of every held action when the key goes up. Without the client the game only
   lets go of the first one.
 
 The search box at the top finds an action by name, and every other setting too. The sections
 on the left jump between the groups below.
+
+The keyboard works as on the rest of Settings ([Settings](Settings#keys-reset-and-undo-on-video-audio-controls-and-binds)):
+Up and Down move between actions, Enter waits for a key to add, Delete clears the action, Page Up
+and Page Down change the section, and Ctrl+Z undoes a Clear, a Reset or Restore default binds.
 
 ## The actions
 

@@ -80,7 +80,7 @@ only the mode is known, so the colour and player ticks wait for the level to loa
 
 A number row has one bind instead, **Switch between two values**: type the two values, then press
 the key. Each press changes the row to the other value, and it stays there. The number rows on the
-game option pages, such as the field of view, have it too, as a **Bind** button.
+game option pages, such as the field of view, have it too, as a **Key & conditions…** button.
 
 Picking one opens [Binds](Binds) at **Setting binds**, already waiting for the key. Those keys
 are listed there with every other key, so you can change or clear them later. A bound row's menu
@@ -271,6 +271,24 @@ switches every fix below off or back on at once, for comparing the game with and
 
 A fix whose place in the game the client couldn't find stays off, and its row says "Unavailable:"
 and why. Each row's description in the game says what it does in plain words.
+
+## Keys, Reset and undo on Video, Audio, Controls and Binds
+
+These pages use the keys of [By keyboard](#by-keyboard), the hints under the list name them. Two
+differ: **Delete** on [Binds](Binds) clears the action's keys, and **Shift+Enter** on a number opens
+its **Key & conditions…** bar. **Ctrl+Z** undoes the last Clear, Reset of an action's keys or
+Restore defaults.
+
+- **Reset** on a row puts it back to the game's default (the client's for **Portal visibility
+  optimization** and **Screenshots with saves**: off), and shows only while the value differs.
+  **Resolution**, **Display mode**, **Vertical sync**, the detail rows, **Anti-aliasing**,
+  **Anisotropic filtering** and **Motion blur** have none: the game picks those for your computer.
+- **Restore defaults** at the top resets every row of the page that has a default. A bar then says
+  what changed, with **Undo**, for a few seconds.
+- A number row shows its range under its description ("0% to 100%").
+- A new **Resolution** or **Display mode** asks "Keep this display mode? It goes back in 10 s."
+  **Keep** (or Enter) keeps it. **Revert** (or Esc), leaving the page, or letting the time run out
+  goes back to the mode you had, so a mode your screen can't show puts itself right.
 
 ## Video
 Sections **Display**, **Quality** and **Field of view**. These are the game's own options.
