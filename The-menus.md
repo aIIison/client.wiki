@@ -83,6 +83,8 @@ courses when you are in coop) as tabs, a table with **Chamber**, **PB** and **At
 **Load chamber** button (Enter). **Back** returns to the pause menu. You stay in your current
 session, so coop partners can change chamber together without a new invite.
 
+The chamber panel on the right takes the same keys as in [Challenge mode](Challenge-mode): up and down pick a chamber, left and right change the chapter, **1** to **4** switch the panel's tabs, **B** opens the board, **G** toggles the ghost, **C** switches between vs PB and vs WR, **Tab** walks through the board's rows and the run settings, and **Esc** leaves the panel, then goes back. The hints at the bottom show them.
+
 In coop only the host chooses. For a guest, and while a demo plays, the entry is greyed out and its
 second line says why. See [Coop](Coop).
 
