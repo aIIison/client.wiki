@@ -1,5 +1,7 @@
-Open **Settings** from the main menu, or from the pause menu (F1 works on both). **Esc** goes back
-and the **Close** button leaves.
+Open **Settings** from the main menu, or from the pause menu (F1 works on both). The **Close**
+button at the top right leaves; **Esc** does the same.
+
+![Settings, Timer section](images/settings-keyboard.png)
 
 ## How the screen works
 
@@ -24,17 +26,35 @@ it. Pick one to show it.
   on **Video**, **Audio**, **Controls** and **Binds** is the same one.
 - A switch toggles with a click. A number has **-** and **+** buttons and can also be typed:
   press Enter or leave the field to apply it. A choice opens a dropdown.
-- **Reset** on a row puts that setting back to its default.
-- A grey row is locked. Its note says why: "Practice mode only: switch with Run / Practice in the
+- A grey row is locked. Its note, which stays readable, says why: "Practice mode only: switch with Run / Practice in the
   pause menu", or "Unavailable: ..." with the reason the feature couldn't start in this game
   session. A row marked "Not approved for runs yet: while it's on, the run badge says so" works,
   but the run badge will say so while it is on ([What counts as a legal run](What-counts-as-a-legal-run)).
+- **Reset** shows only on a row whose value isn't its default, and puts it back. Each section
+  heading has **Reset section**, which shows when any row under it was changed and puts all of
+  them back at once (locked rows stay as they are).
 - Changes are saved at once.
+
+### By keyboard
+
+The whole list works without the mouse. The keys are listed under the list:
+
+| Key | What it does |
+|---|---|
+| **Up**, **Down** (**Home**, **End**) | Move between rows. The row you are on has a blue outline and scrolls into view. The first press shows where you are |
+| **Left**, **Right** | Change the value: a switch goes off or on, a number steps down or up (hold **Shift** for ten steps), a choice moves to the previous or next entry |
+| **Enter** or **Space** | Switch a toggle, open a choice's list, or wait for a key on a key row |
+| **Delete** | Reset the row |
+| **Shift+Enter** | Open the row's **Key & conditions…** menu |
+| **Page Up**, **Page Down** | The previous or next section; after the last one, the next page |
+| **Esc** | Clear the search, or leave Settings |
+
+A click on a row moves the keyboard there too, without the outline.
 
 ### A row's menu: where it acts, and its keys
 
-Right-click a row, or use the arrow button at its right end, for its menu. Keyboard and controller
-reach the same button: move to it and press Enter. In the open menu, Up and Down move, Enter or
+Right-click a row, or use its **Key & conditions…** button, for its menu (**Shift+Enter** on the
+keyboard). The menu's first line says what it is for. In the open menu, Up and Down move, Enter or
 Space picks, and Esc closes it.
 
 **Only in** limits where the row acts. There are three groups, and you can tick any mix:
@@ -125,7 +145,10 @@ These work in Practice mode only. See [Practice mode](Practice-mode).
 | **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
 | **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
 
-### Triggers
+### Trigger tools
+These are the switches for split triggers. The trigger sets themselves are on the
+[Triggers page](Settings#triggers-page).
+
 | Row | What it does |
 |---|---|
 | **Split triggers** | Splits chambers with the community's custom split triggers |
@@ -246,8 +269,8 @@ switches every fix below off or back on at once, for comparing the game with and
 | **Uncapped frame rate during loads** | Lifts the frame cap while a level loads and puts your value back afterwards |
 | **Newer DXVK** | Renders through DXVK 3.0.2, the tested build that comes with the client, instead of the game's older one. Takes effect at the next start. The game's own file stays as it is. Windows only for now |
 
-A fix whose place in the game the client couldn't find stays off, and its row says "Unavailable"
-and why.
+A fix whose place in the game the client couldn't find stays off, and its row says "Unavailable:"
+and why. Each row's description in the game says what it does in plain words.
 
 ## Video
 Sections **Display**, **Quality** and **Field of view**. These are the game's own options.

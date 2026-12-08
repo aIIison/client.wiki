@@ -17,7 +17,7 @@ A split is a named point inside a chamber, like "Entry" or "Button". The client 
 the community's split triggers for that map (and from your own, if you made some, see
 [Practice mode](Practice-mode#trigger-view-and-trigger-editor)). While you play, each split shows
 its time and how far ahead or behind the comparison you are at that point. The base sets update
-once a day unless you turn that off (*Settings > Client > Triggers > Update the community trigger
+once a day unless you turn that off (*Settings > Client > Trigger tools > Update the community trigger
 sets*). The switch for splitting at all is *Split triggers* in the same section.
 
 Like in LiveSplit, the splits also show:
