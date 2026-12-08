@@ -38,7 +38,12 @@ online the first time.
   partner's robot plays without one and says so; the next one has a partner again. Going back to
   the menu, loading a single-player map, switching to Run mode or starting a map without a partner
   ends it.
-- **Recorded partner's robot** picks which robot it plays (Orange by default); you play the other.
+- **You play** picks your robot: Blue (Atlas, the default) or Orange (P-body). The partner plays
+  the other one, from the demo of the runner who played it in the run. Playing Orange, you take
+  the orange robot's spawn and its buttons, and the ghost races the orange runner.
+- When you play Blue, the game's coop scoreboard (held on the game's scoreboard key, Tab by
+  default) lists the orange partner under its runner's name. Playing Orange, the blue partner keeps
+  your Steam name there, as it does in any Solo Co-op game.
 
 ## The tools
 
