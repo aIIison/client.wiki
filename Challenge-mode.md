@@ -106,18 +106,24 @@ If **Restart behind PB pace** is on, the client restarts for you once you are be
 
 The client's own run-finished panel replaces the game's scoreboard. It shows:
 
-- your **Final time**, with a **New PB** tag when you beat your best, and your **vs PB** gap
-  and **Previous PB**,
-- **Sum of best**, the **World record** and your **Board rank**,
+- at the top right, whether the run was **Saved**, or **Not saved** with the reason and what to
+  change so the next one counts (for example "Turn off sv_cheats"; see
+  [What counts as a legal run](What-counts-as-a-legal-run)), and under it what happens with the
+  boards, for example "The game submits it to the boards" or "Not submitted to the boards". The
+  client holds back the game's own submission for a run that doesn't count,
+- your **Final time**, with a **New PB** tag when you beat your best, your **Gap to PB** and your
+  **PB**. After a new PB it reads **Previous PB**, the one you just beat,
+- **Sum of best**, the **World record**, your **Gap to WR** and your **Board rank**,
 - each split with its time and possible time save; one where you beat your best segment (a gold)
   lights up as the panel opens,
-- **Golds**, the splits where you beat your best segment,
-- whether the run was **Saved**, or **Not saved** with the reason (for example you were in
-  Practice mode, see [What counts as a legal run](What-counts-as-a-legal-run)),
-- what happens with the boards, for example "The game submits it to the boards" or "Not submitted
-  to the boards". The client holds back the game's own submission for a run that doesn't count.
+- **Golds**: how many new golds the run set, then how many splits it had.
 
-Buttons: **Restart** (R), **Next chamber** (N), **Back to chamber list** (B), **Watch demo** (W).
-Left and right choose, Enter selects, Esc closes.
+For a run that isn't saved, the gaps and the rank are greyed out: they show how the run went, but
+nothing changes.
 
-In coop, a guest sees "Your host's time", since the host's game times the chamber.
+Buttons: **Restart** (R), **Next** with the next chamber's name, for example **Next: Smooth Jazz**
+(N), **Chamber list** (B), **Watch demo** (W). Left and right choose, Enter selects, and Esc closes
+the panel and takes you back to the chamber.
+
+In coop, a guest sees "Your host's time", since the host's game times the chamber, and a line saying
+the host restarts the chamber or picks the next one.

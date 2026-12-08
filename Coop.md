@@ -159,5 +159,5 @@ A checkpoint both players have to reach is one row. Its time is the later of the
 under it says when Blue (Atlas) and Orange (P-body) each got there. The PB, the golds and the sum of
 best count these checkpoints.
 
-A guest's run-finished panel shows "Your host's time", since
-the host's game times the chamber.
+A guest's run-finished panel shows "Your host's time", since the host's game times the chamber,
+and says the host restarts the chamber or picks the next one.
