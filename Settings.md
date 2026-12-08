@@ -231,9 +231,9 @@ folder, where your own pictures go.
 | **Blue portal colour**, **Orange portal colour** | Each side's colour as `#RRGGBB` |
 
 ### Portal gun
-Both rows are off by default and only change how the gun looks to you. **No weapon sway** is
-allowed in runs, as SourceAutoRecord's is. Verifiers haven't approved **No shadows on the portal
-gun** yet, so while it is on the run badge says "fixes not verified".
+Both rows are off by default and only change how the gun looks to you. Both are
+allowed in runs: **No weapon sway** as SourceAutoRecord's is, and **No shadows on the portal gun**
+because it only changes how the gun is lit.
 
 | Row | What it does |
 |---|---|
