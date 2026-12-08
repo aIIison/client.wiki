@@ -56,6 +56,18 @@ Once you are playing, **Select chamber** in the [pause menu](The-menus#pause-men
 chamber without a new invite. In coop only the host can use it; for the guest it is greyed out and
 says so. The host picks, and both of you end up in the new chamber.
 
+### Run or Practice mode
+
+The host's Run or Practice mode is the mode for both of you, when you both play with P2SR. When the
+host switches, your game switches with it. As a guest you can't switch on your own: the switch and
+its bind show "In coop, the host picks Run or Practice mode".
+
+While the host is in Practice, a guest can use **noclip**. The other practice tools (bookmarks,
+savestates, timescale, segment loops) need the server, which runs in the host's game, so a guest
+sees why they're unavailable. When the host goes back to Run, your noclip turns off first.
+
+With a partner who plays without P2SR, each of you keeps your own mode.
+
 ## Resetting coop progress
 
 The speedrun rules ask for a full reset of your coop progress before an online coop run. A

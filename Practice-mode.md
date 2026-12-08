@@ -53,6 +53,9 @@ use the game's own save files instead: slower, and not in challenge mode.
 In Solo Co-op (split screen) a savestate holds both robots, so it works there too. In online coop
 it doesn't: your partner's game keeps going and couldn't follow a load.
 
+In online coop the host's mode is both players' mode, and a guest has noclip only
+([Coop](Coop#run-or-practice-mode)).
+
 There is no setting for this: savestates only work in Practice mode, so they don't affect the run
 badge.
 
