@@ -24,9 +24,12 @@ online the first time.
 
 - The partner presses the same keys it pressed in the run, so it walks, jumps, shoots portals and
   presses buttons by the game's own rules.
-- If it strays from where the run had it (by more than the **Recorded partner pull-back**
-  distance), it's moved back, and a short notice says so. Turn the notice off with **Show partner
-  pull-backs**.
+- If it strays a little from where the run had it, it's steered back smoothly. Further than the
+  **Recorded partner pull-back** distance, or on the wrong side of a portal, it's moved back at
+  once, and a short notice says so. Turn the notice off with **Show partner pull-backs**.
+- Just before it shoots a portal or presses use, it's put exactly where the run had it, so the
+  shot starts from the same spot and the portal lands where the run's did, unless the world has
+  changed (your own portals in the way, for example).
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
 - **Recorded partner's robot** picks which robot it plays (Orange by default); you play the other.

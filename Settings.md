@@ -120,7 +120,7 @@ These work in Practice mode only. See [Practice mode](Practice-mode).
 | **Loop end split** | The split zone that ends a pass of **Loop between splits** |
 | **EHM entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
 | **Recorded partner's robot** | Which robot the recorded partner plays: Orange (P-body, the default) or Blue (Atlas); you play the other |
-| **Recorded partner pull-back** | How far, in units, the recorded partner may stray from its run before it's moved back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
+| **Recorded partner pull-back** | The distance, in units, beyond which the recorded partner moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
 | **Show partner pull-backs** | A short notice when the recorded partner is moved back (on by default) |
 | **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
 
