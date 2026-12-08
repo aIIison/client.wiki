@@ -8,8 +8,9 @@ button at the top right leaves; **Esc** does the same.
 The left side lists the pages, in this order: **Timer & splits**, **Practice**, **HUD & crosshair**,
 **Demos & boards**, **Performance**, **General**, **Mod settings** (while a mod has settings),
 **Video**, **Audio**, **Controls**, **Binds**, **Mods**, **Modpacks**, **Triggers** and **About**.
-The client's own pages, from **Timer & splits** to **Mod settings**, are each one list of their
-sections, with a heading over each, and their sections are listed under the open page. Click a
+Every page with sections (the client's own pages from **Timer & splits** to **Mod settings**, and
+**Video**, **Audio**, **Controls**, **Binds**, **Modpacks** and **Triggers**) is one list of all its
+sections, with a heading over each, and its sections are listed under the open page. Click a
 section to scroll the list to it. As you scroll, the section you are reading stays highlighted.
 
 - **Search all settings** at the top of the page finds rows on every page: the client's own
@@ -50,7 +51,7 @@ The whole list works without the mouse. The keys are listed under the list:
 | **Enter** or **Space** | Switch a toggle, open a choice's list, or wait for a key on a key row |
 | **Delete** | Reset the row |
 | **Shift+Enter** | Open the row's **Key & conditions…** menu |
-| **Page Up**, **Page Down** | The previous or next section; after the last one, the next page |
+| **Page Up**, **Page Down** | Scroll to the previous or next section; past the last one the next page, and before the first one the previous page at its last section |
 | **Esc** | Clear the search, or leave Settings |
 
 A click on a row moves the keyboard there too, without the outline. The Mods and Modpacks pages
@@ -321,8 +322,9 @@ chamber, your last practice map) are not listed.
 
 ## Keys, Reset and undo on Video, Audio, Controls and Binds
 
-These pages use the keys of [By keyboard](#by-keyboard), the hints under the list name them. Two
-differ: **Delete** on [Binds](Binds) clears the action's keys, and **Shift+Enter** on a number opens
+These pages use the keys of [By keyboard](#by-keyboard), the hints under the list name them: **Up**
+and **Down** go through the whole page, and **Page Up** and **Page Down** scroll from section to
+section. Two differ: **Delete** on [Binds](Binds) clears the action's keys, and **Shift+Enter** on a number opens
 its **Key & conditions…** bar. **Ctrl+Z** undoes the last Clear, Reset of an action's keys or
 Restore defaults.
 
@@ -405,8 +407,9 @@ The mods page: [Mods and modpacks](Mods-and-modpacks).
 The modpacks page: [Mods and modpacks](Mods-and-modpacks#modpacks).
 
 ## Triggers page
-The **Triggers** page is the list of split trigger sets, not rows. It has two sections, **Your
-sets** and **Base sets**, each listing maps with their state.
+The **Triggers** page is the list of split trigger sets, not rows. It is one list in two
+sections, **Your sets** first, then **Base sets**, each listing maps with their state. Click a
+section on the left, or press **Page Up** and **Page Down**, to scroll to it.
 
 - **Your sets** are the sets you made or changed in the trigger editor. Each one replaces its
   map's base set, and always wins over it.

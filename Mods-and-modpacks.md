@@ -69,7 +69,8 @@ shows the `modpacks` folder in your file manager, and the page names it if you h
 - Each row has a switch to turn the modpack on or off, and **Up** and **Down** to change its place.
   By keyboard: **Up** and **Down** move between the rows, **Left**, **Right** or **Enter** switch
   one, **Shift+Up** and **Shift+Down** move a modpack in the order, and **Page Up** and **Page
-  Down** go to *How they load* and on to the next page.
+  Down** scroll between *Load order* and *How they load*, which are one list, and on to the pages
+  around.
 - **Apply changes on their own** reloads a modpack a moment after a file in its folder changes,
   as **Reload** does.
 - **Load order**: the first modpack in the list wins where two hold the same file, and every

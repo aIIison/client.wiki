@@ -34,12 +34,14 @@ Each action lists the keys it has. An action can have several.
 - The client lets go of every held action when the key goes up. Without the client the game only
   lets go of the first one.
 
-The search box at the top finds an action by name, and every other setting too. The sections
-on the left jump between the groups below.
+The search box at the top finds an action by name, and every other setting too. The page is one
+list of all the groups below: click a section on the left to scroll to it, and the highlight
+follows as you scroll.
 
 The keyboard works as on the rest of Settings ([Settings](Settings#keys-reset-and-undo-on-video-audio-controls-and-binds)):
 Up and Down move between actions, Enter waits for a key to add, Delete clears the action, Page Up
-and Page Down change the section, and Ctrl+Z undoes a Clear, a Reset or Restore default binds.
+and Page Down scroll to the previous or next section, and Ctrl+Z undoes a Clear, a Reset or Restore
+default binds.
 
 ## The actions
 
