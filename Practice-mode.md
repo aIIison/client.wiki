@@ -101,17 +101,27 @@ The ones your splits are tied to are drawn in the accent blue with their name, a
 zone that lies behind a wall is dimmed with dashed edges. **Show every map trigger** also draws
 every other trigger of the map in grey. (Linux draws zones only, for now.)
 
-**Trigger editor** opens with the **Trigger editor** key (Binds > Triggers, F7 by default). The
-game shows through the left side; the panel on the right has:
+**Trigger editor** opens with **Edit** on the [Triggers page](Settings#triggers-page) (*Settings >
+Triggers*, for the map you are playing), or with the **Trigger editor** key (Binds > Triggers, F7
+by default). The game shows beside the panel:
 
-- **SPLITS, IN ORDER**: the rules, with **Zone where I stand**, **Up**, **Down** and **Remove**.
-  The **Drop a split zone** key (F8 by default) also drops a zone where you stand.
+![The trigger editor](images/guide-trigger-editor.png)
+
+- **Move left** / **Move right** puts the panel on the other side of the screen, and **Collapse**
+  folds it to its title bar (**Expand** opens it again). Zone names under the open panel are
+  dimmed.
+- **SPLITS, IN ORDER**: the rules, with **Zone where I stand**, **Up**, **Down**, **Remove** and
+  **Undo**. The **Drop a split zone** key (F8 by default) also drops a zone where you stand.
+- **Undo** (or Ctrl+Z) takes back your last change: a removed rule, a move, a rename, a new
+  action, a drag or a turn. One drag, or one name typed, is one step.
 - **SELECTED**: the chosen rule's kind (**Start**, **Split** or **Stop**) and **Turn left** and
   **Turn right**. Click a zone, a map trigger or its name in the world to select its rule. Drag a face's handle in the world to resize a zone, or its centre to move it.
+  Below them, a zone's **Centre**, **Size** and **Turn**, or what an input rule fires on.
 - **Inputs**: opens a panel beside the editor. Play the map and the entity inputs that fire show
   there; click one to split on it.
 - **Save and test**, **Hide** (the zones stay drawn), **Stop editing** and **Share**. An
-  **Unsaved** tag shows while you have changes.
+  **Unsaved** tag shows while you have changes. **Stop editing** with unsaved changes asks first:
+  **Save and stop**, **Discard** or **Cancel**.
 
 Switching to Run mode closes the editor, drops what you haven't saved and clears the zones from
 the screen.

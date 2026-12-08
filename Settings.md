@@ -325,10 +325,15 @@ sets** and **Base sets**, each listing maps with their state.
 - **Base sets** are the community's sets from portal2-mtriggers, for every map you haven't made
   your own set for.
 - The set in use now is tagged **Loaded now**.
+- **Edit** opens the [trigger editor](Practice-mode#trigger-view-and-trigger-editor) on that set
+  when its map is the one you are playing (Practice mode); for another map it says to load it
+  first. While you play a map that has no set yet, **Make a set for this map** at the top does the
+  same.
 - **Export for SAR** writes your set in SourceAutoRecord's command syntax. **Revert to base**
-  deletes only your own file for that map.
+  deletes only your own file for that map. It asks first: press **Revert to base** again to do
+  it, or **Cancel**. For a map with no base set it reads **Delete**.
 
-Make a set in game with the [trigger editor](Practice-mode#trigger-view-and-trigger-editor).
+![The Triggers page asking before a revert](images/guide-triggers-page.png)
 
 ## About
 Shows **P2SR Client**'s version and, when a newer release is out, "Version 0.x.y is out." with an
