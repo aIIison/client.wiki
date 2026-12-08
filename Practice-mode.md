@@ -32,6 +32,12 @@ online the first time.
   changed (your own portals in the way, for example).
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
+- It follows you from chamber to chamber: **Next chamber** on the run-finished panel, a chamber
+  picked from the pause menu's chamber list or the game's own move to the next map each bring a
+  partner for the new chamber, from that chamber's own run. A chamber whose run has no demo of the
+  partner's robot plays without one and says so; the next one has a partner again. Going back to
+  the menu, loading a single-player map, switching to Run mode or starting a map without a partner
+  ends it.
 - **Recorded partner's robot** picks which robot it plays (Orange by default); you play the other.
 
 ## The tools
