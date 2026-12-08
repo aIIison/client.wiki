@@ -22,6 +22,17 @@ Solo Co-op in challenge mode, whatever the switch says, and the other robot repl
 chamber's **Board** tab, or the world record. Its demo downloads from the boards, so you need to be
 online the first time.
 
+![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
+
+Above the button, **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the
+same choice as in Settings), the **Run** the partner replays (its runners, and whether it's the
+world record or its place on the board), its **Time**, and how its **Demo** is doing: waiting for
+the board, downloading, ready, no demo of the partner's robot, or couldn't be downloaded. The
+download starts as soon as you pick the map, so the start is quicker.
+
+To practise with another run's partner, open the chamber's **Board** tab in the [chamber
+browser](Challenge-mode) and press **Practice with this partner** on that run's row.
+
 - The partner presses the same keys it pressed in the run, so it walks, jumps, shoots portals and
   presses buttons by the game's own rules.
 - If it strays a little from where the run had it, it's steered back smoothly. Further than the
