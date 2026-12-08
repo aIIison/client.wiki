@@ -224,6 +224,7 @@ your gun has gone missing, the client brings it back as the game itself would, e
 | **Console height** | How far down the screen the client's console reaches, in percent (20 to 90, 40 by default) |
 | **Lines at the top left** | How many recent console lines show at the top left of the screen (0 to 32, 8 by default; 0 shows none) |
 | **Seconds at the top left** | How long a console line stays at the top left of the screen (1 to 60 seconds, 8 by default) |
+| **Filter** | The console shows only the lines that contain this text, ignoring case; empty (the default) shows every line. It is the same text as the console's **Filter** box: typing in the box changes it, and it is still there the next time you start the game |
 
 The client keeps the game's developer messages on (they show dimmed in the console) and turns the
 game's physics penetration error boxes off. Neither is a setting, and neither changes gameplay.

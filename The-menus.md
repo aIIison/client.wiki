@@ -99,7 +99,8 @@ The client has its own console in place of the game's. It drops down from the to
 Open and close it with the key bound to **Console** (Binds > Game). You never need it for normal
 play.
 
-It shows the game's output with a **Filter** box, a **Copy** button, a **Clear** button and
+It shows the game's output with a **Filter** box (its text is kept for the next start, and
+*Settings > Client > Console > Filter* edits it too), a **Copy** button, a **Clear** button and
 **Close**, plus **Jump to the newest line** when you have scrolled up. Typed commands run in the
 game's console as usual, with completion. Keys: Enter runs, Tab completes, the up and down arrows
 walk the history, Ctrl A selects all, Ctrl C copies, Ctrl F filters, Esc closes. A right click on a
