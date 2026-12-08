@@ -9,29 +9,33 @@ run](What-counts-as-a-legal-run).
 - press **Practice** in the [chamber browser](Challenge-mode), or **Practice** (P) on the
   [Fullgame screen](Fullgame), or
 - open **Practice** on the main menu. It lists every map under the same chapter pills as
-  challenge mode (with **Coop** pills for the courses), a table with **#**, **Map** and **File**,
-  and **Start in practice** (Enter). It reopens on the map you started last. A coop map starts
+  challenge mode (with **Coop** pills for the courses), a table with **#**, **Chamber** and
+  **File**, and **Start in practice** (Enter). Its badge says **Practice**, since everything it
+  starts is in Practice mode. It reopens on the chamber you started last. A coop chamber starts
   as Solo Co-op (both robots on your screen) unless you're hosting a coop game, where it starts
-  with your partner. The **Challenge mode** switch beside the map starts it in challenge mode,
-  with the challenge mode timer; it stays as you leave it. Off, the map starts as in the story.
-  **Edit triggers** starts the map the same way and opens its
+  with your partner. The **Challenge mode** switch beside the chamber starts it in challenge
+  mode, with the challenge mode timer; it stays as you leave it. Off, the chamber starts as in
+  the story. **Edit triggers** starts the chamber the same way and opens its
   [trigger editor](#trigger-view-and-trigger-editor) once you are in.
 
 ## A recorded partner
 
-A coop map on the **Practice** screen also has **With a recorded partner**. It starts the map as
-Solo Co-op in challenge mode, whatever the switch says, and the other robot replays the partner of a board run: the run chosen on the
-chamber's **Board** tab, or the world record. Its demo downloads from the boards, so you need to be
-online the first time.
+A coop chamber on the **Practice** screen also has a **Start** choice: **Alone** or **With
+recorded partner** (**Tab** switches it), and **Start in practice** (Enter) starts the one picked.
+With a recorded partner, the chamber starts as Solo Co-op in challenge mode, whatever the switch
+says, and the other robot replays the partner of a board run: the world record, or the run you
+picked with **Practice with this partner** (below). Its demo downloads from the boards, so you
+need to be online the first time.
 
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
 
-Above the button, **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the
-same choice as in Settings), **Wait for me** (on or off, the same as in Settings), the **Run** the
-partner replays (its runners, and whether it's the
-world record or its place on the board), its **Time**, and how its **Demo** is doing: waiting for
-the board, downloading, ready, no demo of the partner's robot, or couldn't be downloaded. The
-download starts as soon as you pick the map, so the start is quicker.
+**Recorded partner** shows what you'll get: **You play** (Blue or Orange, the same choice as in
+Settings), **Wait for me** (on or off, the same as in Settings), the **Run** the partner replays
+(its runners, and whether it's the world record or its place on the board), its **Time**, and how
+its **Demo** is doing: waiting for the board, downloading, ready, no demo of the partner's robot,
+or couldn't be downloaded. The download starts as soon as you pick the chamber, so the start is
+quicker. Without a demo, **With recorded partner** can't be picked. When the download failed,
+**Retry download** tries again.
 
 To practise with another run's partner, open the chamber's **Board** tab in the [chamber
 browser](Challenge-mode) and press **Practice with this partner** on that run's row.

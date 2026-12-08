@@ -11,11 +11,11 @@ shown while you wait for your partner, while you join and between levels) don't 
 ## The lobby
 
 You reach it from **Play** on a coop chamber in [Challenge mode](Challenge-mode) (the Coop
-pills), or from **Play** on an online coop category on the [Fullgame screen](Fullgame). The
-button on the left says **Back** and, once you are in a session, **Leave**.
+pills), or from **Play** on an online coop category on the [Full game screen](Fullgame).
+**Back**, top left, closes it, and leaves the lobby when you're in one.
 
-- The top right switch picks **Challenge mode**, **Practice** or, for a campaign run,
-  **Fullgame**.
+- The top right switch picks **Challenge mode** or **Practice**. A guest plays in the host's
+  mode, so the switch is locked for them. A campaign run says **Full game** above the run.
 - The **Course** pills (1 to 6) and the chamber table (**#**, **Chamber**) pick the chamber. For a
   campaign run the table is replaced by "Campaign run: <category>".
 - The card on the right says whether **You host** or **You joined** (or "No lobby yet"), the map,
@@ -30,8 +30,9 @@ button on the left says **Back** and, once you are in a session, **Leave**.
   ready. A guest sees "Waiting for the host" instead.
 - **Leave lobby** closes it.
 
-Keys: the up and down arrows pick the chamber, left and right the course, **Tab** the mode, **I**
-invites, **Esc** leaves.
+Keys: the up and down arrows pick the chamber, left and right the course, **Enter** creates the
+lobby or starts, **Tab** the mode, **I** invites, **Esc** goes back (and leaves the lobby). The
+footer shows only the keys you can use: a guest sees **Esc** alone.
 
 ## Accepting an invite
 
