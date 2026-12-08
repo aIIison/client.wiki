@@ -8,12 +8,28 @@ full game or chapter run's demos count as one. Demos are in `demos` inside your 
 
 Open **Demos** from the main menu.
 
+![The Demos screen](images/guide-demos.png)
+
 - The table lists **Map**, **Category**, **Time**, **Date** and **Size**. Personal bests carry a
   **PB** tag, a reset attempt shows "Reset" for its time, and a demo whose file is gone shows
   "Missing".
-- **All demos** / **PBs only** (key **P**) filters the list. The arrows beside **Map** pick one
-  map or "All maps" (left and right arrows).
-- The card on the right names the demo, its file, **Time**, **Recorded (UTC)** and **Size**.
+- Click a column's head to sort by it, and again to turn the order around; the arrow shows which
+  column and which way. Newest first is where it starts. By time, resets come last either way. Key
+  **S** goes on to the next column, **Shift+S** turns the order around.
+- **Search demos** (or **Ctrl+F**) keeps the demos whose map, category or file name has the text
+  in it. **Esc** empties the field.
+- **Map** is a list of every map you have demos of, in the game's order, with "All maps" first.
+  **M** opens it; the left and right arrows step to the previous or next map.
+- **All demos** / **PBs only** (key **P**) filters the list.
+- The card on the right names the demo, its file name (see below), **Time**, **Recorded (UTC)**
+  and **Size**.
+
+### Renaming a demo
+
+The card's name field is the demo's file name, without `.dem`. Click it (or press **F2**), type a
+new name and press **Enter**; **Esc** keeps the old one. The file is renamed in the demos folder
+and the demo keeps its place, its PB tag and its ghost. A name can't start with a dot, can't use
+`/ \ : * ? " < > |`, and can't be another demo's.
 
 Buttons:
 
@@ -34,7 +50,8 @@ checksums of the game's script and pack files, and the timer's start, splits, pa
 It is written in the same layout SourceAutoRecord uses, so the tools verifiers already use read
 it. The demo still plays in the game without the client.
 
-The card's **Verification** block reads it from the selected file:
+The card's **Verification** block reads it from the selected file. While it does, each line says
+"Checking…"; a line with nothing to show has "—".
 
 | Line | What it shows |
 |---|---|
@@ -112,6 +129,10 @@ keys still work, and **H** brings everything back. So does the end of the demo.
 To keep the HUD but hide the playback bar, press **C** (or **Hide bar**). **C** brings the bar
 back; **H** still hides everything, and brings back the HUD without the bar. Both are also on the
 Binds page under **Demos**, for a key of your own.
+
+After either, a small **Show the bar** (or **Show the demo UI**) button at the bottom says which
+key brings it back. It fades out after a few seconds and comes back when you move the mouse; click
+it to bring everything back.
 
 ## The playback bar
 
