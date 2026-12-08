@@ -49,7 +49,8 @@ The whole list works without the mouse. The keys are listed under the list:
 | **Page Up**, **Page Down** | The previous or next section; after the last one, the next page |
 | **Esc** | Clear the search, or leave Settings |
 
-A click on a row moves the keyboard there too, without the outline.
+A click on a row moves the keyboard there too, without the outline. The Mods and Modpacks pages
+work the same way ([Mods and modpacks](Mods-and-modpacks)).
 
 ### A row's menu: where it acts, and its keys
 

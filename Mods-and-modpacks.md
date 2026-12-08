@@ -4,9 +4,14 @@ logic. Modpacks replace game files, like materials and models. Both live in your
 
 ## Mods
 
-*Settings > Mods* lists every mod. To add one, put its folder in `mods` inside your data folder
-and restart the game. The page names the folder if you have none yet ("No mods yet. To add one,
-put its folder in ...").
+![The Mods page](images/guide-mods.png)
+
+*Settings > Mods* lists every mod in one list, and the navigation on the left names each one with
+a dot for its state (blue loaded, orange off in Run mode, a ring off, red error); click a name to
+jump to it. To add a mod, put its folder in `mods` inside your data folder and restart the game.
+**Open mods folder** at the top shows that folder in your file manager. The page names the folder
+if you have none yet ("No mods yet. To add one, put its folder in ..."). The search at the top
+searches every Settings page, mods included.
 
 Each mod shows its name, version and author, a description, and tags:
 
@@ -19,7 +24,15 @@ Each mod shows its name, version and author, a description, and tags:
 
 Each mod has a switch. Mods load once, when the game starts, so a switch applies at the next
 start, and its note says "Loads at the next start" or "Stays off from the next start". The state
-reads **loaded**, **off in Run mode**, **off** or **error**, with the reason for an error.
+reads **Loaded**, **Off in Run mode**, **Off** or **Error**, and a mod that failed shows why in
+red under its name.
+
+Once you have changed a switch, the notice at the top offers **Quit to apply**: it asks first,
+then quits the game, and the mods load as switched when you start it again.
+
+The keyboard works the page as it works Settings: **Up** and **Down** move between mods, **Left**
+and **Right** switch the mod off and on, **Enter** flips it, and **Page Up** and **Page Down** go
+to the page before or after. **Esc** clears the search, else closes the page.
 
 Each mod's settings show on the Client page under the mod's name.
 
@@ -39,12 +52,14 @@ On Linux, or for LiveSplit One, switch on **Use LiveSplit One** in the mod's set
 
 ## Modpacks
 
+![The Modpacks page](images/guide-modpacks.png)
+
 *Settings > Modpacks* lists the modpacks in their load order. A modpack is a folder in the
 `modpacks` folder of your data folder, with loose files in the game's layout (`materials/...`,
 `models/...`) or VPK files. A VPK put straight into the `modpacks` folder is a modpack too, named
 after its file: one `.vpk` on its own, or a `name_dir.vpk` with its `name_000.vpk` and so on next
-to it (those archives go with it and aren't modpacks of their own). The page names the folder if
-you have none yet.
+to it (those archives go with it and aren't modpacks of their own). **Open folder** at the top
+shows the `modpacks` folder in your file manager, and the page names it if you have none yet.
 
 - **VPK files** go at the top of the modpack's folder: one `.vpk` file on its own, or a
   `name_dir.vpk` with its `name_000.vpk`, `name_001.vpk` and so on next to it. The game reads
@@ -52,6 +67,11 @@ you have none yet.
   copy, so you can edit or replace your VPK while the game runs and press **Reload**.
 
 - Each row has a switch to turn the modpack on or off, and **Up** and **Down** to change its place.
+  By keyboard: **Up** and **Down** move between the rows, **Left**, **Right** or **Enter** switch
+  one, **Shift+Up** and **Shift+Down** move a modpack in the order, and **Page Up** and **Page
+  Down** go to *How they load* and on to the next page.
+- **Apply changes on their own** reloads a modpack a moment after a file in its folder changes,
+  as **Reload** does.
 - **Load order**: the first modpack in the list wins where two hold the same file, and every
   modpack wins over the game's own files and its DLC.
 - **Reload** reads the folders again and reloads what changed in the running game: the materials
@@ -62,12 +82,16 @@ you have none yet.
   Its row names the file it found. Take the `.phy` out of the modpack (or out of its VPK) and
   Reload. A modpack that gains one while it is on comes out at the next reload.
 - **The level restarts by itself.** When a change applies while you are in a map (Reload, a change
-  the folder watch applies, or switching a modpack on or off), the level loads again once, so what
-  the game reads only when a map loads shows too. A challenge mode chamber restarts the way the
-  Restart key restarts it, so a run's attempt ends as a reset. Any other map starts again from its
-  start (for both players in coop, when you host; as a guest, the host restarts it), and a
-  fullgame run keeps going, timed as for any level restart. Nothing restarts in the menu, or when
-  nothing changed.
+  **Apply changes on their own** finds, or switching a modpack on or off), the level loads again
+  once, so what the game reads only when a map loads shows too. A challenge mode chamber restarts
+  the way the Restart key restarts it, so a run's attempt ends as a reset. Any other map starts
+  again from its start (for both players in coop, when you host; as a guest, the host restarts
+  it), and a fullgame run keeps going, timed as for any level restart. Nothing restarts in the
+  menu, or when nothing changed.
+- **Never in the middle of a run on its own.** While a run's timer is going, a change **Apply
+  changes on their own** finds doesn't restart the level: it waits for the next load (the next
+  map, a restart of your own, or the menu) and applies then. **Reload** and the switches still
+  apply at once.
 - **Models change as the level restarts.** When a model changes while you are in a map, the new
   model shows once the level has loaded again (or when you leave the map), never in the middle of
   a level, so nothing holds on to the old model.
