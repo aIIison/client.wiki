@@ -2,7 +2,7 @@
 
 The client has its own coop lobby in place of the game's. You host, invite a friend, and start
 together. Your partner does not need the client: you can play with someone on the stock game. When
-they have the client too, you also share the timer and splits (*Settings > Client > Challenge
+they have the client too, you also share the timer and splits (*Settings > Timer & splits > Challenge
 mode > Coop link*).
 
 Coop loads show the client's loading screen only: the game's coop loading videos (the robots

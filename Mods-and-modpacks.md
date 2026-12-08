@@ -34,7 +34,7 @@ The keyboard works the page as it works Settings: **Up** and **Down** move betwe
 and **Right** switch the mod off and on, **Enter** flips it, and **Page Up** and **Page Down** go
 to the page before or after. **Esc** clears the search, else closes the page.
 
-Each mod's settings show on the Client page under the mod's name.
+Each mod's settings show on the Mod settings page under the mod's name.
 
 ### LiveSplit
 

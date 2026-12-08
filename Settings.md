@@ -1,13 +1,16 @@
 Open **Settings** from the main menu, or from the pause menu (F1 works on both). The **Close**
 button at the top right leaves; **Esc** does the same.
 
-![Settings, Timer section](images/settings-keyboard.png)
+![Settings, the Timer & splits page](images/settings-keyboard.png)
 
 ## How the screen works
 
-The left side lists the pages, in this order: **Client**, **Video**, **Audio**, **Controls**,
-**Binds**, **Mods**, **Modpacks**, **Triggers** and **About**. **Client** has the sections below
-it. Pick one to show it.
+The left side lists the pages, in this order: **Timer & splits**, **Practice**, **HUD & crosshair**,
+**Demos & boards**, **Performance**, **General**, **Mod settings** (while a mod has settings),
+**Video**, **Audio**, **Controls**, **Binds**, **Mods**, **Modpacks**, **Triggers** and **About**.
+The client's own pages, from **Timer & splits** to **Mod settings**, are each one list of their
+sections, with a heading over each, and their sections are listed under the open page. Click a
+section to scroll the list to it. As you scroll, the section you are reading stays highlighted.
 
 - **Search all settings** at the top of the page finds rows on every page: the client's own
   sections and mods, **Video**, **Audio**, **Controls** and **Binds**. It looks at a row's name,
@@ -30,9 +33,10 @@ it. Pick one to show it.
   pause menu", or "Unavailable: ..." with the reason the feature couldn't start in this game
   session. A row marked "Not approved for runs yet: while it's on, the run badge says so" works,
   but the run badge will say so while it is on ([What counts as a legal run](What-counts-as-a-legal-run)).
-- **Reset** shows only on a row whose value isn't its default, and puts it back. Each section
-  heading has **Reset section**, which shows when any row under it was changed and puts all of
-  them back at once (locked rows stay as they are).
+- **Reset**, the round arrow button at the end of a row, shows only on a row whose value isn't
+  its default, and puts it back. Hold the mouse over a row's buttons to see their names. Each
+  section heading has **Reset section**, which shows when any row under it was changed and puts
+  all of them back at once (locked rows stay as they are).
 - Changes are saved at once.
 
 ### By keyboard
@@ -54,7 +58,7 @@ work the same way ([Mods and modpacks](Mods-and-modpacks)).
 
 ### A row's menu: where it acts, and its keys
 
-Right-click a row, or use its **Key & conditions…** button, for its menu (**Shift+Enter** on the
+Right-click a row, or use its **Key & conditions…** button (the key at the end of the row), for its menu (**Shift+Enter** on the
 keyboard). The menu's first line says what it is for. In the open menu, Up and Down move, Enter or
 Space picks, and Esc closes it.
 
@@ -81,7 +85,7 @@ only the mode is known, so the colour and player ticks wait for the level to loa
 
 A number row has one bind instead, **Switch between two values**: type the two values, then press
 the key. Each press changes the row to the other value, and it stays there. The number rows on the
-game option pages, such as the field of view, have it too, as a **Key & conditions…** button.
+game option pages, such as the field of view, have it too, behind the same key button.
 
 Picking one opens [Binds](Binds) at **Setting binds**, already waiting for the key. Those keys
 are listed there with every other key, so you can change or clear them later. A bound row's menu
@@ -94,7 +98,7 @@ Some rows have a smaller menu or none. **Newer DXVK** has none, because it appli
 start. **Demos to keep** and **Demo cache size (MB)** have none, because a limit could delete
 demos. Choice and text rows have none either. **All performance fixes** offers only **Toggle**.
 
-## Client
+## Timer & splits
 
 ### Timer
 | Row | What it does |
@@ -102,6 +106,15 @@ demos. Choice and text rows have none either. **All performance fixes** offers o
 | **Challenge mode timer** | Times challenge mode runs from the game's ticks, with splits and comparisons |
 | **Game's challenge mode timer** | Shows the game's own Portals and Time panel in challenge mode chambers, next to the client's timer. Off by default |
 | **Compare against** | What the splits and final time are measured against: **Personal best**, **Best segments**, **World record** or **Board run** ([details](Timer,-splits,-comparisons-and-the-ghost#comparisons)) |
+
+### Custom splits
+Split triggers split chambers at custom points, from the trigger sets on the
+[Triggers page](Settings#triggers-page).
+
+| Row | What it does |
+|---|---|
+| **Split triggers** | Splits chambers with the community's custom split triggers |
+| **Update the community trigger sets** | Once a day, downloads newer split triggers from p2sr/portal2-mtriggers. Your own sets are never changed |
 
 ### Challenge mode
 | Row | What it does |
@@ -122,7 +135,9 @@ demos. Choice and text rows have none either. **All performance fixes** offers o
 | **Experimental categories** | Adds Single Player SLA and its chapters to the categories. Menuing is timed there, and the client's own menu makes those times differ from the stock game's |
 | **Single player start** | How Single Player and chapter 1 runs start: **New game**, **Container Ride save** or **Vault save** |
 
-### Practice
+## Practice
+
+### Practice tools
 These work in Practice mode only. See [Practice mode](Practice-mode).
 
 | Row | What it does |
@@ -131,32 +146,46 @@ These work in Practice mode only. See [Practice mode](Practice-mode).
 | **Bookmarks** | Bookmark positions and teleport back to them |
 | **Noclip** | Fly through walls |
 | **Timescale** | Slow the game down or speed it up |
-| **Segment loops** | Replay one segment of a chamber in a loop |
-| **Recorded partner** | Offers **With a recorded partner** for coop maps on the Practice screen (on by default) |
-| **Custom EHM** | Lets the **Set slot serial** key give an entity slot the serial you choose, to set up entity handle misinterpretation (EHM) on purpose |
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use |
 | **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use |
 | **Practice timescale** | The game's speed while the **Timescale** bind is on (0.1 to 10, 0.5 by default) |
+
+### Segment loops
+| Row | What it does |
+|---|---|
+| **Segment loops** | Replay one segment of a chamber in a loop |
 | **Loop start split** | The split zone **Loop between splits** starts in |
 | **Loop end split** | The split zone that ends a pass of **Loop between splits** |
+
+### EHM
+| Row | What it does |
+|---|---|
+| **Custom EHM** | Lets the **Set slot serial** key give an entity slot the serial you choose, to set up entity handle misinterpretation (EHM) on purpose |
 | **EHM entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
+| **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
+
+### Trigger tools
+Drawing and editing split triggers in the world, in Practice mode. The trigger sets themselves are
+on the [Triggers page](Settings#triggers-page).
+
+| Row | What it does |
+|---|---|
+| **Show triggers** | Draws triggers and split zones in the world. Practice mode only. Off at first |
+| **Trigger editor** | Makes and edits split triggers in the game. Practice mode only |
+| **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
+
+### Recorded partner
+See [Practice mode](Practice-mode).
+
+| Row | What it does |
+|---|---|
+| **Recorded partner** | Offers **With a recorded partner** for coop maps on the Practice screen (on by default) |
 | **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
 | **Recorded partner pull-back** | The distance, in units, beyond which the recorded partner moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
 | **Show partner pull-backs** | A short notice when the recorded partner is moved back (on by default) |
 | **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
-| **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
 
-### Trigger tools
-These are the switches for split triggers. The trigger sets themselves are on the
-[Triggers page](Settings#triggers-page).
-
-| Row | What it does |
-|---|---|
-| **Split triggers** | Splits chambers with the community's custom split triggers |
-| **Show triggers** | Draws triggers and split zones in the world. Practice mode only. Off at first |
-| **Trigger editor** | Makes and edits split triggers in the game. Practice mode only |
-| **Update the community trigger sets** | Once a day, downloads newer split triggers from p2sr/portal2-mtriggers. Your own sets are never changed |
-| **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
+## HUD & crosshair
 
 ### HUD
 | Row | What it does |
@@ -199,6 +228,8 @@ gun** yet, so while it is on the run badge says "fixes not verified".
 A missing portal gun needs no row: when a single player level starts (a map or a save loads) and
 your gun has gone missing, the client brings it back as the game itself would, every time.
 
+## Demos & boards
+
 ### Demos
 | Row | What it does |
 |---|---|
@@ -213,45 +244,9 @@ your gun has gone missing, the client brings it back as the game itself would, e
 | **Demo cache size (MB)** | How much disk downloaded board demos may use (32 to 65536, 1024 by default). The least recently watched go first |
 | **Import my times** (button) | Reads your PBs, PB history and golds from the boards again, as the first start does (see [Challenge mode](Challenge-mode#your-times-from-the-boards)). While an import runs, it says how far it got |
 
-### Menu
-| Row | What it does |
-|---|---|
-| **Cycle chamber pictures** | The main menu's background drifts through the chamber pictures. Off keeps one still picture |
+## Performance
 
-### Console
-| Row | What it does |
-|---|---|
-| **Console height** | How far down the screen the client's console reaches, in percent (20 to 90, 40 by default) |
-| **Lines at the top left** | How many recent console lines show at the top left of the screen (0 to 32, 8 by default; 0 shows none) |
-| **Seconds at the top left** | How long a console line stays at the top left of the screen (1 to 60 seconds, 8 by default) |
-| **Filter** | The console shows only the lines that contain this text, ignoring case; empty (the default) shows every line. It is the same text as the console's **Filter** box: typing in the box changes it, and it is still there the next time you start the game |
-
-The client keeps the game's developer messages on (they show dimmed in the console) and turns the
-game's physics penetration error boxes off. Neither is a setting, and neither changes gameplay.
-
-### Updates
-| Row | What it does |
-|---|---|
-| **Check for updates** | Once a day, asks whether a newer P2SR Client is out and says so in a short message and under **About**. Nothing is downloaded or installed. Takes effect at the next start |
-
-### Fixes
-Both rows are off by default and both are allowed in runs. **Prevent EHM** is a fix for the
-game's server, from SourceAutoRecord, which the rules recommend; setting up EHM on purpose is still
-practice only.
-
-| Row | What it does |
-|---|---|
-| **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
-| **Don't sleep when unfocused** | When the game window isn't the one you're using, the game normally pauses a little every frame to save power, which slows it down. With this on it keeps running at full speed in the background. Windows only for now |
-
-Two more server fixes from SourceAutoRecord are always on, allowed in runs, and have no row:
-- When you host coop (you play blue, Atlas), dynamic props, their bone followers and portal bumpers
-  are sent to your partner all the time, not only while they can see them, so they don't all
-  arrive at once and stall the game. Single player and playing as orange are left as they are.
-- A coop partner stays connected when Steam can't confirm their logon or answers too late,
-  instead of being dropped with "No Steam logon".
-
-### Performance
+### Performance fixes
 Fixes the client applies to make the game run faster on the Vulkan renderer. Verifiers approved
 them for runs, so they leave the run badge as it is. The top row, **All performance fixes**,
 switches every fix below off or back on at once, for comparing the game with and without them.
@@ -278,6 +273,51 @@ switches every fix below off or back on at once, for comparing the game with and
 
 A fix whose place in the game the client couldn't find stays off, and its row says "Unavailable:"
 and why. Each row's description in the game says what it does in plain words.
+
+### Fixes
+Both rows are off by default and both are allowed in runs. **Prevent EHM** is a fix for the
+game's server, from SourceAutoRecord, which the rules recommend; setting up EHM on purpose is still
+practice only.
+
+| Row | What it does |
+|---|---|
+| **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
+| **Don't sleep when unfocused** | When the game window isn't the one you're using, the game normally pauses a little every frame to save power, which slows it down. With this on it keeps running at full speed in the background. Windows only for now |
+
+Two more server fixes from SourceAutoRecord are always on, allowed in runs, and have no row:
+- When you host coop (you play blue, Atlas), dynamic props, their bone followers and portal bumpers
+  are sent to your partner all the time, not only while they can see them, so they don't all
+  arrive at once and stall the game. Single player and playing as orange are left as they are.
+- A coop partner stays connected when Steam can't confirm their logon or answers too late,
+  instead of being dropped with "No Steam logon".
+
+## General
+
+### Menu
+| Row | What it does |
+|---|---|
+| **Cycle chamber pictures** | The main menu's background drifts through the chamber pictures. Off keeps one still picture |
+
+### Console
+| Row | What it does |
+|---|---|
+| **Console height** | How far down the screen the client's console reaches, in percent (20 to 90, 40 by default) |
+| **Lines at the top left** | How many recent console lines show at the top left of the screen (0 to 32, 8 by default; 0 shows none) |
+| **Seconds at the top left** | How long a console line stays at the top left of the screen (1 to 60 seconds, 8 by default) |
+| **Filter** | The console shows only the lines that contain this text, ignoring case; empty (the default) shows every line. It is the same text as the console's **Filter** box: typing in the box changes it, and it is still there the next time you start the game |
+
+The client keeps the game's developer messages on (they show dimmed in the console) and turns the
+game's physics penetration error boxes off. Neither is a setting, and neither changes gameplay.
+
+### Updates
+| Row | What it does |
+|---|---|
+| **Check for updates** | Once a day, asks whether a newer P2SR Client is out and says so in a short message and under **About**. Nothing is downloaded or installed. Takes effect at the next start |
+
+## Mod settings
+A mod can add its own settings. They are on this page, under the mod's name, and the page shows
+only while a mod has settings. Rows the client only uses to remember things for itself (your last
+chamber, your last practice map) are not listed.
 
 ## Keys, Reset and undo on Video, Audio, Controls and Binds
 
@@ -389,7 +429,3 @@ Shows **P2SR Client**'s version and, when a newer release is out, "Version 0.x.y
 last answer it had. It also shows the **Client folder** it runs from ("Nothing in the Portal 2 folder
 is changed"), and the **License** (GPL-3.0, with a permission that lets mods use any license).
 `LICENSE.txt` and `THIRD_PARTY_NOTICES.md` in the client folder list the code it includes.
-
-## Other sections you may see
-A mod can add its own section of settings, shown under its name. Rows the client only uses to
-remember things for itself (your last chamber, your last practice map) are not listed.

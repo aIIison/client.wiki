@@ -13,7 +13,7 @@ and the next start tries again.
 Imported times are marked as from the boards: the chamber browser says **From the boards** under
 such a PB, and the PB history lists them with your local ones. A run you play that is faster still
 becomes your PB and your gold, as always. To read your data from the boards again, for example
-after a new PB on another computer, use **Import my times** in *Settings > Client > Leaderboards*.
+after a new PB on another computer, use **Import my times** in *Settings > Demos & boards > Leaderboards*.
 Switching **Leaderboards** off stops an import that is running.
 
 ## The chamber browser
@@ -68,7 +68,7 @@ Under every tab, just above **Play**, are the run settings, always in view:
 | **Auto-restart when behind** | Restarts once you fall behind PB pace |
 | **Record demo** | Saves every attempt, keeps PBs forever |
 
-They are the same switches as *Settings > Client* ("Ghost", "Restart behind PB pace", "Auto demos",
+They are the same switches as in *Settings* (*Timer & splits* and *Demos & boards*) ("Ghost", "Restart behind PB pace", "Auto demos",
 "Compare against").
 
 **Buttons.**
@@ -98,7 +98,7 @@ The timer starts and stops by itself, from the game's ticks. Press your **Restar
 PBs are kept forever.
 
 If **Restart behind PB pace** is on, the client restarts for you once you are behind your PB by the
-**Auto-restart margin** (0.5 seconds by default, set in *Settings > Client > Challenge mode*).
+**Auto-restart margin** (0.5 seconds by default, set in *Settings > Timer & splits > Challenge mode*).
 
 ## When you finish
 

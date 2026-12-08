@@ -85,7 +85,7 @@ hidden, the game's own challenge mode timer panel is hidden unless you turn it o
 workshop downloads are paused while the client runs, a portal gun that went missing in single
 player comes back when the level starts, a coop host (blue) sends heavy props to the partner all
 the time so they don't arrive in one stalling burst, and a coop partner stays connected when Steam
-can't confirm their logon. **Don't sleep when unfocused** (*Settings > Client > Fixes*) is allowed
+can't confirm their logon. **Don't sleep when unfocused** (*Settings > Performance > Fixes*) is allowed
 too: it only keeps the game at full speed while its window isn't focused. None of these change
 gameplay.
 
@@ -94,7 +94,7 @@ physics run ahead of real time. The client takes that floor out while a level ru
 follows real time at any frame rate; below 1000 fps nothing changes. It is always on, has no
 setting, and is allowed in runs (#579).
 
-Every row under *Settings > Client > Performance* is allowed too: the shadow, flashlight,
+Every row under *Settings > Performance > Performance fixes* is allowed too: the shadow, flashlight,
 occlusion, frame limiter, loading and render-queue fixes, and **Newer DXVK**. They are timing-neutral,
 measured against wall time ([the verification pass](https://github.com/aIIison/client/blob/main/docs/verification.md)), and verifiers approved
 them on conditions the client meets: Run mode counts **Shadow depth refresh rate** as off below

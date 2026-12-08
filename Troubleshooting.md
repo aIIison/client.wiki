@@ -65,7 +65,7 @@ have every mod off, then switch the mod off on the Mods page. See [Mods and modp
 and press **Reload**.
 
 **The leaderboards show nothing.**
-The boards need an internet connection. Check *Settings > Client > Leaderboards*: **Leaderboards**
+The boards need an internet connection. Check *Settings > Demos & boards > Leaderboards*: **Leaderboards**
 is on, and **Use the old boards when offline** can fall back to board.portal2.sr for single
 player times.
 

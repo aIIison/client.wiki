@@ -64,7 +64,7 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
 ## The tools
 
 Each tool is a key. Set the keys on the [Binds page](Binds) under **Practice**. The tools
-switch on and off in *Settings > Client > Practice* and work only in Practice mode.
+switch on and off in *Settings > Practice > Practice tools* and work only in Practice mode.
 
 | Tool | Binds row | What it does |
 |---|---|---|
@@ -89,7 +89,7 @@ In online coop the host's mode is both players' mode, and a guest has noclip onl
 There is no setting for this: savestates only work in Practice mode, so they don't affect the run
 badge.
 
-**Loop between splits** uses the two split zones named in *Settings > Client > Practice*:
+**Loop between splits** uses the two split zones named in *Settings > Practice > Segment loops*:
 **Loop start split** (**First split zone** by default) and **Loop end split** (**Next split zone**
 by default). The lists show the current map's splits. The key starts the loop, or ends one that is
 running.
@@ -98,7 +98,7 @@ running.
 
 Split triggers are the zones that time your splits. In Practice mode you can see and edit them.
 
-**Trigger view** (*Settings > Client > Trigger tools > Show triggers*, off at first) draws the zones in the world.
+**Trigger view** (*Settings > Practice > Trigger tools > Show triggers*, off at first) draws the zones in the world.
 The ones your splits are tied to are drawn in the accent blue with their name, and the part of a
 zone that lies behind a wall is dimmed with dashed edges. **Show every map trigger** also draws
 every other trigger of the map in grey. (Linux draws zones only, for now.)

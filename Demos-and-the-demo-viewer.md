@@ -1,5 +1,5 @@
 A demo is a recording of a run that the game can play back. With **Auto demos** on (*Settings >
-Client > Demos*, on by default) the client records every attempt for you and keeps your personal
+Demos & boards > Demos*, on by default) the client records every attempt for you and keeps your personal
 bests forever. Other demos are kept up to **Demos to keep** (100 by default; 0 keeps them all). A
 full game or chapter run's demos count as one. Demos are in `demos` inside your data folder (see
 [Install](Install-and-uninstall#where-things-are)).
@@ -69,7 +69,7 @@ The card's **Verification** block reads it from the selected file. While it does
   than the one on this computer.
 - **Watch** on a row of a chamber's **Board** tab downloads and plays that player's run. On a
   coop run, each player's **Watch** plays it from their side. Downloaded
-  demos use up to **Demo cache size (MB)** of disk (*Settings > Client > Leaderboards*), the least
+  demos use up to **Demo cache size (MB)** of disk (*Settings > Demos & boards > Leaderboards*), the least
   recently watched going first.
 
 Watching a demo never changes your runs: the bar says "Watching a demo · nothing here changes your
@@ -88,7 +88,7 @@ own settings are back as they were afterwards.
 
 A demo keeps the console commands its recording ran and runs them again as it plays, so someone
 else's demo could load their config, rebind your keys or change your sensitivity. The client stops
-that. In *Settings > Client > Demos*:
+that. In *Settings > Demos & boards > Demos*:
 
 - **Block demo commands**: **All commands** (the default) blocks every one, **The list** blocks only
   the commands on the list below, **Off** lets them all run. A demo's movement and other key commands

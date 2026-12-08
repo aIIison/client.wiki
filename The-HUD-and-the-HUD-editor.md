@@ -1,7 +1,7 @@
 ![The HUD in a challenge mode chamber](images/guide-hud.png)
 
 The HUD is the set of small panels drawn over the game while you play. The switch for all of it
-is *Settings > Client > HUD > HUD*.
+is *Settings > HUD & crosshair > HUD > HUD*.
 
 ## The elements
 
@@ -65,7 +65,7 @@ that fits what you are playing, and you can place and set up the elements differ
 
 ![The HUD editor](images/guide-hud-editor.png)
 
-Open it from the pause menu with **HUD layout**, or from *Settings > Client > HUD* with the **Edit
+Open it from the pause menu with **HUD layout**, or from *Settings > HUD & crosshair > HUD* with the **Edit
 layout** button.
 
 Every element the layout shows has a frame with its name; hidden elements aren't drawn. The coop

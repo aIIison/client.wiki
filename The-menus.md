@@ -31,7 +31,7 @@ Keys: the arrow keys move, **Enter** selects, **Tab** switches between Run and P
 opens the [pre-run check](What-counts-as-a-legal-run#the-pre-run-check), **F1** opens Settings.
 
 The menu's background drifts through the chambers' pictures, and the bottom right names the one
-showing ("Background"). *Settings > Client > Menu > Cycle
+showing ("Background"). *Settings > General > Menu > Cycle
 chamber pictures* turns that off for one still picture.
 
 ## Run mode and Practice mode
@@ -100,12 +100,12 @@ Open and close it with the key bound to **Console** (Binds > Game). You never ne
 play.
 
 It shows the game's output with a **Filter** box (its text is kept for the next start, and
-*Settings > Client > Console > Filter* edits it too), a **Copy** button, a **Clear** button and
+*Settings > General > Console > Filter* edits it too), a **Copy** button, a **Clear** button and
 **Close**, plus **Jump to the newest line** when you have scrolled up. Typed commands run in the
 game's console as usual, with completion. Keys: Enter runs, Tab completes, the up and down arrows
 walk the history, Ctrl A selects all, Ctrl C copies, Ctrl F filters, Esc closes. A right click on a
 line offers **Copy** and **Select all**.
 
-*Settings > Client > Console > Console height* sets how far down the screen it reaches;
+*Settings > General > Console > Console height* sets how far down the screen it reaches;
 **Lines at the top left** and **Seconds at the top left** set how many recent lines show at the
 top left of the screen during play, and for how long (see [Settings](Settings#console)).

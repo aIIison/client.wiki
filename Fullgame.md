@@ -14,7 +14,7 @@ Pick a category with the up and down arrows. Each row shows your PB or "No PB ye
 | **Chapters** | **Chapter 1: The Courtesy Call** to **Chapter 9: The Part Where He Kills You** |
 | **Courses** | **Course 1: Team Building** to **Course 6: Art Therapy**, and the **Solo Co-op Course 1** to **6** versions |
 
-*Settings > Client > Fullgame > Experimental categories* adds **Single Player: SLA** and the
+*Settings > Timer & splits > Fullgame > Experimental categories* adds **Single Player: SLA** and the
 **Chapter 1 SLA** to **Chapter 9 SLA** categories. SLA times menuing, and the client's own menu
 makes those times differ from the stock game's.
 
@@ -48,8 +48,8 @@ your own save or make one, and no download button. If a save's file is missing (
 them), its button is greyed out and a note says "The Vault save is missing from this client:
 reinstall it to add it", or the same for the Container Ride.
 
-The same choice is in *Settings > Client > Fullgame > Single player start*, and the category is in
-*Settings > Client > Fullgame > Category*.
+The same choice is in *Settings > Timer & splits > Fullgame > Single player start*, and the category is in
+*Settings > Timer & splits > Fullgame > Category*.
 
 ### Coop categories
 

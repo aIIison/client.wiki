@@ -2,7 +2,7 @@
 
 In challenge mode the timer counts the game's own ticks, not wall-clock time, so a lag spike or a
 slow load never changes your time. It starts and stops on its own. The switch is *Settings >
-Client > Timer > Challenge mode timer*.
+Timer & splits > Timer > Challenge mode timer*.
 
 The **Timer** HUD element ([The HUD](The-HUD-and-the-HUD-editor)) shows the chamber's name with a **CM** tag, the
 running time, your gap to the comparison (for example "vs PB 9.20"), and the chamber's splits.
@@ -17,7 +17,7 @@ A split is a named point inside a chamber, like "Entry" or "Button". The client 
 the community's split triggers for that map (and from your own, if you made some, see
 [Practice mode](Practice-mode#trigger-view-and-trigger-editor)). While you play, each split shows
 its time and how far ahead or behind the comparison you are at that point. The base sets update
-once a day unless you turn that off (*Settings > Client > Trigger tools > Update the community trigger
+once a day unless you turn that off (*Settings > Timer & splits > Custom splits > Update the community trigger
 sets*). The switch for splitting at all is *Split triggers* in the same section.
 
 Like in LiveSplit, the splits also show:
@@ -40,7 +40,7 @@ the segments your resets happened in.
 ## Comparisons
 
 *Compare against* decides what your splits and your final time are measured against. Set it in
-the chamber browser or in *Settings > Client > Timer > Compare against*:
+the chamber browser or in *Settings > Timer & splits > Timer > Compare against*:
 
 | Choice | What it is |
 |---|---|
@@ -71,7 +71,7 @@ flat figure in the same colour with an outline instead. With
 **Board run** it is that run, built from its demo. It stays that run through restarts and finishes,
 until you pick another comparison.
 
-- Switch it with **Ghost** in the chamber browser (or press **G** there), or *Settings > Client >
+- Switch it with **Ghost** in the chamber browser (or press **G** there), or *Settings > Timer & splits >
   Challenge mode > Ghost*. It starts off.
 - It stands, runs, crouches and jumps as the run did. A ghost from a board run's demo only stands and
   runs, as demos don't say more.
@@ -87,5 +87,5 @@ until you pick another comparison.
 
 ## Auto-restart
 
-*Settings > Client > Challenge mode > Restart behind PB pace* restarts the chamber once you fall
+*Settings > Timer & splits > Challenge mode > Restart behind PB pace* restarts the chamber once you fall
 behind your PB's pace by the **Auto-restart margin** (0.5 seconds by default). It starts off.
