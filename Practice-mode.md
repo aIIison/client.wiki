@@ -55,6 +55,9 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
 - When you play Blue, the game's coop scoreboard (held on the game's scoreboard key, Tab by
   default) lists the orange partner under its runner's name. Playing Orange, the blue partner keeps
   your Steam name there, as it does in any Solo Co-op game.
+- It pings, counts down and taunts where its runner did in the run, at the same moment. A ping
+  its runner aimed without a countdown lands where the run's view pointed. Turn them off with
+  **Partner pings and taunts**.
 
 ## The tools
 

@@ -122,6 +122,7 @@ These work in Practice mode only. See [Practice mode](Practice-mode).
 | **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
 | **Recorded partner pull-back** | The distance, in units, beyond which the recorded partner moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
 | **Show partner pull-backs** | A short notice when the recorded partner is moved back (on by default) |
+| **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
 | **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
 
 ### Triggers
