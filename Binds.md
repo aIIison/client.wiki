@@ -58,7 +58,9 @@ default binds.
 
 Keys you gave to Settings rows are listed under **Setting binds**. You can clear them there or from
 the row's own menu ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)). A row goes away
-when its last key is cleared.
+when its last key is cleared. A number's key is named by its values: "Console height: 40 / 60"
+toggles between them, "Console height: 60 while held, else 40" holds one of them while the key
+is down.
 
 Practice keys that are not bound do nothing. They are unbound until you pick them.
 

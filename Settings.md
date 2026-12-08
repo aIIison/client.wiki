@@ -84,9 +84,23 @@ only the mode is known, so the colour and player ticks wait for the level to loa
 - **On while held** keeps the row on for as long as the key is down.
 - **Off while held** keeps the row off for as long as the key is down.
 
-A number row has one bind instead, **Switch between two values**: type the two values, then press
-the key. Each press changes the row to the other value, and it stays there. The number rows on the
-game option pages, such as the field of view, have it too, behind the same key button.
+A number row's key has the same three choices, for two values you give it:
+
+- **Toggle** changes the row to the other value with each press, and it stays there.
+- **Second value while held** sets the second value while the key is down, and the first one
+  when you let go.
+- **First value while held** sets the first value while the key is down, and the second one
+  when you let go.
+
+Picking one opens a bar at the top of the page: the three choices again (change your mind there),
+**First value** (the row's value now) and **Second value**, then **Choose a key**. The number rows
+on the game option pages, such as the field of view or the volume, have the same bar behind their
+key button. A number key you made with an earlier build keeps working as **Toggle**.
+
+![The bar that gives Console height a key](images/settings-number-key.png)
+
+The menu opens above its button when there isn't room for it below, so a row at the bottom of a
+page shows all of it.
 
 Picking one opens [Binds](Binds) at **Setting binds**, already waiting for the key. Those keys
 are listed there with every other key, so you can change or clear them later. A bound row's menu
