@@ -14,6 +14,8 @@ run](What-counts-as-a-legal-run).
   as Solo Co-op (both robots on your screen) unless you're hosting a coop game, where it starts
   with your partner. The **Challenge mode** switch beside the map starts it in challenge mode,
   with the challenge mode timer; it stays as you leave it. Off, the map starts as in the story.
+  **Edit triggers** starts the map the same way and opens its
+  [trigger editor](#trigger-view-and-trigger-editor) once you are in.
 
 ## A recorded partner
 
@@ -101,7 +103,8 @@ The ones your splits are tied to are drawn in the accent blue with their name, a
 zone that lies behind a wall is dimmed with dashed edges. **Show every map trigger** also draws
 every other trigger of the map in grey. (Linux draws zones only, for now.)
 
-**Trigger editor** opens with **Edit** on the [Triggers page](Settings#triggers-page) (*Settings >
+**Trigger editor** opens with **Edit triggers** in the [pause menu](The-menus#pause-menu) or on the
+Practice screen, with **Edit** on the [Triggers page](Settings#triggers-page) (*Settings >
 Triggers*, for the map you are playing), or with the **Trigger editor** key (Binds > Triggers, F7
 by default). The game shows beside the panel:
 

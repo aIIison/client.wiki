@@ -14,21 +14,24 @@ The left side lists where you can go:
 | **Practice** | A map list to start any map in [Practice mode](Practice-mode) |
 | **Demos** | The [Demos screen](Demos-and-the-demo-viewer): auto-recorded runs and playback |
 | **Settings** | [Settings](Settings): HUD editor, binds, mods |
-| **Quit to desktop** | Closes the game |
+| **Quit to desktop** | Closes the game, after asking: press it again (or Enter again) to quit, Esc to stay |
 
 The right side shows the **Continue** card for the chamber you played last (your personal best,
 the world record, your gap to it and your attempts) with a **Resume** button. On a fresh install it
 says "Nothing played yet". Under it, **This session** counts your attempts, new PBs and play time,
-and **Recent PBs** lists your latest personal bests.
+and **Recent PBs** lists your latest personal bests, one row per chamber: its number in the chapter,
+its name, when you set it, the time and what it took off. Click a row to open that chamber in the
+[chamber browser](Challenge-mode).
 
 The top right has the run badge (see [What counts as a legal run](What-counts-as-a-legal-run)) and the
-**Run** / **Practice** switch. The bottom line shows the client's version and small status dots,
-for example for Auto demos and Split triggers.
+**Run** / **Practice** switch. The bottom line shows the client's version and status dots for
+**Auto demos** and **Split triggers**; click one to open its row in Settings.
 
-Keys: the arrow keys move, **Enter** selects, **Tab** switches between Run and Practice,
-**F1** opens Settings.
+Keys: the arrow keys move, **Enter** selects, **Tab** switches between Run and Practice, **C**
+opens the [pre-run check](What-counts-as-a-legal-run#the-pre-run-check), **F1** opens Settings.
 
-The menu's background drifts through the chambers' pictures. *Settings > Client > Menu > Cycle
+The menu's background drifts through the chambers' pictures, and the bottom right names the one
+showing ("Background"). *Settings > Client > Menu > Cycle
 chamber pictures* turns that off for one still picture.
 
 ## Run mode and Practice mode
@@ -58,11 +61,20 @@ Esc in a level opens the client's pause menu instead of the game's.
 | **Swap host** | In coop with a partner on the client: you both press it, and the host role goes to the guest. See [Coop](Coop#swapping-who-hosts) |
 | **Settings** | Opens Settings (HUD editor, binds, mods) |
 | **HUD layout** | Opens the [HUD editor](The-HUD-and-the-HUD-editor) to drag the HUD's elements into place |
+| **Edit triggers** | Opens the [trigger editor](Practice-mode#trigger-view-and-trigger-editor) for this map (Practice mode) |
 | **Exit to menu** | Leaves the level for the main menu |
 | **Quit to desktop** | Closes the game |
 
 The same **Run** / **Practice** switch and the run badge are at the top right. Keys: arrows,
-Enter, Esc to resume, Tab to switch mode, F1 for Settings.
+Enter, Esc to resume, Tab to switch mode, C for the
+[pre-run check](What-counts-as-a-legal-run#the-pre-run-check), F1 for Settings.
+
+### Leaving a run
+
+While a run's timer is going in Run mode, **Restart**, **Exit to menu** and **Quit to desktop**
+first ask "Leave the run? Enter again to confirm", and switching to **Practice** (Tab or the
+switch) asks the same at the top. Press it (or click it) again to go ahead; Esc or another entry
+keeps the run going. Outside a run they act at once.
 
 ### Select chamber
 

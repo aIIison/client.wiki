@@ -37,9 +37,11 @@ It reads:
 
 ## The pre-run check
 
+![The pre-run check](images/guide-pre-run-check.png)
+
 Click the badge on any screen that shows it (the main menu, Challenge mode, Fullgame, Practice,
-Demos or the pause menu) to open the **Pre-run check**. It lists everything about your setup that
-is in the way, in two groups:
+Demos or the pause menu), or press **C** on the main menu or the pause menu, to open the
+**Pre-run check**. It lists everything about your setup that is in the way, in two groups:
 
 - **Keeps attempts from counting**: Practice mode, cheats, a changed game speed, game settings the
   client can't read, a server plugin and unverified mods.
@@ -51,9 +53,11 @@ off**, **Set to 100%**, **Set to 1.0** or **Turn them off**. Some fixes only tak
 the line says when instead: mods switched off go from the next start, and modpacks
 switched off in a level come out when you leave the map. A server plugin, or game settings the
 client can't read, can't be fixed from inside the game: the line says what to do at the next
-start. Use **↑** and **↓** to pick a line, **Enter** to fix it and **Esc** to go back.
+start. Use **↑** and **↓** to pick a line, **Enter** to fix it, and **Close** (Esc) to leave.
 
-With nothing left it says **Run · legal**. The check closes on its own when a level starts from
+With nothing left it says **Run · legal**: nothing in your setup stands in the way. The check is
+about your setup only; the client itself is still waiting for the verifiers' approval, as the
+check's bottom line says. The check closes on its own when a level starts from
 the menus, or when the game resumes from the pause menu.
 
 ## Which attempts count
