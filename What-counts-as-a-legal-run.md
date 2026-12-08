@@ -45,11 +45,10 @@ Demos or the pause menu), or press **C** on the main menu or the pause menu, to 
 
 - **Keeps attempts from counting**: Practice mode, cheats, a changed game speed, game settings the
   client can't read, a server plugin and unverified mods.
-- **Counts, but shows as not verified**: Render scale below 100%, Intensity other than 1.0, and
-  loaded modpacks.
+- **Counts, but shows as not verified**: loaded modpacks.
 
 Each line has a button that fixes it: **Switch to Run**, **Turn cheats off**, **Set to 1**, **Turn
-off**, **Set to 100%**, **Set to 1.0** or **Turn them off**. Some fixes only take effect later, and
+off** or **Turn them off**. Some fixes only take effect later, and
 the line says when instead: mods switched off go from the next start, and modpacks
 switched off in a level come out when you leave the map. A server plugin, or game settings the
 client can't read, can't be fixed from inside the game: the line says what to do at the next
@@ -85,7 +84,8 @@ hidden, the game's own challenge mode timer panel is hidden unless you turn it o
 workshop downloads are paused while the client runs, a portal gun that went missing in single
 player comes back when the level starts, a coop host (blue) sends heavy props to the partner all
 the time so they don't arrive in one stalling burst, and a coop partner stays connected when Steam
-can't confirm their logon. **Don't sleep when unfocused** (*Settings > Performance > Fixes*) is allowed
+can't confirm their logon. **Render scale** and **Intensity** (*Settings > Video*) are allowed at
+any value, like **Brightness**. **Don't sleep when unfocused** (*Settings > Performance > Fixes*) is allowed
 too: it only keeps the game at full speed while its window isn't focused. None of these change
 gameplay.
 
@@ -103,16 +103,13 @@ performance fixes** switch turns them all off or on at once.
 
 ### Not yet approved: allowed in a run, but the badge says so
 
-- **Render scale** below 100% and **Intensity** other than 1.0 (*Settings > Video*). At 100% and
-  1.0 they don't touch the badge. **Brightness** is the game's own setting and never does.
 - **Modpacks**: files mounted over the game's (see [Mods and modpacks](Mods-and-modpacks#modpacks)). Verifiers
   haven't approved them, so while at least one modpack is loaded the badge says "modpacks not
   verified" (or "unverified" next to another reason), and times still count. With none loaded,
   modpacks don't touch the badge.
 
-A stock setup's badge reads **Run · legal**. It stays that way as long as you keep Render scale at
-100% and Intensity at 1.0 and load no modpack. The [pre-run check](#the-pre-run-check) does each of
-these for you.
+A stock setup's badge reads **Run · legal**. It stays that way as long as you load no modpack. The
+[pre-run check](#the-pre-run-check) takes them out for you.
 The badge is about your setup: the client itself isn't approved for submissions to the boards yet.
 
 ### Practice only: off in Run mode

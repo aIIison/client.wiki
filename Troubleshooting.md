@@ -51,9 +51,8 @@ report: the same reason is in its issues list.
 Switch to **Practice** with the Run / Practice switch in the pause menu or the main menu.
 
 **The badge says "Run · fixes not verified".**
-Something verifiers haven't approved yet is on: Render scale below 100% or Intensity other than 1.0.
-The performance fixes, Newer DXVK and No shadows on the portal gun are approved and don't affect the
-badge. A loaded
+Something verifiers haven't approved yet is on. The performance fixes, Newer DXVK, No shadows on
+the portal gun, Render scale and Intensity are approved and don't affect the badge. A loaded
 modpack shows as "modpacks not verified" instead. See [What counts as a legal run](What-counts-as-a-legal-run).
 
 **Newer DXVK changed nothing.**
