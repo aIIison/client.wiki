@@ -7,8 +7,8 @@ is *Settings > Client > HUD > HUD*.
 
 | Element | What it shows |
 |---|---|
-| **Timer** | The chamber's name, the time, your gap to the comparison, the splits with their possible time save and golds, and the sum of best (challenge mode only) |
-| **Status chips** | The run badge ("Run · legal" and so on) and a "Recording demo" chip while a demo records |
+| **Timer** | The chamber's name, the time, your gap to the comparison, the splits under a row of column names (Split, Time, Delta, Save, and Partner in coop) with their possible time save and golds, and the sum of best (challenge mode only) |
+| **Status chips** | The run badge ("Run · legal" and so on, or "Demo" while a demo plays) and a "Recording demo" chip while a demo records |
 | **Inputs** | The keys and buttons you hold: W, A, S, D, Space, Duck, M1 and M2 |
 | **Speed** | Your speed in u/s, with a meter, and the horizontal and vertical parts |
 | **Attempt** | The attempt number, session best, finished attempts, and resets by segment (challenge mode only) |
@@ -17,7 +17,7 @@ is *Settings > Client > HUD > HUD*.
 | **Angles** | Where you look: pitch and yaw (roll too, if you turn it on) in degrees |
 | **Velocity** | Your velocity along X, Y and Z in u/s; the Speed element shows its length |
 | **Performance** | Your frame rate; turn on more to see the frame time, the 1% low, the slowest and fastest frames, and graphs of the frame time and frame rate |
-| **Jump stats** | Practice only. Your last jump: the speed you gained or lost in the air, your takeoff speed, and how far and how high it went |
+| **Jump stats** | Practice only. Your last jump: the speed you gained or lost in the air, your takeoff speed, and how far and how high it went. Before your first jump each shows a dash |
 | **Strafe sync** | Practice only. How well your mouse turns matched your strafe keys during the jump, in percent |
 | **Coop connection** | Coop only. Your ping, packet loss and choke to your partner. It says **Good**, or **Lagging** in orange when the connection is the problem |
 
@@ -68,32 +68,36 @@ that fits what you are playing, and you can place and set up the elements differ
 Open it from the pause menu with **HUD layout**, or from *Settings > Client > HUD* with the **Edit
 layout** button.
 
-Every element the layout shows has a frame with its name; hidden elements aren't drawn. **Drag** an
+Every element the layout shows has a frame with its name; hidden elements aren't drawn. The coop
+connection is drawn in solo too, dimmed and marked **Coop only**, so you can place it. **Drag** an
 element to move it; it snaps to the screen's
 edges, the centre lines, a safe margin and to other elements, with guides showing what it lines up
 with. Elements always stay on the screen: one dropped past an edge, or made bigger next to one, moves
 back inside.
 
-The bar (at the top; it moves to the bottom when an element sits in its way) has:
+The selected element has a small square on its bottom-right corner. **Drag the square** to make the
+element smaller or larger; its edge snaps to the same lines as a move does, and the **Size** option
+follows.
+
+The bar sits at the bottom of the screen, or at the top when elements sit in its way there. On a
+narrow screen (4:3) it takes two rows. Above it, a line of keys reminds you of **Tab**, the arrow
+keys, **Alt** and **Ctrl Z**; it fades while you drag. The bar has:
 
 | Control | What it does |
 |---|---|
 | **Challenge mode** / **Fullgame** / **Practice** | Picks the layout to edit. A dot marks the one **In use now** |
 | **Edit all layouts** | While it is on, every change lands in all three layouts at once: adding, removing, moving, resizing, restyling and resetting. The other two layouts light up to show it. A move or an option changes only that in the others, so an element hidden there stays hidden |
-| The selected element's name and position | Shows where it is |
-| Arrow keys (**Nudge**) | Move the selected element one pixel, ten with Shift |
-| **Reset** | Puts the selected element back to its default place and options |
-| **Copy to all** | Copies the selected element's place, visibility and options into the other two layouts |
-| **Remove** (**Delete**) | Hides the selected element in this layout. Bring it back with **Add element** |
 | **Add element** | Opens the element picker (see below) |
 | **Reset layout** | Puts every element of this layout back (**Reset all layouts** with **Edit all layouts** on) |
-| **Copy to all layouts** | Makes the other two layouts exactly like this one. **Cancel** undoes it |
+| **Copy to all layouts** | Makes the other two layouts exactly like this one |
 | **Share** | Exports this layout or imports someone else's (see below) |
+| **Undo** (**Ctrl+Z**) | Takes back the last **Remove**, **Reset**, **Reset layout**, **Copy to all** or **Copy to all layouts**, one step at a time |
 | **H** (**Hide**) | Hides the bar so you can see the layout. **H** again shows it |
 | **Cancel** | Closes and puts every layout back as it was when you opened the editor. **Edit all layouts** is off again the next time it opens |
 | **Done** | Saves and closes |
 
-Hold **Alt** while dragging to move freely without snapping. **Tab** selects the next element.
+Hold **Alt** while dragging to move or resize freely without snapping. **Tab** selects the next
+element, and the arrow keys (**Nudge**) move it one pixel, ten with Shift.
 
 ### Adding elements
 
@@ -141,14 +145,22 @@ What an import never does:
 ![The options panel for the timer](images/guide-hud-options.png)
 
 Select an element and the **options panel** opens beside it, on the side of the screen away from
-the element. Every change shows at once and is saved with the layout you are editing, so an
+the element. Its top names the element and where it sits, with three buttons:
+
+| Button | What it does |
+|---|---|
+| **Reset** | Puts the element back to its default place and options |
+| **Copy to all** | Copies its place, visibility and options into the other two layouts (not shown while **Edit all layouts** is on) |
+| **Remove** (**Delete**) | Hides it in this layout. Bring it back with **Add element** |
+
+Every change shows at once and is saved with the layout you are editing, so an
 element can look different in each layout. **Cancel** puts the options back too.
 
 Every element has these, the fullgame timer and mods' elements included:
 
 | Option | What it does |
 |---|---|
-| **Size** | Makes the element smaller or larger (50% to 200%). It grows from the corner or edge it is attached to |
+| **Size** | Makes the element smaller or larger (50% to 200%). It grows from the corner or edge it is attached to. **-** and **+** go in steps of 10%; the corner square sets any whole percent |
 | **Opacity** | Makes the whole element see-through (20% to 100%) |
 | **Background** | Turns the dark panel behind the element on or off. Without it the text gets a soft shadow |
 

@@ -56,14 +56,17 @@ imported from your board runs (see [Challenge mode](Challenge-mode#your-times-fr
 so **Best segments** and the sum of best work before you play a chamber here. After that, the
 splits of your board PB count as best segments too wherever you have no faster one.
 
-In coop, the timer also shows your **Partner**'s delta.
+In coop, the timer also shows your **Partner**'s delta on its own line, marked with your partner's
+robot colour, and the splits get a **Partner** column beside your own delta.
 
 ## The ghost
 
 The ghost races the run your splits compare against. It is drawn in the world as your own player
-model (Chell, or the robot you play in coop) without its textures: one flat, see-through blue,
-with a short trail. It fades out as you come close, so it never covers your view. If the game
-can't draw the model, the ghost is a flat blue figure with an outline instead. With
+model (Chell, or the robot you play in coop) without its textures: one flat, see-through colour,
+with a short trail. The colour says which run it is: blue for your **PB**, gold for the **WR** and
+mint for a **Board run**, and a small label with the same name floats above its head. It fades out
+as you come close, so it never covers your view. If the game can't draw the model, the ghost is a
+flat figure in the same colour with an outline instead. With
 **Personal best** it is your own best run; with **World record** or
 **Board run** it is that run, built from its demo. It stays that run through restarts and finishes,
 until you pick another comparison.
@@ -79,6 +82,8 @@ until you pick another comparison.
 - The ghost follows the timer. If a run's demo started late, some way into the elevator, the ghost
   waits there until the timer catches up. It also races the run of a demo you watch.
 - The ghost never changes your run. It is a drawing only.
+
+![The three ghost colours and labels](images/guide-ghost-races.png)
 
 ## Auto-restart
 
