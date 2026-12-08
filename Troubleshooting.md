@@ -55,6 +55,10 @@ Something verifiers haven't approved yet is on. The performance fixes, Newer DXV
 the portal gun, Render scale and Intensity are approved and don't affect the badge. A loaded
 modpack shows as "modpacks not verified" instead. See [What counts as a legal run](What-counts-as-a-legal-run).
 
+**The badge says "Run · not legal" but cheats are off.**
+`sv_cheats` or the timescale was changed earlier in the attempt or run going on, so it can't count.
+Restart or start a new attempt and the badge clears. See [What counts as a legal run](What-counts-as-a-legal-run#the-run-badge).
+
 **Newer DXVK changed nothing.**
 It takes effect at the next start, and is Windows only for now.
 
