@@ -236,6 +236,7 @@ folder, where your own pictures go.
 | **Colour** | As `#RRGGBB`, white by default; `#00FF00` is green. Anything else keeps the default. It tints a crosshair picture too; white keeps the picture's own colours |
 | **Opacity** | 0 (unseen) to 255 (solid) |
 | **Centre dot** | A dot on the centre as well as the arms |
+| **Hide the portal indicator** | Off by default. On, no portal indicator is drawn at all: neither the game's brackets nor your own, whether **Custom portal indicator** is on or not. Like any on/off row it can be given a key on the Controls page |
 | **Portal indicator pictures** | A folder in `crosshairs` holding four PNG files, `blue_placed`, `blue_empty`, `orange_placed` and `orange_empty`, drawn in place of the shapes: each side as far from the centre as the shapes' sides. **Shapes** by default; a set missing a file isn't listed |
 | **Portal indicator style** | Brackets like the game's (dim while the portal isn't placed), bars or squares (an outline while it isn't) |
 | **Blue portal colour**, **Orange portal colour** | Each side's colour as `#RRGGBB` |
