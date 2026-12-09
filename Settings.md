@@ -155,6 +155,11 @@ Split triggers split chambers at custom points, from the trigger sets on the
 | **Experimental categories** | Adds Single Player SLA and its chapters to the categories. Menuing is timed there, and the client's own menu makes those times differ from the stock game's |
 | **Single player start** | How Single Player and chapter 1 runs start: **New game**, **Container Ride save** or **Vault save** |
 
+### Coop
+| Row | What it does |
+|---|---|
+| **Always show partner's view** | Keeps your coop partner's view open the whole time, as if you held the Remote view key, through level changes, restarts and respawns. Your own Remote view key still works, and turning the row off while you hold it leaves the view open until you let go. Allowed in runs: it is the game's own view. Off by default |
+
 ## Practice
 
 ### Practice tools

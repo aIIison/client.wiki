@@ -150,6 +150,13 @@ game holds still for a moment while orange's demo starts, so the drop isn't cut 
 moment there's no pause screen, board or menu. It is always on, there's nothing to set, and it
 counts in runs. With a partner who doesn't use the client, coop plays as the stock game.
 
+## Your partner's view
+
+The Remote view key (*Controls > Coop*) shows your partner's view while you hold it. To keep it
+open all the time, turn on *Settings > Timer & splits > Coop > Always show partner's view*: the
+view stays up through level changes, restarts and respawns, with no bind to hold it down. Your
+Remote view key still works next to it. It counts in runs, since it is the game's own view.
+
 ## In the HUD and the finish panel
 
 The [HUD](The-HUD-and-the-HUD-editor) works for the host and for the guest (orange). The timer shows your partner's
