@@ -30,7 +30,7 @@ It reads:
 | **Run · fixes not verified** | Something the client does that verifiers haven't approved yet is on (see below) |
 | **Run · modpacks not verified** | A modpack is loaded; verifiers haven't approved modpacks yet |
 | **Run · unverified mods** | A native mod is loaded |
-| **Run · unverified plugins** | A server plugin such as SourceAutoRecord runs in the game |
+| **Run · unverified plugins** | A server plugin such as SourceAutoRecord runs in the game (see [Server plugins](#server-plugins)) |
 | **Run · unverified** | More than one of the reasons above, or the client can't read the game's `sv_cheats` or timescale and so can't vouch for the run |
 | **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on |
 | **Practice** | You are in Practice mode |
@@ -41,6 +41,18 @@ whole attempt or run not count. The badge says so until it is over: it clears wh
 start a new attempt, when a map loads outside a run, or when you switch between Run and Practice.
 After a finish it stays until the next start, so it agrees with the run-finished panel. The game's
 loading screens don't count, and Solo Co-op runs, which may keep `sv_cheats` on, are never marked.
+
+## Server plugins
+
+The client doesn't run other server plugins. A plugin such as SourceAutoRecord that is set up in
+the game's `addons` folder isn't loaded while the client runs: the client keeps it out as the game
+starts, and says so with a message when the main menu comes up. Your `addons` folder stays as it
+is, so the plugin loads again when you start Portal 2 without the client. A plugin kept out
+doesn't affect your runs.
+
+This works on Windows. On Linux the client can't keep plugins out yet, so a plugin there still
+loads and the badge shows **Run · unverified plugins**; remove it from the `addons` folder for
+runs that count.
 
 ## The pre-run check
 
