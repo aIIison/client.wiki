@@ -168,7 +168,7 @@ And each one has its own:
 
 | Element | Options |
 |---|---|
-| **Timer** | **Chamber name**, **Pace** (your gap to the comparison), **Comparison** (the "vs PB 9.42" line), **Splits shown** (0 to 16; the next split always stays in view), **Decimal places** (1 or 2), **Sum of best**, **Possible time save**, **Gold highlight** |
+| **Timer** | **Chamber name**, **Pace** (your gap to the comparison), **Comparison** (the "vs PB 25.45" line), **Splits shown** (0 to 16; the next split always stays in view), **Decimal places** (1 or 2), **Sum of best**, **Possible time save**, **Gold highlight** |
 | **Status chips** | **Run status**, **Recording demo** |
 | **Inputs** | **Movement keys** (W, A, S, D), **Jump**, **Duck**, **Mouse buttons** |
 | **Speed** | **Meter**, **Horizontal speed**, **Vertical speed**, **Meter full at** (the speed that fills the meter, 500 u/s by default) |
