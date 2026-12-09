@@ -220,8 +220,9 @@ See [Practice mode](Practice-mode).
 
 ### Crosshair
 Your own crosshair and portal indicator in place of the game's. Both are off by default and
-allowed in runs. Like the game's, they show only where the game would show its crosshair: not before
-you have the portal gun, while dead, in cutscenes, while loading or in the pause menu. The section's heading shows a preview of both, twice their size, which follows
+allowed in runs. Like the game's, they show only where the game would show its crosshair: not while
+the game hides its HUD (waking up, cutscenes, camera views), while dead, while loading or in the
+pause menu. The section's heading shows a preview of both, twice their size, which follows
 every change, and an **Open folder** button that opens the `crosshairs` folder in your user data
 folder, where your own pictures go.
 
