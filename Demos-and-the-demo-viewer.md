@@ -130,9 +130,9 @@ To keep the HUD but hide the playback bar, press **C** (or **Hide bar**). **C** 
 back; **H** still hides everything, and brings back the HUD without the bar. Both are also on the
 Controls page under **Demos**, for a key of your own.
 
-After either, a small **Show the bar** (or **Show the demo UI**) button at the bottom says which
-key brings it back. It fades out after a few seconds and comes back when you move the mouse; click
-it to bring everything back.
+Hiding leaves nothing on screen: press the same key to bring it back. While the bar shows, the HUD
+elements at the bottom of the screen (such as speed and inputs) move up so the bar doesn't cover
+them; with the bar hidden they slide back to their own places.
 
 ## The playback bar
 
@@ -148,7 +148,7 @@ seek bar you can click. The buttons:
 | **Frame** | F | One frame forward |
 | **Slower** / **Faster** | Down / Up arrow | Changes the speed, shown between them |
 | **Blue: name** / **Orange: name** | B | A coop run from a board: switches to that player's side |
-| **Hide bar** | C | Fades out only the bar; the HUD stays. **C** brings it back |
+| **Hide bar** | C | Fades out only the bar; the HUD stays, and its bottom elements move back down. **C** brings it back |
 | **Hide UI** | H | Fades out the bar, the HUD and notices; **H** brings them back |
 | **Stop** | Esc | Ends the demo |
 
