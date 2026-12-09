@@ -68,6 +68,26 @@ about your setup only; the client itself is still waiting for the verifiers' app
 check's bottom line says. The check closes on its own when a level starts from
 the menus, or when the game resumes from the pause menu.
 
+### Before a run starts
+
+![The pre-run check holding a challenge mode start](images/guide-pre-run-check-start.png)
+
+You don't have to remember to open it. In **Run** mode, when something is in the way, the check
+comes up by itself before anything that could count starts: **Play** or **Continue** for a
+challenge mode chamber, **Next chamber**, **Select chamber** in the pause menu, **Restart** (the
+key, the pause menu's or the run-finished panel's), and **Play** or **Continue** on the Fullgame
+screen. The start waits behind it. Fix what you can, then:
+
+- **Play anyway** (or **Play** once everything is fixed) starts it. Whatever is left shows on
+  the run's badge, as before.
+- **Cancel** (Esc) doesn't start anything.
+
+It only asks once for the same problems: after **Play anyway**, restarts and later starts with
+the same problems go straight ahead. It asks again when the problems change, or when they come
+back after a start that had none. A restart in the middle of a chamber pauses the game while
+the check is up, and lets it run again when you choose. Starts in **Practice** mode, and starts
+with nothing in the way, never stop here.
+
 ## Which attempts count
 
 An attempt is saved, counts as a PB and may be submitted only when the badge had none of these at
