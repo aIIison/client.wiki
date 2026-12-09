@@ -50,7 +50,7 @@ The whole list works without the mouse. The keys are listed under the list:
 | **Left**, **Right** | Change the value: a switch goes off or on, a number steps down or up (hold **Shift** for ten steps), a choice moves to the previous or next entry |
 | **Enter** or **Space** | Switch a toggle, open a choice's list, or wait for a key on a key row |
 | **Delete** | Reset the row |
-| **Shift+Enter** | Open the row's **Key & conditions…** menu |
+| **Shift+Enter** | Open the row's **Key & conditions** menu, as a right click on the row does |
 | **Page Up**, **Page Down** | Scroll to the previous or next section; past the last one the next page, and before the first one the previous page at its last section |
 | **Esc** | Clear the search, or leave Settings |
 
@@ -59,9 +59,13 @@ work the same way ([Mods and modpacks](Mods-and-modpacks)).
 
 ### A row's menu: where it acts, and its keys
 
-Right-click a row, or use its **Key & conditions…** button (the key at the end of the row), for its menu (**Shift+Enter** on the
-keyboard). The menu's first line says what it is for. In the open menu, Up and Down move, Enter or
+Right-click a row for its **Key & conditions** menu (**Shift+Enter** on the keyboard; the hints
+under the list name both). Rows have no button for it. The menu opens under the row's controls
+and the row stays highlighted while it is open. Right-clicking a row that has no menu does nothing.
+The menu's first line says what it is for. In the open menu, Up and Down move, Enter or
 Space picks, and Esc closes it.
+
+![A row's Key & conditions menu, opened by a right click](images/settings-row-menu.png)
 
 **Only in** limits where the row acts. There are three groups, and you can tick any mix:
 
@@ -94,13 +98,13 @@ A number row's key has the same three choices, for two values you give it:
 
 Picking one opens a bar at the top of the page: the three choices again (change your mind there),
 **First value** (the row's value now) and **Second value**, then **Choose a key**. The number rows
-on the game option pages, such as the field of view or the volume, have the same bar behind their
-key button. A number key you made with an earlier build keeps working as **Toggle**.
+on the game option pages, such as the field of view or the volume, open the same bar on a right
+click or **Shift+Enter**. A number key you made with an earlier build keeps working as **Toggle**.
 
 ![The bar that gives Console height a key](images/settings-number-key.png)
 
-The menu opens above its button when there isn't room for it below, so a row at the bottom of a
-page shows all of it.
+The menu opens above the row's controls when there isn't room for it below, so a row at the
+bottom of a page shows all of it.
 
 Picking one opens [Controls](Controls) and scrolls it down to the new row under **Setting binds**,
 already waiting for the key. Those keys
@@ -339,8 +343,8 @@ chamber, your last practice map) are not listed.
 
 These pages use the keys of [By keyboard](#by-keyboard), the hints under the list name them: **Up**
 and **Down** go through the whole page, and **Page Up** and **Page Down** scroll from section to
-section. Two differ: **Delete** on a key row of [Controls](Controls) clears the action's keys, and **Shift+Enter** on a number opens
-its **Key & conditions…** bar. **Ctrl+Z** undoes the last Clear, Reset of an action's keys or
+section. Two differ: **Delete** on a key row of [Controls](Controls) clears the action's keys, and a right click or **Shift+Enter** on a
+number opens its **Key & conditions** bar. **Ctrl+Z** undoes the last Clear, Reset of an action's keys or
 Restore defaults.
 
 - **Reset** on a row puts it back to the game's default (the client's for **Portal visibility

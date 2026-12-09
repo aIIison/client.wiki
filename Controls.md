@@ -8,7 +8,7 @@ included. It is one list: **Mouse** first, then the key sections below, then **S
 Section **Mouse**: **Mouse sensitivity** (how far the view turns for each count of the mouse, 0.01
 to 20), **Invert mouse** (moving the mouse forward looks down) and **Raw input** (reads the mouse
 directly, without the system's acceleration). Each has **Reset**, and **Mouse sensitivity** has
-**Key & conditions…** like the other numbers ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)).
+**Key & conditions** on a right click or **Shift+Enter**, like the other numbers ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)).
 
 ## How the keys are saved
 
@@ -71,7 +71,7 @@ defaults.
 **Setting binds**, the last section, lists the keys you gave to settings: a switch's **Toggle**,
 **On while held** or **Off while held**, and a number's two values. It is always in the list on the
 left; while it has none it says how to add one. When you pick a bind in a setting's key menu, or
-**Choose a key** in a number's **Key & conditions…** bar, Controls scrolls down to the new row,
+**Choose a key** in a number's **Key & conditions** bar, Controls scrolls down to the new row,
 which waits for the key and stays in view until you press one or cancel. You can clear these keys
 there or from the row's own menu ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)). A row
 goes away when its last key is cleared. A number's key is named by its values: "Console height: 40 / 60"
