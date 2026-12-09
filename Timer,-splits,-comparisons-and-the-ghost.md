@@ -29,8 +29,8 @@ Like in LiveSplit, the splits also show:
   lights up for a moment. Golds are saved only from runs that count (see
   [What counts as a legal run](What-counts-as-a-legal-run)).
 - **Sum of best**: your best segments added up, with this run's golds in it and the time from the
-  last split to the finish. It shows a dash until every one of them has a best segment. The route is your PB's splits, or the chamber's
-  split triggers while you have no PB.
+  last split to the finish. It shows a dash until every one of them has a best segment. The route is the chamber's split
+  triggers, or your PB's splits when they have some the triggers don't.
 
 Each of the three has its own switch in the HUD editor ([The HUD](The-HUD-and-the-HUD-editor)).
 
@@ -54,7 +54,13 @@ Board tab says which run it is and how far its splits got. The golds on the run-
 splits where you beat your best segment. Your best segments start with the ones the first start
 imported from your board runs (see [Challenge mode](Challenge-mode#your-times-from-the-boards)),
 so **Best segments** and the sum of best work before you play a chamber here. After that, the
-splits of your board PB count as best segments too wherever you have no faster one.
+splits of your board PB count as best segments too wherever you have no faster one. A board run
+recorded with older split triggers can miss a split; its time over two of your splits then
+isn't a best segment.
+
+A board run's splits (your board PB, the WR or a **Board run**) come from the boards when they
+have splits of the same names. Otherwise, with split triggers that are all zones (such as your
+own), they come from the run's demo: the times the run went through each zone.
 
 In coop, the timer also shows your **Partner**'s delta on its own line, marked with your partner's
 robot colour, and the splits get a **Partner** column beside your own delta.

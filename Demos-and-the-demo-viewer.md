@@ -110,8 +110,8 @@ against*, see [Timer and ghost](Timer,-splits,-comparisons-and-the-ghost)) stays
 follows the demo itself, so it stays right when you pause, change the speed or jump forward or
 back. Going back clears the splits the demo hasn't reached yet.
 
-- For your own demos the final time is the attempt's time. For a board run it is the demo's
-  length.
+- For your own demos the final time is the attempt's time. For a board run it is its time on
+  the board. The demo's last frame shows the final time and its delta.
 - Splits come from the chamber's split triggers. A chamber whose splits need more than zones (a
   button, a portal) shows the time and the final comparison, without splits.
 - A watched run is never saved: it doesn't count as an attempt, a PB or a gold.
