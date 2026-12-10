@@ -52,22 +52,38 @@ A game started for one of the client's scripted tests says **Run · not legal** 
 
 ### Settings the rules limit
 
-The speedrun rules' command list allows some game settings only within limits. The client checks
-those it can read, when you switch to Run mode and whenever one changes:
+The speedrun rules' command list allows some game settings only within limits, and bans changing
+others. The client checks every one it can read, when you switch to Run mode and whenever one
+changes, and the tickrate whenever a map loads:
 
 | Setting | Allowed |
 |---|---|
-| `fps_max` | 30–999 |
+| `fps_max` | 30–999 (so the game never runs above 1000 fps) |
 | `cl_fov` | 45–140 |
 | `cl_forwardspeed`, `cl_backspeed`, `cl_sidespeed` | 0–175 |
 | `cl_mouselook`, `cl_showpos`, `developer`, `mat_fullbright` | 0 or 1 |
-| `cl_interp` | 0.1 |
-| `cl_interp_ratio` | 2 |
+| `sensitivity`, `cl_yawspeed`, `cl_pitchspeed`, `m_yaw`, `m_pitch`, `m_forward`, `m_side`, `zoom_sensitivity_ratio`, `cl_anglespeedkey` | any number, but not NaN or infinite |
+| `rate` | left as the game set it: 10000, or the value Steam's own connection setting gave it as the game started (up to 30000) |
+| `cl_cmdrate`, `cl_updaterate` | the game's own: 30 and 20 |
+| `cl_interp`, `cl_interp_ratio` | the game's own: 0.1 and 2 |
 | `vm_debug`, `net_fakelag`, `net_fakejitter`, `net_fakeloss` | 0 |
+| Tickrate | the game's own 60 ticks a second: don't start the game with `-tickrate` |
 
-A setting outside its limits makes the badge **Run · not legal**, with a reason such as "fps_max is
-outside the rules (allowed 30–999)". The [pre-run check](#the-pre-run-check) has a button that sets
-it to the nearest allowed value.
+Where the rules write a banned setting with a value next to it (`rate`, `cl_interp`,
+`cl_interp_ratio`), the client reads it as "don't change it": the value is the game's own.
+
+A setting outside the rules makes the badge **Run · not legal**, with a reason such as "fps_max is
+outside the rules (allowed 30–999)" or "rate was changed from the game's 30000 (the rules ban
+changing it)". The [pre-run check](#the-pre-run-check) has a button that sets it back: to the
+nearest allowed value, or to the game's own. If a setting goes outside the rules while an attempt
+or run is going, that attempt doesn't count even after you set it back, like cheats; the next
+attempt clears it.
+
+The rules also limit SourceAutoRecord's settings. The client keeps SourceAutoRecord out, and its own
+features stay within those limits: HUD readouts show at most two decimals in Run mode, and the
+field of view the client keeps through loads is `cl_fov` itself. A custom crosshair or portal
+indicator is allowed by the rules only in a setup your category's moderator approved; ask them
+before you use one in a run.
 
 ## Server plugins
 
@@ -92,12 +108,14 @@ Demos or the pause menu), or press **C** on the main menu or the pause menu, to 
 
 Each line has a button that fixes it: **Switch to Run**, **Turn cheats off**, **Set to 1**, **Turn
 off**, **Turn them off**, or for a setting outside the rules **Set to** its nearest allowed value
-(for example **Set to 999** for `fps_max`). Some fixes only take effect later, and
+(for example **Set to 999** for `fps_max`), or the game's own value for a setting the rules ban
+changing (for example **Set to 30000** for `rate`). Some fixes only take effect later, and
 the line says when instead: mods switched off go from the next start, and modpacks
 switched off in a level come out when you leave the map. A server plugin, or game settings the
 client can't read, can't be fixed from inside the game: the line says what to do at the next
-start. Cheats or a game speed that were on earlier in the attempt are already set back, so their
-lines say the next attempt clears them. Use **↑** and **↓** to pick a line, **Enter** to fix it, and **Close** (Esc) to leave.
+start, and so can a changed tickrate. Cheats, a game speed or a setting that were outside the
+rules earlier in the attempt are already set back, so their lines say the next attempt clears
+them. Use **↑** and **↓** to pick a line, **Enter** to fix it, and **Close** (Esc) to leave.
 
 With nothing left it says **Run · legal**: nothing in your setup stands in the way. The check is
 about your setup only; the client itself is still waiting for the verifiers' approval, as the
