@@ -49,8 +49,9 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
   until it opens, then goes on. It waits for your portals too: before going through a pair of your
   portals that its run went through, and before shooting its own portal where, in the run, your
   robot had just placed a portal or picked something up (on Lasers, it shoots the portal that
-  raises the stairs only once you've taken the turret out of the laser). While it waits, it turns
-  to look at you when you come near. When the chamber is done, a short notice says how long it
+  raises the stairs only once you've taken the turret out of the laser). If you're standing where
+  it waits, it waits a little further back instead of in you. While it waits, it turns to look at
+  you when you come near. When the chamber is done, a short notice says how long it
   waited for you and how many times it was moved back to its run.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
