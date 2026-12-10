@@ -133,4 +133,5 @@ started it there. That stays true after **Next**, and the end of **Watch demo** 
 same place.
 
 In coop, a guest sees "Your host's time", since the host's game times the chamber, and a line saying
-the host restarts the chamber or picks the next one.
+the host picks the next chamber. **Restart** works for the guest too and restarts for both of you
+([Coop](Coop#either-of-you-can-restart)).

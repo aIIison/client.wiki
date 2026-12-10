@@ -187,4 +187,4 @@ under it says when Blue (Atlas) and Orange (P-body) each got there. The PB, the 
 best count these checkpoints.
 
 A guest's run-finished panel shows "Your host's time", since the host's game times the chamber,
-and says the host restarts the chamber or picks the next one.
+and says the host picks the next chamber. Its **Restart** works for you too, as the Restart key does.
