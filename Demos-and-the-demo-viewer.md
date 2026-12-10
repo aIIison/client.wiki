@@ -52,9 +52,9 @@ it. The demo still plays in the game without the client.
 
 The checksum alone only catches accidents: anyone who edits a demo can work it out again. So the
 client also **signs** every demo it records when the recording ends. The signature covers the
-whole demo and a few facts about it: the worst the run badge was during the demo and why. It also
-has room for whether the game ran a scripted test and which native mods were loaded; those two
-read "unknown" until a coming update fills them in. Change one byte of the demo, or one of those
+whole demo and a few facts about it: the worst the run badge was during the demo and why, and
+each native mod that was loaded, with a fingerprint of its file. It also has room for whether the
+game ran a scripted test, which reads "unknown" until a coming update fills it in. Change one byte of the demo, or one of those
 facts, and the signature no longer holds. A release of the client signs with its own key. A build
 you made yourself signs as a "development build", which never counts as signed.
 
