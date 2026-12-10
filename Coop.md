@@ -177,6 +177,35 @@ open all the time, turn on *Settings > Timer & splits > Coop > Always show partn
 view stays up through level changes, restarts and respawns, with no bind to hold it down. Your
 Remote view key still works next to it. It counts in runs, since it is the game's own view.
 
+## Chat
+
+The client draws coop chat itself, in place of the game's chat. New lines fade in at the bottom
+left and push the older ones up. Each line stays 12 seconds by default (*Settings > General >
+Chat > Seconds a chat line stays*), and at most eight show at once.
+
+![The chat feed](images/chat-feed.png)
+
+Your **Chat** and **Team chat** keys (*Controls > Coop*) open the chat box. It doesn't pause the
+game. The last lines show above the line you type, and the mouse wheel scrolls back through them.
+In the box:
+
+- **Enter** sends the line and **Esc** closes the box.
+- Click and drag to select, **Shift** with the arrow keys extends the selection, **Ctrl+A** selects
+  everything and **Ctrl+Left** / **Ctrl+Right** jump a word.
+- **Ctrl+C**, **Ctrl+X** and **Ctrl+V** copy, cut and paste with the system clipboard.
+- You can select the chat lines above the box too, and **Ctrl+C** copies them.
+
+![The chat box with lines selected](images/chat-box.png)
+
+Some lines never show, because nobody wrote them:
+
+- the name changes of a [recorded partner](Practice-mode), which takes its runner's name and gives it back;
+- the sync lines a partner's SourceAutoRecord sends;
+- the join, leave and team lines the game itself hides, and whatever its own chat filter hides.
+
+Real chat from your partner always shows. To go back to the game's own chat, turn off *Settings >
+General > Chat > Client chat*. With the HUD turned off, the game's chat is back too.
+
 ## In the HUD and the finish panel
 
 The [HUD](The-HUD-and-the-HUD-editor) works for the host and for the guest (orange). The timer shows your partner's

@@ -339,6 +339,12 @@ Two more server fixes from SourceAutoRecord are always on, allowed in runs, and 
 The client keeps the game's developer messages on (they show dimmed in the console) and turns the
 game's physics penetration error boxes off. Neither is a setting, and neither changes gameplay.
 
+### Chat
+| Row | What it does |
+|---|---|
+| **Client chat** | Shows coop chat in the client's own feed and chat box, where you can select, copy and paste, in place of the game's chat. Off brings the game's own chat back. See [Coop](Coop) |
+| **Seconds a chat line stays** | How long a chat line stays in the feed before it fades (1 to 60 seconds, 12 by default) |
+
 ### Updates
 | Row | What it does |
 |---|---|
