@@ -48,11 +48,7 @@ The client doesn't run other server plugins. A plugin such as SourceAutoRecord t
 the game's `addons` folder isn't loaded while the client runs: the client keeps it out as the game
 starts, and says so with a message when the main menu comes up. Your `addons` folder stays as it
 is, so the plugin loads again when you start Portal 2 without the client. A plugin kept out
-doesn't affect your runs.
-
-This works on Windows. On Linux the client can't keep plugins out yet, so a plugin there still
-loads and the badge shows **Run · unverified plugins**; remove it from the `addons` folder for
-runs that count.
+doesn't affect your runs. This works the same on Windows and Linux.
 
 ## The pre-run check
 
