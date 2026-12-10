@@ -50,11 +50,23 @@ checksums of the game's script and pack files, and the timer's start, splits, pa
 It is written in the same layout SourceAutoRecord uses, so the tools verifiers already use read
 it. The demo still plays in the game without the client.
 
+The checksum alone only catches accidents: anyone who edits a demo can work it out again. So the
+client also **signs** every demo it records when the recording ends. The signature covers the
+whole demo and a few facts about it: the worst the run badge was during the demo and why. It also
+has room for whether the game ran a scripted test and which native mods were loaded; those two
+read "unknown" until a coming update fills them in. Change one byte of the demo, or one of those
+facts, and the signature no longer holds. A release of the client signs with its own key. A build
+you made yourself signs as a "development build", which never counts as signed.
+
+The key ships inside the client, so the signature stops casual editing, not someone determined to
+dig the key out. SourceAutoRecord's signature has the same limit.
+
 The card's **Verification** block reads it from the selected file. While it does, each line says
 "Checking…"; a line with nothing to show has "—".
 
 | Line | What it shows |
 |---|---|
+| **Signature** | "Valid (release build)" (in green), "Development build" for a demo from a build of your own, "Missing" for a demo recorded before signatures or by something else, or "Invalid (edited after sealing)" (in red) |
 | **Checksum** | "Checksum matches", "Changed after it was recorded" (in red), or "No verification data" for a demo from elsewhere |
 | **Client** | The client's version, the mode, and the run badge's status for the demo |
 | **Settings** | How many settings differ from the defaults at the start, and how many changed during the demo |
