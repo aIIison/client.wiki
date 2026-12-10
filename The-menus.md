@@ -106,6 +106,11 @@ game's console as usual, with completion. Keys: Enter runs, Tab completes, the u
 walk the history, Ctrl A selects all, Ctrl C copies, Ctrl F filters, Esc closes. A right click on a
 line offers **Copy** and **Select all**.
 
+Completion lists 8 matches at a time. Tab goes through all of them, and the list scrolls along;
+Shift Tab goes back. After a command and a space it offers what the game itself offers for that
+command, such as map names after `map` or demos after `playdemo`. The game's developer messages
+are on.
+
 *Settings > General > Console > Console height* sets how far down the screen it reaches;
 **Lines at the top left** and **Seconds at the top left** set how many recent lines show at the
 top left of the screen during play, and for how long (see [Settings](Settings#console)).
