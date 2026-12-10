@@ -63,7 +63,7 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
   the time it waited (see [Challenge mode](Challenge-mode)). Turn **Wait for me** off to
   have it keep to its run's time instead, as if you were as fast as its runner's partner.
 - If you're faster than its run, it doesn't hurry: you wait for it, as you would for a real
-  partner. Turn **Skip ahead to me** on (it is off at first) and, once you've waited 3 seconds at a
+  partner. With **Skip ahead to me** on (it is on at first), once you've waited 3 seconds at a
   door, fizzler or moving part it hasn't got to yet, it skips ahead along its run to where it
   waits there, with a short notice: "Partner skipped ahead to you". It never skips past a door or
   portal of yours that isn't open yet, and it stops short of anything it does itself on the way,
