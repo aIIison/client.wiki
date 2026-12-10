@@ -29,7 +29,7 @@ It reads:
 | **Run · legal** | Nothing the client knows about is in the way |
 | **Run · fixes not verified** | Something the client does that verifiers haven't approved yet is on (see below) |
 | **Run · modpacks not verified** | A modpack is loaded; verifiers haven't approved modpacks yet |
-| **Run · unverified mods** | A native mod is loaded |
+| **Run · unverified mods** | A native mod other than the client's own is loaded |
 | **Run · unverified plugins** | A server plugin such as SourceAutoRecord runs in the game (see [Server plugins](#server-plugins)) |
 | **Run · unverified** | More than one of the reasons above, or the client can't read the game's `sv_cheats` or timescale and so can't vouch for the run |
 | **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on |
@@ -159,7 +159,9 @@ do nothing.
 
 ### Mods
 
-Content mods are always fine. A native mod turns the badge to "Run · unverified mods" unless
+Content mods are always fine. The client's own mods (the built-in LiveSplit mod) are fine as long
+as they are exactly what the client shipped; the client checks their contents. Any other native
+mod, or a changed copy of a built-in one, turns the badge to "Run · unverified mods" unless
 verifiers approve it later. A mod that declares itself practice only is off in Run mode. See [Mods
 and modpacks](Mods-and-modpacks).
 
