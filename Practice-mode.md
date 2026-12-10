@@ -43,6 +43,9 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
 - Just before it shoots a portal or presses use, it's put exactly where the run had it, so the
   shot starts from the same spot and the portal lands where the run's did, unless the world has
   changed (your own portals in the way, for example).
+- It waits for you at the exit door. If its run went through the exit door before you open it,
+  the partner stands in front of the closed door until it opens, then goes on. When the chamber is
+  done, a short notice says how long it waited for you.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
 - It follows you from chamber to chamber: **Next chamber** on the run-finished panel, a chamber
