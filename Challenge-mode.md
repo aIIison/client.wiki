@@ -116,7 +116,9 @@ The client's own run-finished panel replaces the game's scoreboard. It shows:
 - **Sum of best**, the **World record**, your **Gap to WR** and your **Board rank**,
 - each split with its time and possible time save; one where you beat your best segment (a gold)
   lights up as the panel opens,
-- **Golds**: how many new golds the run set, then how many splits it had.
+- **Golds**: how many new golds the run set, then how many splits it had,
+- **Recorded partner waited**: in a practice run with a recorded partner, how long it waited for
+  you. The row is there only when it waited.
 
 For a run that isn't saved, the gaps and the rank are greyed out: they show how the run went, but
 nothing changes.
