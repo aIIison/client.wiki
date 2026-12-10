@@ -30,7 +30,8 @@ need to be online the first time.
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
 
 **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the same choice as in
-Settings), **Wait for me** (on or off, the same as in Settings), the **Run** the partner replays
+Settings), **Wait for me** and **Skip ahead to me** (on or off, the same as in Settings), the
+**Run** the partner replays
 (its runners, and whether it's the world record or its place on the board), its **Time**, and how
 its **Demo** is doing: waiting for the board, downloading, ready, no demo of the partner's robot,
 or couldn't be downloaded. The download starts as soon as you pick the chamber, so the start is
@@ -61,6 +62,12 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
   waited for you and how many times it was moved back to its run, and the run-finished panel shows
   the time it waited (see [Challenge mode](Challenge-mode)). Turn **Wait for me** off to
   have it keep to its run's time instead, as if you were as fast as its runner's partner.
+- If you're faster than its run, it doesn't hurry: you wait for it, as you would for a real
+  partner. Turn **Skip ahead to me** on (it is off at first) and, once you've waited 3 seconds at a
+  door, fizzler or moving part it hasn't got to yet, it skips ahead along its run to where it
+  waits there, with a short notice: "Partner skipped ahead to you". It never skips past a door or
+  portal of yours that isn't open yet, and it stops short of anything it does itself on the way,
+  such as shooting a portal, which it then does as in the run. It works with **Wait for me**.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
 - It follows you from chamber to chamber: **Next chamber** on the run-finished panel, a chamber
