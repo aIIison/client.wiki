@@ -27,7 +27,8 @@ online the first time.
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
 
 Above the button, **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the
-same choice as in Settings), the **Run** the partner replays (its runners, and whether it's the
+same choice as in Settings), **Wait for me** (on or off, the same as in Settings), the **Run** the
+partner replays (its runners, and whether it's the
 world record or its place on the board), its **Time**, and how its **Demo** is doing: waiting for
 the board, downloading, ready, no demo of the partner's robot, or couldn't be downloaded. The
 download starts as soon as you pick the map, so the start is quicker.
@@ -51,8 +52,10 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
   robot had just placed a portal or picked something up (on Lasers, it shoots the portal that
   raises the stairs only once you've taken the turret out of the laser). If you're standing where
   it waits, it waits a little further back instead of in you. While it waits, it turns to look at
-  you when you come near. When the chamber is done, a short notice says how long it
-  waited for you and how many times it was moved back to its run.
+  you when you come near. If it has waited 10 seconds, a short notice says what for, such as
+  "Partner waiting for airlock door 1". When the chamber is done, a short notice says how long it
+  waited for you and how many times it was moved back to its run. Turn **Wait for me** off to
+  have it keep to its run's time instead, as if you were as fast as its runner's partner.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
 - It follows you from chamber to chamber: **Next chamber** on the run-finished panel, a chamber

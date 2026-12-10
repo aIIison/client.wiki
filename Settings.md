@@ -209,6 +209,7 @@ See [Practice mode](Practice-mode).
 | **Recorded partner pull-back** | The distance, in units, beyond which the recorded partner moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
 | **Show partner pull-backs** | A short notice when the recorded partner is moved a long way back to its run (on by default); short moves are only counted, in the notice at the chamber's end |
 | **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
+| **Wait for me** | The recorded partner waits for you where its run needed you: at doors, airlocks, fizzlers and moving parts, for your portals and for what you pick up (on by default); off, it keeps to its run's time. Also on the Practice screen |
 
 ## HUD & crosshair
 
