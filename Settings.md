@@ -207,7 +207,7 @@ See [Practice mode](Practice-mode).
 | **Recorded partner** | Offers **With a recorded partner** for coop maps on the Practice screen (on by default) |
 | **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
 | **Recorded partner pull-back** | The distance, in units, beyond which the recorded partner moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
-| **Show partner pull-backs** | A short notice when the recorded partner is moved back (on by default) |
+| **Show partner pull-backs** | A short notice when the recorded partner is moved a long way back to its run (on by default); short moves are only counted, in the notice at the chamber's end |
 | **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
 
 ## HUD & crosshair

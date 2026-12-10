@@ -39,14 +39,19 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
   presses buttons by the game's own rules.
 - If it strays a little from where the run had it, it's steered back smoothly. Further than the
   **Recorded partner pull-back** distance, or on the wrong side of a portal, it's moved back at
-  once, and a short notice says so. Turn the notice off with **Show partner pull-backs**.
+  once. A short notice says so when the move is a long one; turn it off with **Show partner
+  pull-backs**.
 - Just before it shoots a portal or presses use, it's put exactly where the run had it, so the
   shot starts from the same spot and the portal lands where the run's did, unless the world has
   changed (your own portals in the way, for example).
 - It waits for you at doors, airlock doors, fizzlers and moving parts such as stairs, the exit
   door too. If its run went through one before you open it, the partner stands in front of it
-  until it opens, then goes on. While it waits, it turns to look at you when you come near. When
-  the chamber is done, a short notice says how long it waited for you.
+  until it opens, then goes on. It waits for your portals too: before going through a pair of your
+  portals that its run went through, and before shooting its own portal where, in the run, your
+  robot had just placed a portal or picked something up (on Lasers, it shoots the portal that
+  raises the stairs only once you've taken the turret out of the laser). While it waits, it turns
+  to look at you when you come near. When the chamber is done, a short notice says how long it
+  waited for you and how many times it was moved back to its run.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
 - It follows you from chamber to chamber: **Next chamber** on the run-finished panel, a chamber
