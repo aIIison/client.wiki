@@ -69,6 +69,25 @@ sees why they're unavailable. When the host goes back to Run, your noclip turns 
 
 With a partner who plays without P2SR, each of you keeps your own mode.
 
+## Either of you can restart
+
+The **Restart** key and the pause menu's **Restart** work for the guest (orange) too, and do the
+same as when the host presses them: the chamber starts again for both of you, and the attempt ends
+as a reset on both sides, so splits, PBs and demos stay in step. In Practice mode it restarts any
+map for both of you.
+
+- **A chamber** restarts through the host's game, whether or not the host plays with P2SR: the
+  game itself lets either player restart a coop chamber.
+- **A fullgame run** (Run mode, outside challenge mode) is reset by the host's client, so as a
+  guest your Restart asks the host's game to do it. That needs a host who plays with P2SR. With a
+  host who doesn't, you see "Only the host can restart this run". A host who is in a menu or
+  loading doesn't restart, and you see that too.
+- If nothing happens within about a second, you see "The host didn't answer" (or "didn't restart
+  the level"). Press it again, or ask your partner.
+
+In Solo Co-op (split screen) both robots are on your computer, so orange's Restart bind restarts
+the same way blue's does.
+
 ## Resetting coop progress
 
 The speedrun rules ask for a full reset of your coop progress before an online coop run. A

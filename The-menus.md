@@ -56,7 +56,7 @@ Esc in a level opens the client's pause menu instead of the game's.
 | Entry | What it does |
 |---|---|
 | **Resume** | Back to the game |
-| **Restart chamber** | A new attempt, like the restart key. In a challenge mode chamber, or in any map in practice mode, where it starts the level again from its start |
+| **Restart chamber** | A new attempt, like the restart key. In a challenge mode chamber, or in any map in practice mode, where it starts the level again from its start. In coop the guest can use it too, and it restarts for both of you ([Coop](Coop#either-of-you-can-restart)) |
 | **Select chamber** | Another chamber, still in challenge mode. See below |
 | **Swap host** | In coop with a partner on the client: you both press it, and the host role goes to the guest. See [Coop](Coop#swapping-who-hosts) |
 | **Settings** | Opens Settings (HUD editor, binds, mods) |
