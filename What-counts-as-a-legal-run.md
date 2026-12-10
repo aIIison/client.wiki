@@ -32,7 +32,7 @@ It reads:
 | **Run · unverified mods** | A native mod other than the client's own is loaded |
 | **Run · unverified plugins** | A server plugin such as SourceAutoRecord runs in the game (see [Server plugins](#server-plugins)) |
 | **Run · unverified** | More than one of the reasons above, or the client can't read the game's `sv_cheats` or timescale and so can't vouch for the run |
-| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on |
+| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on; a game setting is outside the rules (see [Settings the rules limit](#settings-the-rules-limit)); a development command was used in Run mode; or the game was started for a scripted test |
 | **Practice** | You are in Practice mode |
 
 A run that had cheats on stays **Run · not legal** after you turn them off again. Turning `sv_cheats`
@@ -41,6 +41,33 @@ whole attempt or run not count. The badge says so until it is over: it clears wh
 start a new attempt, when a map loads outside a run, or when you switch between Run and Practice.
 After a finish it stays until the next start, so it agrees with the run-finished panel. The game's
 loading screens don't count, and Solo Co-op runs, which may keep `sv_cheats` on, are never marked.
+
+The client's development commands (the ones that draw in the world, move or drive a player, or
+change how a coop partner spawns) only work in Practice mode. Trying one in Run mode does nothing,
+but marks the attempt or run going on as not legal, as does one left on from Practice when you
+switch to Run. A new attempt clears it once nothing of the kind is on.
+
+A game started for one of the client's scripted tests says **Run · not legal** with the reason
+"Test mode" for the whole session. You won't see it when you start the game the usual way.
+
+### Settings the rules limit
+
+The speedrun rules' command list allows some game settings only within limits. The client checks
+those it can read, when you switch to Run mode and whenever one changes:
+
+| Setting | Allowed |
+|---|---|
+| `fps_max` | 30–999 |
+| `cl_fov` | 45–140 |
+| `cl_forwardspeed`, `cl_backspeed`, `cl_sidespeed` | 0–175 |
+| `cl_mouselook`, `cl_showpos`, `developer`, `mat_fullbright` | 0 or 1 |
+| `cl_interp` | 0.1 |
+| `cl_interp_ratio` | 2 |
+| `vm_debug`, `net_fakelag`, `net_fakejitter`, `net_fakeloss` | 0 |
+
+A setting outside its limits makes the badge **Run · not legal**, with a reason such as "fps_max is
+outside the rules (allowed 30–999)". The [pre-run check](#the-pre-run-check) has a button that sets
+it to the nearest allowed value.
 
 ## Server plugins
 
@@ -59,12 +86,13 @@ Demos or the pause menu), or press **C** on the main menu or the pause menu, to 
 **Pre-run check**. It lists everything about your setup that is in the way, in two groups:
 
 - **Keeps attempts from counting**: Practice mode, cheats, a changed game speed (now, or earlier in
-  the attempt or run going on), game settings the client can't read, a server plugin and unverified
-  mods.
-- **Counts, but shows as not verified**: loaded modpacks.
+  the attempt or run going on), game settings the client can't read, a server plugin, unverified
+  mods, a development command used in Run mode and each setting outside the rules.
+- **Counts, but shows as not verified**: loaded modpacks, and test mode in a scripted test.
 
 Each line has a button that fixes it: **Switch to Run**, **Turn cheats off**, **Set to 1**, **Turn
-off** or **Turn them off**. Some fixes only take effect later, and
+off**, **Turn them off**, or for a setting outside the rules **Set to** its nearest allowed value
+(for example **Set to 999** for `fps_max`). Some fixes only take effect later, and
 the line says when instead: mods switched off go from the next start, and modpacks
 switched off in a level come out when you leave the map. A server plugin, or game settings the
 client can't read, can't be fixed from inside the game: the line says what to do at the next
@@ -100,7 +128,7 @@ with nothing in the way, never stop here.
 
 An attempt is saved, counts as a PB and may be submitted only when the badge had none of these at
 any point from its start to its end: Practice mode, cheats, a changed timescale, an unknown game
-setup, unverified plugins or unverified mods. Fullgame runs work the same way: a run that had one
+setup, unverified plugins, unverified mods, a development command or a setting outside the rules. Fullgame runs work the same way: a run that had one
 of them isn't saved, so it never becomes your PB or sets a gold.
 The **run-finished panel** says "Saved" or "Not saved", with the reason. A run that doesn't count
 is also held back from the game's own leaderboard upload, and the panel says "Not submitted to the

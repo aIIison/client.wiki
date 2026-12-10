@@ -57,7 +57,9 @@ modpack shows as "modpacks not verified" instead. See [What counts as a legal ru
 
 **The badge says "Run · not legal" but cheats are off.**
 `sv_cheats` or the timescale was changed earlier in the attempt or run going on, so it can't count.
-Restart or start a new attempt and the badge clears. See [What counts as a legal run](What-counts-as-a-legal-run#the-run-badge).
+Restart or start a new attempt and the badge clears. It can also be a game setting outside the
+rules, such as `fps_max` above 999: click the badge to see which, and its **Set to** button puts it
+back. See [What counts as a legal run](What-counts-as-a-legal-run#the-run-badge).
 
 **Newer DXVK changed nothing.**
 It takes effect at the next start, and is Windows only for now.
