@@ -127,5 +127,10 @@ Buttons: **Restart** (R), **Next** with the next chamber's name, for example **N
 (N), **Chamber list** (B), **Watch demo** (W). Left and right choose, Enter selects, and Esc closes
 the panel and takes you back to the chamber.
 
+**Chamber list** goes back to the screen you started from: this chamber browser, or the
+[Practice screen](Practice-mode#starting-practice) at the chamber you just finished when you
+started it there. That stays true after **Next**, and the end of **Watch demo** takes you to the
+same place.
+
 In coop, a guest sees "Your host's time", since the host's game times the chamber, and a line saying
 the host restarts the chamber or picks the next one.

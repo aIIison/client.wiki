@@ -88,6 +88,11 @@ The chamber panel on the right takes the same keys as in [Challenge mode](Challe
 In coop only the host chooses. For a guest, and while a demo plays, the entry is greyed out and its
 second line says why. See [Coop](Coop).
 
+If you started from the [Practice screen](Practice-mode#starting-practice), the entry's second
+line reads **Back to the Practice screen**. It leaves the level and opens Practice at the chamber
+you are in. When you're hosting an online coop game, it shows the list above instead, so your
+partner stays with you.
+
 ## Loading screen
 
 Every load is covered by the client's own loading screen: the map's name, its chapter and a

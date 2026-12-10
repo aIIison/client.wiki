@@ -16,7 +16,10 @@ run](What-counts-as-a-legal-run).
   with your partner. The **Challenge mode** switch beside the chamber starts it in challenge
   mode, with the challenge mode timer; it stays as you leave it. Off, the chamber starts as in
   the story. **Edit triggers** starts the chamber the same way and opens its
-  [trigger editor](#trigger-view-and-trigger-editor) once you are in.
+  [trigger editor](#trigger-view-and-trigger-editor) once you are in. Going back to a chamber
+  list from a chamber you started here, with **Chamber list** on the
+  [finish panel](Challenge-mode) or **Select chamber** in the
+  [pause menu](The-menus#select-chamber), brings you back to this screen.
 
 ## A recorded partner
 
