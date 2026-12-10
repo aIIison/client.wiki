@@ -53,6 +53,13 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
 - Just before it shoots a portal or presses use, it's put exactly where the run had it, so the
   shot starts from the same spot and the portal lands where the run's did, unless the world has
   changed (your own portals in the way, for example).
+- What it does to the chamber happens as in its run: every button it pressed (by standing on it,
+  brushing past it or using it), every cube or ball it picked up or dropped. If your game doesn't
+  get the same result within a few ticks of the run's moment, the partner gets it anyway: the
+  button goes down (or up), or the object goes into (or out of) its hands. An object it was
+  carrying that gets left behind, for example when it's moved back to its run through a wall, is
+  put back in its hands. On Fling Crushers it opens the first door with its own two quick presses,
+  as its runner did, and you don't need to press anything.
 - It waits for you at doors, airlock doors, fizzlers and moving parts such as stairs, the exit
   door too. If its run went through one before you open it, the partner stands in front of it
   until it opens, then goes on. It waits for your portals too: before going through a pair of your
@@ -61,9 +68,7 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
   raises the stairs only once you've taken the turret out of the laser). If you're standing where
   it waits, it waits a little further back instead of in you. While it waits, it turns to look at
   you when you come near. If it has waited 10 seconds, a short notice says what for, such as
-  "Partner waiting for airlock door 1". Where a door needs both robots' buttons at nearly the
-  same moment (Fling Crushers' first door), it waits before pressing its own until you've pressed
-  yours ("Partner waiting for your button"). If a door it waits for still hasn't opened a minute
+  "Partner waiting for airlock door 1". If a door it waits for still hasn't opened a minute
   after the run's own wait there, it gives up and goes on with its run. When the chamber is done,
   a short notice says how long it
   waited for you and how many times it was moved back to its run, and the run-finished panel shows
