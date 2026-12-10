@@ -61,7 +61,11 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
   raises the stairs only once you've taken the turret out of the laser). If you're standing where
   it waits, it waits a little further back instead of in you. While it waits, it turns to look at
   you when you come near. If it has waited 10 seconds, a short notice says what for, such as
-  "Partner waiting for airlock door 1". When the chamber is done, a short notice says how long it
+  "Partner waiting for airlock door 1". Where a door needs both robots' buttons at nearly the
+  same moment (Fling Crushers' first door), it waits before pressing its own until you've pressed
+  yours ("Partner waiting for your button"). If a door it waits for still hasn't opened a minute
+  after the run's own wait there, it gives up and goes on with its run. When the chamber is done,
+  a short notice says how long it
   waited for you and how many times it was moved back to its run, and the run-finished panel shows
   the time it waited (see [Challenge mode](Challenge-mode)). Turn **Wait for me** off to
   have it keep to its run's time instead, as if you were as fast as its runner's partner.
