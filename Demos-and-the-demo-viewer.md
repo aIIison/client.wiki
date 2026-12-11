@@ -49,7 +49,8 @@ set for every tool that writes into demos: which client recorded it (version, a 
 files, Run or Practice mode and the run badge), every library that was loaded (the client and
 everything it loads from its folder, such as its newer DXVK, each native mod and the game's own
 files, each with a fingerprint of its file), the settings at the
-start and every change during the demo, checksums of the game's script and pack files, and the
+start and every change during the demo (your crosshair and portal indicator too, with a
+fingerprint of a picture you chose), checksums of the game's script and pack files, and the
 timer's start, splits, pauses and finish. A native mod can add its own data under its own name.
 The demo still plays in the game without the client.
 
