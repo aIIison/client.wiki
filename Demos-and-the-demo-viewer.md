@@ -43,20 +43,20 @@ If a file is gone, **Delete** only removes it from the list.
 
 ### Verification
 
-Every demo the client records carries verification data for the people who check runs: a
-checksum of the whole file, which client recorded it (version, a checksum of its files, Run or
-Practice mode and the run badge), the settings at the start and every change during the demo,
-checksums of the game's script and pack files, and the timer's start, splits, pauses and finish.
-It is written in the same layout SourceAutoRecord uses, so the tools verifiers already use read
-it. The demo still plays in the game without the client.
+Every demo the game records while the client runs, its own and the ones you start with `record`,
+carries verification data for the people who check runs, in the format the speedrun moderators
+set for every tool that writes into demos: which client recorded it (version, a checksum of its
+files, Run or Practice mode and the run badge), every library that was loaded (the client, each
+native mod and the game's own files, each with a fingerprint of its file), the settings at the
+start and every change during the demo, checksums of the game's script and pack files, and the
+timer's start, splits, pauses and finish. A native mod can add its own data under its own name.
+The demo still plays in the game without the client.
 
-The checksum alone only catches accidents: anyone who edits a demo can work it out again. So the
-client also **signs** every demo it records when the recording ends. The signature covers the
-whole demo and a few facts about it: the worst the run badge was during the demo and why, and
-each native mod that was loaded, with a fingerprint of its file, and whether the game was running
-one of the client's scripted tests. Change one byte of the demo, or one of those
-facts, and the signature no longer holds. A release of the client signs with its own key. A build
-you made yourself signs as a "development build", which never counts as signed.
+The client also **signs** every demo file when the game closes it: at the end of a recording,
+at a level change (a recording that goes through several levels is one file per level), and when
+the game quits. The signature covers every byte of the file and the list of loaded libraries.
+Change one byte and the signature no longer holds. A release of the client signs with its own
+key. A build you made yourself signs as a "development build", which never counts as signed.
 
 The key ships inside the client, so the signature stops casual editing, not someone determined to
 dig the key out. SourceAutoRecord's signature has the same limit.
@@ -66,8 +66,8 @@ The card's **Verification** block reads it from the selected file. While it does
 
 | Line | What it shows |
 |---|---|
-| **Signature** | "Valid (release build)" (in green), "Development build" for a demo from a build of your own, "Missing" for a demo recorded before signatures or by something else, or "Invalid (edited after sealing)" (in red) |
-| **Checksum** | "Checksum matches", "Changed after it was recorded" (in red), or "No verification data" for a demo from elsewhere |
+| **Signature** | "Valid (release build)" (in green), "Development build" for a demo from a build of your own, "Missing" for a demo recorded before this format or by something else, or "Invalid (edited after signing)" (in red) |
+| **Plugins** | How many libraries the demo lists ("3 recorded"), "Not signed" or "Breaks the demo data format" (in red), "SourceAutoRecord's older data" for a demo in the old layout, or "No plugin data" for a demo from elsewhere |
 | **Client** | The client's version, the mode, and the run badge's status for the demo |
 | **Settings** | How many settings differ from the defaults at the start, and how many changed during the demo |
 | **Game files** | How many game files were checked |

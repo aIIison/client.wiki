@@ -220,13 +220,13 @@ and modpacks](Mods-and-modpacks).
 
 ## Demos carry the proof
 
-Every recorded demo holds verification data: a checksum, the client's version and mode, the run
-badge's status, the settings and their changes, game file checksums and the timer's events. It
-uses SourceAutoRecord's layout, so verifiers check it with the tools they already have. The
-client also signs each demo, with the run badge's worst level and reasons inside the signed part,
-so an edited demo shows as "Invalid (edited after sealing)"; a demo from a build of your own says
-"Development build" and doesn't count as signed. The Demos screen shows both for each demo
-([Demos](Demos-and-the-demo-viewer#verification)).
+Every recorded demo holds verification data: the client's version and mode, the run badge's
+status, every loaded library with a fingerprint of its file, the settings and their changes, game
+file checksums and the timer's events. It uses the format the speedrun moderators set for every
+tool that writes into demos, so verifiers check it with their own validator. The client signs
+each demo file, so an edited demo shows as "Invalid (edited after signing)"; a demo from a build
+of your own says "Development build" and doesn't count as signed. The Demos screen shows both for
+each demo ([Demos](Demos-and-the-demo-viewer#verification)).
 
 ## Runs follow the speedrun rules
 
