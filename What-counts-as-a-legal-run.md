@@ -168,22 +168,24 @@ through loads. The game's own challenge mode popups are hidden, the game's coop 
 hidden, the game's own challenge mode timer panel is hidden unless you turn it on, SourceAutoRecord's sync chat lines are kept out of the chat, the game's background
 workshop downloads are paused while the client runs, a portal gun that went missing in single
 player comes back when the level starts, a coop host (blue) sends heavy props to the partner all
-the time so they don't arrive in one stalling burst, and a coop partner stays connected when Steam
-can't confirm their logon. **Render scale** and **Intensity** (*Settings > Video*) are allowed at
+the time so they don't arrive in one stalling burst. **Keep partners when Steam logon fails**
+(*Settings > Performance > Fixes*, on by default) keeps a coop partner connected when Steam can't
+confirm their logon. **Render scale** and **Intensity** (*Settings > Video*) are allowed at
 any value, like **Brightness**. **Don't sleep when unfocused** (*Settings > Performance > Fixes*) is allowed
 too: it only keeps the game at full speed while its window isn't focused. None of these change
 gameplay.
 
 Above 1000 fps the stock game counts every frame as at least a millisecond, so game time and
 physics run ahead of real time. The client takes that floor out while a level runs, so game time
-follows real time at any frame rate; below 1000 fps nothing changes. It is always on, has no
-setting, and is allowed in runs (#579).
+follows real time at any frame rate; below 1000 fps nothing changes. It is on by default, is
+**Real frame time above 1000 fps** in *Settings > Performance > Fixes*, and is allowed in runs on or
+off.
 
 Every row under *Settings > Performance > Performance fixes* is allowed too: the shadow, flashlight,
 occlusion, frame limiter, loading and render-queue fixes, and **Newer DXVK**. They are timing-neutral,
 measured against wall time ([the verification pass](https://github.com/aIIison/client/blob/main/docs/verification.md)), and verifiers approved
-them on conditions the client meets: Run mode counts **Shadow depth refresh rate** as off below
-30 a second, and **No shadows from in-world screens** acts only in the coop hub. The **All
+them on conditions the client meets: Run mode counts **Shadow depth refresh rate** and **Partner
+view rate** as off below 30 a second, and **No shadows from in-world screens** acts only in the coop hub. The **All
 performance fixes** switch turns them all off or on at once.
 
 ### Not yet approved: allowed in a run, but the badge says so

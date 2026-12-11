@@ -286,7 +286,7 @@ switches every fix below off or back on at once, for comparing the game with and
 | Row | What it does |
 |---|---|
 | **All performance fixes** | Switches all the rows below |
-| **Steadier frame limiter** | Keeps frames on the frame cap's schedule, so the game runs at your `fps_max` instead of about 2% below it; game time stays real time |
+| **Steadier frame limiter** | Times each frame from when the last one was due, so the game runs at your `fps_max` instead of about 2% below it. A late frame starts the timing over: no extra frames are run to catch up, and game time stays real time |
 | **Shadow receiver cache** | Skips rebuilding unchanged projected-light shadow receivers |
 | **Keep multicore rendering** | Keeps the game's multicore rendering on |
 | **Faster flashlight flush** | Flushes flashlight surfaces faster |
@@ -294,9 +294,9 @@ switches every fix below off or back on at once, for comparing the game with and
 | **Skip empty occlusion pass** | Skips the occlusion pass on maps without occluders |
 | **No shadows from in-world screens** | Keeps in-world screens out of shadow maps in the coop hub (the only map it acts on) |
 | **Reuse shadow depth maps** | Reuses depth maps another view drew this frame |
-| **Partner view rate** | How many times a second the coop partner's view renders (120 by default, 0 is every frame) |
+| **Partner view rate** | How many times a second the coop partner's view renders (120 by default, 0 is every frame). Runs allow 0 or 30 and up: in Run mode 1 to 29 count as 0 |
 | **Shadow depth refresh rate** | Reuses shadow depth maps across frames, refreshed this often (120 by default, 0 is off). Runs allow 0 or 30 and up: in Run mode 1 to 29 count as off |
-| **Render queue depth** | How many frames the render thread may run behind the game (1 is the engine's own) |
+| **Render queue depth** | How many frames the render thread may run behind the game: 1, the default, is the engine's own; 2 can be smoother |
 | **Skip loading screen delays** | Skips the loading screen's fade-in and minimum time on map changes and restarts |
 | **Loading screen repaint rate** | How often the loading screen repaints during a load (4 a second by default; 0 is the stock rate) |
 | **Uncapped frame rate during loads** | Lifts the frame cap while a level loads and puts your value back afterwards |
@@ -306,21 +306,21 @@ A fix whose place in the game the client couldn't find stays off, and its row sa
 and why. Each row's description in the game says what it does in plain words.
 
 ### Fixes
-Both rows are off by default and both are allowed in runs. **Prevent EHM** is a fix for the
-game's server, from SourceAutoRecord, which the rules recommend; setting up EHM on purpose is still
-practice only.
+Every row here is allowed in runs. **Prevent EHM** and **Don't sleep when unfocused** are off by
+default, the other two on. **Prevent EHM** is a fix for the game's server, from SourceAutoRecord,
+which the rules recommend; setting up EHM on purpose is still practice only.
 
 | Row | What it does |
 |---|---|
 | **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
 | **Don't sleep when unfocused** | When the game window isn't the one you're using, the game normally pauses a little every frame to save power, which slows it down. With this on it keeps running at full speed in the background. Windows only for now |
+| **Keep partners when Steam logon fails** | A coop partner stays connected when Steam can't confirm their logon or answers too late, instead of being dropped with "No Steam logon" |
+| **Real frame time above 1000 fps** | Above 1000 fps the stock game counts every frame as at least a millisecond, so game time and physics run ahead of real time. With this on each frame counts as the time that really passed; below 1000 fps nothing changes |
 
-Two more server fixes from SourceAutoRecord are always on, allowed in runs, and have no row:
-- When you host coop (you play blue, Atlas), dynamic props, their bone followers and portal bumpers
-  are sent to your partner all the time, not only while they can see them, so they don't all
-  arrive at once and stall the game. Single player and playing as orange are left as they are.
-- A coop partner stays connected when Steam can't confirm their logon or answers too late,
-  instead of being dropped with "No Steam logon".
+One more server fix from SourceAutoRecord is always on, allowed in runs, and has no row: when you
+host coop (you play blue, Atlas), dynamic props, their bone followers and portal bumpers are sent
+to your partner all the time, not only while they can see them, so they don't all arrive at once
+and stall the game. Single player and playing as orange are left as they are.
 
 ## General
 
