@@ -1,7 +1,7 @@
 ![The Controls page](images/guide-controls.png)
 
 *Settings > Controls* is the one page for the mouse and every gameplay key, the client's actions
-included. It is one list: **Mouse** first, then the key sections below, then **Setting binds**.
+included. It is one list: **Mouse** first, then the key sections below, then **Setting binds** and **Custom actions**.
 
 ## The mouse
 
@@ -68,7 +68,7 @@ defaults.
 
 ![A new setting bind waiting for its key](images/guide-controls-setting-bind.png)
 
-**Setting binds**, the last section, lists the keys you gave to settings: a switch's **Toggle**,
+**Setting binds** lists the keys you gave to settings: a switch's **Toggle**,
 **On while held** or **Off while held**, and a number's two values. It is always in the list on the
 left; while it has none it says how to add one. When you pick a bind in a setting's key menu, or
 **Choose a key** in a number's **Key & conditions** bar, Controls scrolls down to the new row,
@@ -77,6 +77,12 @@ there or from the row's own menu ([Settings](Settings#a-rows-menu-where-it-acts-
 goes away when its last key is cleared. A number's key is named by its values: "Console height: 40 / 60"
 toggles between them, "Console height: 60 while held, else 40" holds one of them while the key
 is down.
+
+## Custom actions
+
+**Custom actions**, the last section, has a row for each of your own actions, named after it. Make
+and edit them on [Custom actions](Custom-actions); its **Set key** brings you here, to the action's
+row, waiting for a key. Renaming an action keeps its keys.
 
 Practice keys that are not bound do nothing. They are unbound until you pick them.
 

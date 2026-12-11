@@ -8,6 +8,7 @@
 - [Practice mode](Practice-mode)
 - [Controls](Controls)
 - [Settings](Settings)
+- [Custom actions](Custom-actions)
 - [Fullgame](Fullgame)
 - [Coop](Coop)
 - [Demos and the demo viewer](Demos-and-the-demo-viewer)

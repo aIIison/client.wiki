@@ -1,0 +1,55 @@
+Make your own actions out of the client's settings, the game's options and one game action, then
+give them a key like any other. An example is a zoom that lowers your field of view and mouse
+sensitivity together while a key is held. Open **Settings**, then **Custom actions** in the list
+on the left.
+
+![The Custom actions page](images/custom-actions-list.png)
+
+## Your actions
+
+Each action shows its name, its keys and what it does ("While held · 2 settings and a game action").
+
+- **New action** at the top makes one and opens it.
+- **Edit** opens the action under its row; **Done** closes it.
+- **Duplicate** makes a copy with the same steps.
+- **Delete** asks once more, then deletes the action and takes it off its keys.
+
+## Editing an action
+
+![An action open in the editor](images/custom-actions-editor.png)
+
+| Row | What it does |
+|---|---|
+| **Name** | The action's name. Renaming it keeps its keys |
+| **When its key is pressed** | **Each press** sets the steps every time you press the key. **Toggle** sets them, and the next press puts back the values from before. **While held** sets them while the key is down and puts the values back when you let go |
+| **Only in** | Where a press of the key does anything: single player or coop, blue or orange, challenge mode, fullgame or Practice mode. The same choices as a setting's **Only in** ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)). A held action you let go of somewhere else still puts its values back |
+| **Key** | The keys the action is on. **Set key** opens [Controls](Controls) at the action's row, waiting for a key |
+
+**Steps** lists what the action does. Each step sets one setting or game option to the value you
+give it, with the same control the setting has: a switch, a number with **-** and **+** (or type
+it), or a choice with **-** and **+**. **Remove** takes a step away. An action has 12 steps at most.
+
+**Add a step** opens a search over every setting, every game option on **Video**, **Audio** and
+**Controls**, and the game's actions (**Duck**, **Use**, **Jump** and the others). Type to narrow
+it down and click the one you want. A new step starts at the value the setting has now.
+
+A step can also hold a game action: **Each press** and **While held** hold it while the key is
+down, **Toggle** holds it until the next press. A **Toggle** with **Duck** is a crouch toggle.
+
+## The rules every step follows
+
+- A step sets its setting exactly as if you set it yourself. A number stays in its range.
+- A setting that only works in Practice mode does nothing in Run mode.
+- A setting's own **Only in** still applies: the step changes your value, and the setting uses it
+  only where its **Only in** says.
+- An action holds **one game action at most**, because the rules allow one action command per key
+  press. The search greys out the others once an action has one, and picking one says why.
+- An action only ever runs when you press its key. Nothing runs on its own when a map loads.
+
+## Keys
+
+![Controls, the Custom actions section](images/custom-actions-controls.png)
+
+[Controls](Controls) has a **Custom actions** section after **Setting binds**, with a row for each
+action. Bind, clear and undo there as for any other key. While you have no actions it says where to
+make one.

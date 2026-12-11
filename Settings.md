@@ -190,7 +190,11 @@ same ones:
 
 ## Controls
 The mouse (**Mouse sensitivity**, **Invert mouse**, **Raw input**), then every gameplay key, then
-**Setting binds**. Described on its own page: [Controls](Controls).
+**Setting binds** and **Custom actions**. Described on its own page: [Controls](Controls).
+
+## Custom actions
+Your own actions, made of settings, game options and one game action, each with its own key.
+Described on its own page: [Custom actions](Custom-actions).
 
 ## HUD & crosshair
 
