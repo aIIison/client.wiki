@@ -174,6 +174,9 @@ These work in Practice mode only. See [Practice mode](Practice-mode).
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use |
 | **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use |
 | **Practice timescale** | The game's speed while the **Timescale** bind is on (0.1 to 10, 0.5 by default) |
+| **Guest bookmarks** | When you host online coop in Practice mode, lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
+
+![Settings, Practice tools with the Guest bookmarks row](images/settings-practice-tools.png)
 
 ### Segment loops
 | Row | What it does |

@@ -125,8 +125,10 @@ use the game's own save files instead: slower, and not in challenge mode.
 In Solo Co-op (split screen) a savestate holds both robots, so it works there too. In online coop
 it doesn't: your partner's game keeps going and couldn't follow a load.
 
-In online coop the host's mode is both players' mode, and a guest has noclip only
-([Coop](Coop#run-or-practice-mode)).
+In online coop the host's mode is both players' mode, and a guest has noclip and bookmarks only
+([Coop](Coop#run-or-practice-mode)). A guest's bookmark loads through the host's game: the host
+needs the same P2SR version, and its **Guest bookmarks** setting (on by default) can refuse them.
+If a load doesn't happen, the guest sees why, for example "your host isn't in Practice mode".
 
 There is no setting for this: savestates only work in Practice mode, so they don't affect the run
 badge.
