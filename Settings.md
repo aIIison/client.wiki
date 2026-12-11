@@ -230,7 +230,7 @@ every change, and an **Open folder** button that opens the `crosshairs` folder i
 folder, where your own pictures go.
 
 Every row in this section is locked while a map is loaded, in Practice and in Run mode: the rows
-are greyed out with the note *Locked while a map is loaded: change it from the main menu*, and a
+fade, the section's heading says *Locked while a map is loaded: change it from the main menu*, and a
 key bound to one of them does nothing there. Set your crosshair from the main menu; what is set
 when a map loads stays until you leave it. A picture you add to the folder shows in the lists at
 the main menu.
