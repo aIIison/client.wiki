@@ -140,12 +140,12 @@ Restore defaults.
   goes back to the mode you had, so a mode your screen can't show puts itself right.
 
 ## Video
-Sections **Display**, **Quality** and **Field of view**, which hold the game's own options, then
-the client's **Portal gun**. A client row on Video, Audio or Controls works as it does on the
+Sections **Display** and **Quality**, which hold the game's own options, then **Portal gun**:
+the game's **Portal gun field of view** first, then the client's own rows. A client row on Video, Audio or Controls works as it does on the
 client's own pages: the same controls, Reset, its menu (right click or **Shift+Enter**) with
 **Only in** and **Bind**, the search and the keys.
 
-![Video, with the client's Portal gun rows after the field of view](images/settings-video-portal-gun.png)
+![Video, with the Portal gun section: its field of view and the client's rows](images/settings-video-portal-gun.png)
 
 | Row | What it does |
 |---|---|
@@ -156,6 +156,7 @@ client's own pages: the same controls, Reset, its menu (right click or **Shift+E
 | **Intensity** | Multiplies every colour on the screen, 0.2 to 2.0: 1.0 leaves the picture as it is. Allowed in runs at any value. The client keeps it across restarts |
 | **FPS cap** | The highest frame rate the game draws at, 30 to 999. The client keeps it across restarts |
 | **Vertical sync** | Waits for the display before each frame: no tearing, more input delay |
+| **Field of view** | How wide the view is, 45 to 140 degrees. The client keeps it through every load |
 | **Anti-aliasing** | **Off**, **2x MSAA**, **4x MSAA** or **8x MSAA** |
 | **Anisotropic filtering** | **Off**, **2x**, **4x**, **8x** or **16x** |
 | **Shader detail** | **Low**, **Medium**, **High** or **Very high** |
@@ -164,16 +165,15 @@ client's own pages: the same controls, Reset, its menu (right click or **Shift+E
 | **Motion blur** | Blurs the view while it turns fast |
 | **Portal visibility optimization** | Draws through portals only what their visibility sets say can be seen. Off by default. The client keeps it through every load |
 | **Screenshots with saves** | Takes a screenshot with every save. Off by default, which makes saving faster. The client keeps it through every load |
-| **Field of view** | How wide the view is, 45 to 140 degrees. The client keeps it through every load |
-| **Portal gun field of view** | How wide the portal gun is drawn, 40 to 90 degrees. The client keeps it through every load |
 
 ### Portal gun
-Both rows are off by default and only change how the gun looks to you. Both are
-allowed in runs: **No weapon sway** as SourceAutoRecord's is, and **No shadows on the portal gun**
+**No weapon sway** and **No shadows on the portal gun** are off by default and only change how
+the gun looks to you. Both are allowed in runs: **No weapon sway** as SourceAutoRecord's is, and **No shadows on the portal gun**
 because it only changes how the gun is lit.
 
 | Row | What it does |
 |---|---|
+| **Portal gun field of view** | How wide the portal gun is drawn, 40 to 90 degrees. The client keeps it through every load |
 | **No weapon sway** | The portal gun stays fixed in view instead of trailing behind as you turn |
 | **No shadows on the portal gun** | Projected lights and the shadows of things in front of you no longer fall on the gun |
 
