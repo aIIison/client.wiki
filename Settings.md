@@ -5,11 +5,13 @@ button at the top right leaves; **Esc** does the same.
 
 ## How the screen works
 
-The left side lists the pages, in this order: **Timer & splits**, **Practice**, **HUD & crosshair**,
-**Demos & boards**, **Performance**, **General**, **Mod settings** (while a mod has settings),
-**Video**, **Audio**, **Controls**, **Mods**, **Modpacks**, **Triggers** and **About**.
-Every page with sections (the client's own pages from **Timer & splits** to **Mod settings**, and
-**Video**, **Audio**, **Controls**, **Modpacks** and **Triggers**) is one list of all its
+The left side lists the pages, in this order: the game's own settings first, **Video**, **Audio**
+and **Controls**, then the client's own, **HUD & crosshair**, **Timer & splits**, **Demos & boards**,
+**Practice**, **Triggers** and **Performance**, then **Mods**, **Modpacks** and **Mod settings**
+(while a mod has settings), **General** and **About**. **Page Up** and **Page Down** turn through
+them in the same order, and so do the search results.
+Every page with sections (the client's own pages, **Video**, **Audio**, **Controls**, **Modpacks**
+and **Triggers**) is one list of all its
 sections, with a heading over each, and its sections are listed under the open page. Click a
 section to scroll the list to it. As you scroll, the section you are reading stays highlighted.
 
@@ -118,275 +120,6 @@ Some rows have a smaller menu or none. **Newer DXVK** has none, because it appli
 start. **Demos to keep** and **Demo cache size (MB)** have none, because a limit could delete
 demos. Choice and text rows have none either. **All performance fixes** offers only **Toggle**.
 
-## Timer & splits
-
-### Timer
-| Row | What it does |
-|---|---|
-| **Challenge mode timer** | Times challenge mode runs from the game's ticks, with splits and comparisons |
-| **Game's challenge mode timer** | Shows the game's own Portals and Time panel in challenge mode chambers, next to the client's timer. Off by default |
-| **Compare against** | What the splits and final time are measured against: **Personal best**, **Best segments**, **World record** or **Board run** ([details](Timer,-splits,-comparisons-and-the-ghost#comparisons)) |
-
-### Custom splits
-Split triggers split chambers at custom points, from the trigger sets on the
-[Triggers page](Settings#triggers-page).
-
-| Row | What it does |
-|---|---|
-| **Split triggers** | Splits chambers with the community's custom split triggers |
-| **Update the community trigger sets** | Once a day, downloads newer split triggers from p2sr/portal2-mtriggers. Your own sets are never changed |
-
-### Challenge mode
-| Row | What it does |
-|---|---|
-| **Restart behind PB pace** | Restarts the chamber once you fall behind PB pace. Off by default |
-| **Auto-restart margin** | How many seconds behind your PB you must be for that restart (0 to 60, 0.5 by default) |
-| **Ghost** | Races the run your splits compare against. Off by default |
-| **Coop link** | Shares the timer and splits with a coop partner who also uses the client |
-
-### Fullgame
-| Row | What it does |
-|---|---|
-| **Fullgame autosplitter** | Splits fullgame runs automatically on map changes |
-| **Load removal** | Pauses the fullgame timer while the game loads |
-| **Solo Co-op: only your robot's view** | In split screen, the robot you control fills the screen instead of half of it; the Switch robot key switches the view with the controls. While it shows, the game's picture-in-picture option (`ss_pipsplit`) is set to 2 and put back afterwards. On by default |
-| **Category** | The category runs are timed and kept under ([Fullgame](Fullgame)) |
-| **Split per chapter** | Splits once per chapter instead of on every map change |
-| **Experimental categories** | Adds Single Player SLA and its chapters to the categories. Menuing is timed there, and the client's own menu makes those times differ from the stock game's |
-| **Single player start** | How Single Player and chapter 1 runs start: **New game**, **Container Ride save** or **Vault save** |
-
-### Coop
-| Row | What it does |
-|---|---|
-| **Always show partner's view** | Keeps your coop partner's view open the whole time, as if you held the Remote view key, through level changes, restarts and respawns. Your own Remote view key still works, and turning the row off while you hold it leaves the view open until you let go. Allowed in runs: it is the game's own view. Off by default |
-
-## Practice
-
-### Practice tools
-These work in Practice mode only. See [Practice mode](Practice-mode).
-
-| Row | What it does |
-|---|---|
-| **Savestates** | Save and load the player's position and state |
-| **Bookmarks** | Bookmark positions and teleport back to them |
-| **Noclip** | Fly through walls |
-| **Timescale** | Slow the game down or speed it up |
-| **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use |
-| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use |
-| **Practice timescale** | The game's speed while the **Timescale** bind is on (0.1 to 10, 0.5 by default) |
-| **Guest bookmarks** | When you host online coop in Practice mode, lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
-
-![Settings, Practice tools with the Guest bookmarks row](images/settings-practice-tools.png)
-
-### Segment loops
-| Row | What it does |
-|---|---|
-| **Segment loops** | Replay one segment of a chamber in a loop |
-| **Loop start split** | The split zone **Loop between splits** starts in |
-| **Loop end split** | The split zone that ends a pass of **Loop between splits** |
-
-### EHM
-| Row | What it does |
-|---|---|
-| **Custom EHM** | Lets the **Set slot serial** key give an entity slot the serial you choose, to set up entity handle misinterpretation (EHM) on purpose |
-| **EHM entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
-| **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
-
-### Trigger tools
-Drawing and editing split triggers in the world, in Practice mode. The trigger sets themselves are
-on the [Triggers page](Settings#triggers-page).
-
-| Row | What it does |
-|---|---|
-| **Show triggers** | Draws triggers and split zones in the world. Practice mode only. Off at first |
-| **Trigger editor** | Makes and edits split triggers in the game. Practice mode only |
-| **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
-
-### Recorded partner
-See [Practice mode](Practice-mode).
-
-| Row | What it does |
-|---|---|
-| **Recorded partner** | Offers **With a recorded partner** for coop maps on the Practice screen (on by default) |
-| **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
-| **Recorded partner pull-back** | The distance, in units, beyond which the recorded partner moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
-| **Show partner pull-backs** | A short notice when the recorded partner is moved a long way back to its run (on by default); short moves are only counted, in the notice at the chamber's end |
-| **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
-| **Wait for me** | The recorded partner waits for you where its run needed you: at doors, airlocks, fizzlers and moving parts, for your portals and for what you pick up (on by default); off, it keeps to its run's time. Also on the Practice screen |
-| **Skip ahead to me** | When you wait at a door, fizzler or moving part the recorded partner hasn't got to, it skips ahead along its run to wait there, never past a closed gate (on by default). Works with Wait for me. Also on the Practice screen |
-
-## HUD & crosshair
-
-### HUD
-| Row | What it does |
-|---|---|
-| **HUD** | Draws the in-run HUD: timer, splits, speed, inputs and status |
-| **Edit layout** (button) | Opens the [HUD editor](The-HUD-and-the-HUD-editor) |
-
-### Crosshair
-Your own crosshair and portal indicator in place of the game's. Both are off by default and
-allowed in runs. Like the game's, they show only where the game would show its crosshair: not while
-you hold an object, while the game hides its HUD (waking up, cutscenes, camera views), while dead,
-while loading or in the pause menu. The portal indicator also stays off while the game's own
-portal brackets are turned off (`hud_quickinfo` 0); the client never changes that setting. The section's heading shows a preview of both, twice their size, which follows
-every change, and an **Open folder** button that opens the `crosshairs` folder in your user data
-folder, where your own pictures go.
-
-Every row in this section is locked while a map is loaded, in Practice and in Run mode: the rows
-fade, the section's heading says *Locked while a map is loaded: change it from the main menu*, and a
-key bound to one of them does nothing there. Set your crosshair from the main menu; what is set
-when a map loads stays until you leave it. A picture you add to the folder shows in the lists at
-the main menu.
-
-| Row | What it does |
-|---|---|
-| **Custom crosshair** | Draws your crosshair in place of the game's four dots |
-| **Custom portal indicator** | Draws your portal indicator in place of the game's brackets: blue on the left, orange on the right, a side only for a portal your gun can fire. A side is solid while its portal is placed |
-| **Crosshair size as on a window this high** | The game draws its crosshair at the same pixel size on every window, so it looks smaller on a taller one. Set a window height (0 to 4320, 0 by default: the stock size) and the crosshair is drawn as big, next to your window, as it is on a window that high: 1080 on a 1440p screen gives the 1080p look. The - and + buttons step through common window heights (480, 720, 768, 900, 1080, 1200, 1440, 1600, 2160, 2880 and 4320); any height can be typed. The game's dots move apart with it but stay one pixel each; a custom crosshair and indicator grow whole |
-| **Crosshair picture** | A PNG file from the `crosshairs` folder drawn in place of the shapes, centred, at its own pixel size (up to 256 a side) and scaled by the size row above. It takes the **Colour**, **Opacity** and **Outline** below: a white or grey picture comes out in the colour, and with the colour left white a coloured picture keeps its own colours. **Shapes** by default. A file you add shows in the list within a second while Settings is open from the main menu. A file that isn't a usable PNG gives a message, and the shapes are drawn instead |
-| **Crosshair style** | Classic (four arms round a gap), T (no top arm) or Dot |
-| **Arm length**, **Gap**, **Thickness** | In pixels: 6, 3 and 2 by default |
-| **Outline** | A black border this many pixels wide (0 to 4, 1 by default), so the crosshair shows on any wall. A picture gets it too; set 0 for a picture that has its own |
-| **Colour** | As `#RRGGBB`, white by default; `#00FF00` is green. Anything else keeps the default. It tints a crosshair picture too; white keeps the picture's own colours |
-| **Opacity** | 0 (unseen) to 255 (solid) |
-| **Centre dot** | A dot on the centre as well as the arms |
-| **Hide the portal indicator** | Off by default. On, no portal indicator is drawn at all: neither the game's brackets nor your own, whether **Custom portal indicator** is on or not. Like any on/off row it can be given a key on the Controls page |
-| **Portal indicator pictures** | A folder in `crosshairs` holding four PNG files, `blue_placed`, `blue_empty`, `orange_placed` and `orange_empty`, drawn in place of the shapes: each side as far from the centre as the shapes' sides. **Shapes** by default; a set missing a file isn't listed |
-| **Portal indicator style** | Brackets like the game's (dim while the portal isn't placed), bars or squares (an outline while it isn't) |
-| **Blue portal colour**, **Orange portal colour** | Each side's colour as `#RRGGBB` |
-
-### Portal gun
-Both rows are off by default and only change how the gun looks to you. Both are
-allowed in runs: **No weapon sway** as SourceAutoRecord's is, and **No shadows on the portal gun**
-because it only changes how the gun is lit.
-
-| Row | What it does |
-|---|---|
-| **No weapon sway** | The portal gun stays fixed in view instead of trailing behind as you turn |
-| **No shadows on the portal gun** | Projected lights and the shadows of things in front of you no longer fall on the gun |
-
-A missing portal gun needs no row: when a single player level starts (a map or a save loads) and
-your gun has gone missing, the client brings it back as the game itself would, every time.
-
-## Demos & boards
-
-### Demos
-| Row | What it does |
-|---|---|
-| **Auto demos** | Records every attempt to a demo and keeps PB demos forever |
-| **Demos to keep** | How many demos that aren't personal bests are kept (100 by default). A full game or chapter run's demos count as one. 0 keeps them all |
-
-### Leaderboards
-| Row | What it does |
-|---|---|
-| **Leaderboards** | Shows the challenge mode boards and downloads runs to watch |
-| **Use the old boards when offline** | When the boards can't be reached, reads single player times and demos from board.portal2.sr instead |
-| **Demo cache size (MB)** | How much disk downloaded board demos may use (32 to 65536, 1024 by default). The least recently watched go first |
-| **Import my times** (button) | Reads your PBs, PB history and golds from the boards again, as the first start does (see [Challenge mode](Challenge-mode#your-times-from-the-boards)). While an import runs, it says how far it got |
-
-## Performance
-
-### Performance fixes
-Fixes the client applies to make the game run faster on the Vulkan renderer. Verifiers approved
-them for runs, so they leave the run badge as it is. The top row, **All performance fixes**,
-switches every fix below off or back on at once, for comparing the game with and without them.
-**Newer DXVK** at the bottom isn't one of them, but it is allowed in runs too.
-
-| Row | What it does |
-|---|---|
-| **All performance fixes** | Switches all the rows below |
-| **Steadier frame limiter** | Times each frame from when the last one was due, so the game runs at your `fps_max` instead of about 2% below it. A late frame starts the timing over: no extra frames are run to catch up, and game time stays real time |
-| **Shadow receiver cache** | Skips rebuilding unchanged projected-light shadow receivers |
-| **Keep multicore rendering** | Keeps the game's multicore rendering on |
-| **Faster flashlight flush** | Flushes flashlight surfaces faster |
-| **Fewer controller probes** | Checks empty controller slots once a second, not every frame |
-| **Skip empty occlusion pass** | Skips the occlusion pass on maps without occluders |
-| **No shadows from in-world screens** | Keeps in-world screens out of shadow maps in the coop hub (the only map it acts on) |
-| **Reuse shadow depth maps** | Reuses depth maps another view drew this frame |
-| **Partner view rate** | How many times a second the coop partner's view renders (120 by default, 0 is every frame). Runs allow 0 or 30 and up: in Run mode 1 to 29 count as 0 |
-| **Shadow depth refresh rate** | Reuses shadow depth maps across frames, refreshed this often (120 by default, 0 is off). Runs allow 0 or 30 and up: in Run mode 1 to 29 count as off |
-| **Render queue depth** | How many frames the render thread may run behind the game: 1, the default, is the engine's own; 2 can be smoother |
-| **Skip loading screen delays** | Skips the loading screen's fade-in and minimum time on map changes and restarts |
-| **Loading screen repaint rate** | How often the loading screen repaints during a load (4 a second by default; 0 is the stock rate) |
-| **Uncapped frame rate during loads** | Lifts the frame cap while a level loads and puts your value back afterwards |
-| **Newer DXVK** | Renders through DXVK 3.0.2, the tested build that comes with the client, instead of the game's older one. Takes effect at the next start. The game's own file stays as it is. Windows only for now |
-
-A fix whose place in the game the client couldn't find stays off, and its row says "Unavailable:"
-and why. Each row's description in the game says what it does in plain words.
-
-### Fixes
-Every row here is allowed in runs. **Prevent EHM** and **Don't sleep when unfocused** are off by
-default, the other two on. **Prevent EHM** is a fix for the game's server, from SourceAutoRecord,
-which the rules recommend; setting up EHM on purpose is still practice only.
-
-| Row | What it does |
-|---|---|
-| **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
-| **Don't sleep when unfocused** | When the game window isn't the one you're using, the game normally pauses a little every frame to save power, which slows it down. With this on it keeps running at full speed in the background. Windows only for now |
-| **Keep partners when Steam logon fails** | A coop partner stays connected when the host's connection to Steam fails or Steam answers too late, instead of being dropped with "No Steam logon". A partner Steam says isn't logged on is still dropped, as in the game |
-| **Real frame time above 1000 fps** | Above 1000 fps the stock game counts every frame as at least a millisecond, so game time and physics run ahead of real time. With this on each frame counts as the time that really passed; below 1000 fps nothing changes |
-
-One more server fix from SourceAutoRecord is always on, allowed in runs, and has no row: when you
-host coop (you play blue, Atlas), dynamic props, their bone followers and portal bumpers are sent
-to your partner all the time, not only while they can see them, so they don't all arrive at once
-and stall the game. Single player and playing as orange are left as they are.
-
-## General
-
-### Menu
-| Row | What it does |
-|---|---|
-| **Cycle chamber pictures** | The main menu's background drifts through the chamber pictures. Off keeps one still picture |
-
-### Console
-| Row | What it does |
-|---|---|
-| **Show client details** | Also shows the client's own status lines and traces in the console: what a feature did, loads, the recorded partner's waits and the like. Off by default, so the console holds only what you need: errors, a feature that turned off and why, and the answers to the commands you run |
-| **Console height** | How far down the screen the client's console reaches, in percent (20 to 90, 40 by default) |
-| **Lines at the top left** | How many recent console lines show at the top left of the screen (0 to 32, 0 by default, which shows none) |
-| **Seconds at the top left** | How long a console line stays at the top left of the screen (1 to 60 seconds, 8 by default) |
-| **Filter** | The console shows only the lines that contain this text, ignoring case; empty (the default) shows every line. It is the same text as the console's **Filter** box: typing in the box changes it, and it is still there the next time you start the game |
-
-The client keeps the game's developer messages on (they show dimmed in the console) and turns the
-game's physics penetration error boxes off. Neither is a setting, and neither changes gameplay.
-
-![The Console rows under General, Show client details off](images/settings-console.png)
-
-### Chat
-| Row | What it does |
-|---|---|
-| **Client chat** | Shows coop chat in the client's own feed and chat box, where you can select, copy and paste, in place of the game's chat. Off brings the game's own chat back. See [Coop](Coop) |
-| **Seconds a chat line stays** | How long a chat line stays in the feed before it fades (1 to 60 seconds, 12 by default) |
-
-### Updates
-| Row | What it does |
-|---|---|
-| **Check for updates** | Once a day, asks whether a newer P2SR Client is out and says so in a short message and under **About**. Off, the client never asks, downloads or installs anything. Takes effect at the next start |
-| **Include pre-releases** | Test versions that come out before a full release count as updates too. On by default while there is no full release yet; off waits for full releases |
-| **Install updates automatically** | Downloads a newer version in the background while you play and installs it the next time you start the game. A short message says "Update 0.x.y downloaded: it installs the next time you start", and the next start says "Updated to version 0.x.y." Off, you're only told a new version is out. On by default |
-
-An update is only installed when it is signed by the client's release key and matches its
-checksums; the first beta's release has no signature, so it is only announced. Installing never
-restarts the game for you and never touches the Portal 2 folder: the new files go into the
-client's own folder before the game starts, and if anything goes wrong the old ones are put back
-and **About** says why. A build you made yourself never updates on its own.
-
-On a build you made yourself, with **Check for updates** on, the **Updates** heading has an
-**Install 0.x.y** button that takes you back to a published build: the newest release, or the
-newest pre-release while **Include pre-releases** is on. Pressing it once turns it into
-**Confirm install 0.x.y**; pressing that downloads the version and checks it exactly like an
-update. It replaces your build the next time you start the game. If the download doesn't match
-its signature or checksums, nothing is installed and a short message and **About** say why.
-
-![The Updates rows under General](images/settings-updates.png)
-
-![Install button on a build you made yourself, asking to confirm](images/settings-updates-dev-install.png)
-
-## Mod settings
-A mod can add its own settings. They are on this page, under the mod's name, and the page shows
-only while a mod has settings. Rows the client only uses to remember things for itself (your last
-chamber, your last practice map) are not listed.
-
 ## Keys, Reset and undo on Video, Audio and Controls
 
 These pages use the keys of [By keyboard](#by-keyboard), the hints under the list name them: **Up**
@@ -459,11 +192,175 @@ same ones:
 The mouse (**Mouse sensitivity**, **Invert mouse**, **Raw input**), then every gameplay key, then
 **Setting binds**. Described on its own page: [Controls](Controls).
 
-## Mods
-The mods page: [Mods and modpacks](Mods-and-modpacks).
+## HUD & crosshair
 
-## Modpacks
-The modpacks page: [Mods and modpacks](Mods-and-modpacks#modpacks).
+### HUD
+| Row | What it does |
+|---|---|
+| **HUD** | Draws the in-run HUD: timer, splits, speed, inputs and status |
+| **Edit layout** (button) | Opens the [HUD editor](The-HUD-and-the-HUD-editor) |
+
+### Crosshair
+Your own crosshair and portal indicator in place of the game's. Both are off by default and
+allowed in runs. Like the game's, they show only where the game would show its crosshair: not while
+you hold an object, while the game hides its HUD (waking up, cutscenes, camera views), while dead,
+while loading or in the pause menu. The portal indicator also stays off while the game's own
+portal brackets are turned off (`hud_quickinfo` 0); the client never changes that setting. The section's heading shows a preview of both, twice their size, which follows
+every change, and an **Open folder** button that opens the `crosshairs` folder in your user data
+folder, where your own pictures go.
+
+Every row in this section is locked while a map is loaded, in Practice and in Run mode: the rows
+fade, the section's heading says *Locked while a map is loaded: change it from the main menu*, and a
+key bound to one of them does nothing there. Set your crosshair from the main menu; what is set
+when a map loads stays until you leave it. A picture you add to the folder shows in the lists at
+the main menu.
+
+| Row | What it does |
+|---|---|
+| **Custom crosshair** | Draws your crosshair in place of the game's four dots |
+| **Custom portal indicator** | Draws your portal indicator in place of the game's brackets: blue on the left, orange on the right, a side only for a portal your gun can fire. A side is solid while its portal is placed |
+| **Crosshair size as on a window this high** | The game draws its crosshair at the same pixel size on every window, so it looks smaller on a taller one. Set a window height (0 to 4320, 0 by default: the stock size) and the crosshair is drawn as big, next to your window, as it is on a window that high: 1080 on a 1440p screen gives the 1080p look. The - and + buttons step through common window heights (480, 720, 768, 900, 1080, 1200, 1440, 1600, 2160, 2880 and 4320); any height can be typed. The game's dots move apart with it but stay one pixel each; a custom crosshair and indicator grow whole |
+| **Crosshair picture** | A PNG file from the `crosshairs` folder drawn in place of the shapes, centred, at its own pixel size (up to 256 a side) and scaled by the size row above. It takes the **Colour**, **Opacity** and **Outline** below: a white or grey picture comes out in the colour, and with the colour left white a coloured picture keeps its own colours. **Shapes** by default. A file you add shows in the list within a second while Settings is open from the main menu. A file that isn't a usable PNG gives a message, and the shapes are drawn instead |
+| **Crosshair style** | Classic (four arms round a gap), T (no top arm) or Dot |
+| **Arm length**, **Gap**, **Thickness** | In pixels: 6, 3 and 2 by default |
+| **Outline** | A black border this many pixels wide (0 to 4, 1 by default), so the crosshair shows on any wall. A picture gets it too; set 0 for a picture that has its own |
+| **Colour** | As `#RRGGBB`, white by default; `#00FF00` is green. Anything else keeps the default. It tints a crosshair picture too; white keeps the picture's own colours |
+| **Opacity** | 0 (unseen) to 255 (solid) |
+| **Centre dot** | A dot on the centre as well as the arms |
+| **Hide the portal indicator** | Off by default. On, no portal indicator is drawn at all: neither the game's brackets nor your own, whether **Custom portal indicator** is on or not. Like any on/off row it can be given a key on the Controls page |
+| **Portal indicator pictures** | A folder in `crosshairs` holding four PNG files, `blue_placed`, `blue_empty`, `orange_placed` and `orange_empty`, drawn in place of the shapes: each side as far from the centre as the shapes' sides. **Shapes** by default; a set missing a file isn't listed |
+| **Portal indicator style** | Brackets like the game's (dim while the portal isn't placed), bars or squares (an outline while it isn't) |
+| **Blue portal colour**, **Orange portal colour** | Each side's colour as `#RRGGBB` |
+
+### Portal gun
+Both rows are off by default and only change how the gun looks to you. Both are
+allowed in runs: **No weapon sway** as SourceAutoRecord's is, and **No shadows on the portal gun**
+because it only changes how the gun is lit.
+
+| Row | What it does |
+|---|---|
+| **No weapon sway** | The portal gun stays fixed in view instead of trailing behind as you turn |
+| **No shadows on the portal gun** | Projected lights and the shadows of things in front of you no longer fall on the gun |
+
+A missing portal gun needs no row: when a single player level starts (a map or a save loads) and
+your gun has gone missing, the client brings it back as the game itself would, every time.
+
+## Timer & splits
+
+### Timer
+| Row | What it does |
+|---|---|
+| **Challenge mode timer** | Times challenge mode runs from the game's ticks, with splits and comparisons |
+| **Game's challenge mode timer** | Shows the game's own Portals and Time panel in challenge mode chambers, next to the client's timer. Off by default |
+| **Compare against** | What the splits and final time are measured against: **Personal best**, **Best segments**, **World record** or **Board run** ([details](Timer,-splits,-comparisons-and-the-ghost#comparisons)) |
+
+### Custom splits
+Split triggers split chambers at custom points, from the trigger sets on the
+[Triggers page](Settings#triggers-page).
+
+| Row | What it does |
+|---|---|
+| **Split triggers** | Splits chambers with the community's custom split triggers |
+| **Update the community trigger sets** | Once a day, downloads newer split triggers from p2sr/portal2-mtriggers. Your own sets are never changed |
+
+### Challenge mode
+| Row | What it does |
+|---|---|
+| **Restart behind PB pace** | Restarts the chamber once you fall behind PB pace. Off by default |
+| **Auto-restart margin** | How many seconds behind your PB you must be for that restart (0 to 60, 0.5 by default) |
+| **Ghost** | Races the run your splits compare against. Off by default |
+| **Coop link** | Shares the timer and splits with a coop partner who also uses the client |
+
+### Fullgame
+| Row | What it does |
+|---|---|
+| **Fullgame autosplitter** | Splits fullgame runs automatically on map changes |
+| **Load removal** | Pauses the fullgame timer while the game loads |
+| **Solo Co-op: only your robot's view** | In split screen, the robot you control fills the screen instead of half of it; the Switch robot key switches the view with the controls. While it shows, the game's picture-in-picture option (`ss_pipsplit`) is set to 2 and put back afterwards. On by default |
+| **Category** | The category runs are timed and kept under ([Fullgame](Fullgame)) |
+| **Split per chapter** | Splits once per chapter instead of on every map change |
+| **Experimental categories** | Adds Single Player SLA and its chapters to the categories. Menuing is timed there, and the client's own menu makes those times differ from the stock game's |
+| **Single player start** | How Single Player and chapter 1 runs start: **New game**, **Container Ride save** or **Vault save** |
+
+### Coop
+| Row | What it does |
+|---|---|
+| **Always show partner's view** | Keeps your coop partner's view open the whole time, as if you held the Remote view key, through level changes, restarts and respawns. Your own Remote view key still works, and turning the row off while you hold it leaves the view open until you let go. Allowed in runs: it is the game's own view. Off by default |
+
+## Demos & boards
+
+### Demos
+| Row | What it does |
+|---|---|
+| **Auto demos** | Records every attempt to a demo and keeps PB demos forever |
+| **Demos to keep** | How many demos that aren't personal bests are kept (100 by default). A full game or chapter run's demos count as one. 0 keeps them all |
+
+### Leaderboards
+| Row | What it does |
+|---|---|
+| **Leaderboards** | Shows the challenge mode boards and downloads runs to watch |
+| **Use the old boards when offline** | When the boards can't be reached, reads single player times and demos from board.portal2.sr instead |
+| **Demo cache size (MB)** | How much disk downloaded board demos may use (32 to 65536, 1024 by default). The least recently watched go first |
+| **Import my times** (button) | Reads your PBs, PB history and golds from the boards again, as the first start does (see [Challenge mode](Challenge-mode#your-times-from-the-boards)). While an import runs, it says how far it got |
+
+## Practice
+
+### Practice tools
+These work in Practice mode only. See [Practice mode](Practice-mode).
+
+| Row | What it does |
+|---|---|
+| **Savestates** | Save and load the player's position and state |
+| **Bookmarks** | Bookmark positions and teleport back to them |
+| **Noclip** | Fly through walls |
+| **Timescale** | Slow the game down or speed it up |
+| **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use |
+| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use |
+| **Practice timescale** | The game's speed while the **Timescale** bind is on (0.1 to 10, 0.5 by default) |
+| **Guest bookmarks** | When you host online coop in Practice mode, lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
+
+![Settings, Practice tools with the Guest bookmarks row](images/settings-practice-tools.png)
+
+### Segment loops
+| Row | What it does |
+|---|---|
+| **Segment loops** | Replay one segment of a chamber in a loop |
+| **Loop start split** | The split zone **Loop between splits** starts in |
+| **Loop end split** | The split zone that ends a pass of **Loop between splits** |
+
+### EHM
+**Prevent EHM** is a fix for the game's server, from SourceAutoRecord, which the rules recommend
+and allow in runs (off by default); setting up EHM on purpose is still practice only.
+
+| Row | What it does |
+|---|---|
+| **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
+| **Custom EHM** | Lets the **Set slot serial** key give an entity slot the serial you choose, to set up entity handle misinterpretation (EHM) on purpose |
+| **EHM entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
+| **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
+
+### Trigger tools
+Drawing and editing split triggers in the world, in Practice mode. The trigger sets themselves are
+on the [Triggers page](Settings#triggers-page).
+
+| Row | What it does |
+|---|---|
+| **Show triggers** | Draws triggers and split zones in the world. Practice mode only. Off at first |
+| **Trigger editor** | Makes and edits split triggers in the game. Practice mode only |
+| **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
+
+### Recorded partner
+See [Practice mode](Practice-mode).
+
+| Row | What it does |
+|---|---|
+| **Recorded partner** | Offers **With a recorded partner** for coop maps on the Practice screen (on by default) |
+| **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
+| **Recorded partner pull-back** | The distance, in units, beyond which the recorded partner moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
+| **Show partner pull-backs** | A short notice when the recorded partner is moved a long way back to its run (on by default); short moves are only counted, in the notice at the chamber's end |
+| **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
+| **Wait for me** | The recorded partner waits for you where its run needed you: at doors, airlocks, fizzlers and moving parts, for your portals and for what you pick up (on by default); off, it keeps to its run's time. Also on the Practice screen |
+| **Skip ahead to me** | When you wait at a door, fizzler or moving part the recorded partner hasn't got to, it skips ahead along its run to wait there, never past a closed gate (on by default). Works with Wait for me. Also on the Practice screen |
 
 ## Triggers page
 The **Triggers** page is the list of split trigger sets, not rows. It is one list in two
@@ -484,6 +381,113 @@ section on the left, or press **Page Up** and **Page Down**, to scroll to it.
   it, or **Cancel**. For a map with no base set it reads **Delete**.
 
 ![The Triggers page asking before a revert](images/guide-triggers-page.png)
+
+## Performance
+
+### Performance fixes
+Fixes the client applies to make the game run faster on the Vulkan renderer. Verifiers approved
+them for runs, so they leave the run badge as it is. The top row, **All performance fixes**,
+switches every fix below off or back on at once, for comparing the game with and without them.
+**Newer DXVK** at the bottom isn't one of them, but it is allowed in runs too.
+
+| Row | What it does |
+|---|---|
+| **All performance fixes** | Switches all the rows below |
+| **Steadier frame limiter** | Times each frame from when the last one was due, so the game runs at your `fps_max` instead of about 2% below it. A late frame starts the timing over: no extra frames are run to catch up, and game time stays real time |
+| **Shadow receiver cache** | Skips rebuilding unchanged projected-light shadow receivers |
+| **Keep multicore rendering** | Keeps the game's multicore rendering on |
+| **Faster flashlight flush** | Flushes flashlight surfaces faster |
+| **Fewer controller probes** | Checks empty controller slots once a second, not every frame |
+| **Skip empty occlusion pass** | Skips the occlusion pass on maps without occluders |
+| **No shadows from in-world screens** | Keeps in-world screens out of shadow maps in the coop hub (the only map it acts on) |
+| **Reuse shadow depth maps** | Reuses depth maps another view drew this frame |
+| **Partner view rate** | How many times a second the coop partner's view renders (120 by default, 0 is every frame). Runs allow 0 or 30 and up: in Run mode 1 to 29 count as 0 |
+| **Shadow depth refresh rate** | Reuses shadow depth maps across frames, refreshed this often (120 by default, 0 is off). Runs allow 0 or 30 and up: in Run mode 1 to 29 count as off |
+| **Render queue depth** | How many frames the render thread may run behind the game: 1, the default, is the engine's own; 2 can be smoother |
+| **Skip loading screen delays** | Skips the loading screen's fade-in and minimum time on map changes and restarts |
+| **Loading screen repaint rate** | How often the loading screen repaints during a load (4 a second by default; 0 is the stock rate) |
+| **Uncapped frame rate during loads** | Lifts the frame cap while a level loads and puts your value back afterwards |
+| **Newer DXVK** | Renders through DXVK 3.0.2, the tested build that comes with the client, instead of the game's older one. Takes effect at the next start. The game's own file stays as it is. Windows only for now |
+
+A fix whose place in the game the client couldn't find stays off, and its row says "Unavailable:"
+and why. Each row's description in the game says what it does in plain words.
+
+### Fixes
+Every row here is allowed in runs. **Don't sleep when unfocused** is off by default, the other
+rows on.
+
+| Row | What it does |
+|---|---|
+| **Don't sleep when unfocused** | When the game window isn't the one you're using, the game normally pauses a little every frame to save power, which slows it down. With this on it keeps running at full speed in the background. Windows only for now |
+| **Keep partners when Steam logon fails** | A coop partner stays connected when the host's connection to Steam fails or Steam answers too late, instead of being dropped with "No Steam logon". A partner Steam says isn't logged on is still dropped, as in the game |
+| **Real frame time above 1000 fps** | Above 1000 fps the stock game counts every frame as at least a millisecond, so game time and physics run ahead of real time. With this on each frame counts as the time that really passed; below 1000 fps nothing changes |
+
+One more server fix from SourceAutoRecord is always on, allowed in runs, and has no row: when you
+host coop (you play blue, Atlas), dynamic props, their bone followers and portal bumpers are sent
+to your partner all the time, not only while they can see them, so they don't all arrive at once
+and stall the game. Single player and playing as orange are left as they are.
+
+## Mods
+The mods page: [Mods and modpacks](Mods-and-modpacks).
+
+## Modpacks
+The modpacks page: [Mods and modpacks](Mods-and-modpacks#modpacks).
+
+## Mod settings
+A mod can add its own settings. They are on this page, under the mod's name, and the page shows
+only while a mod has settings. Rows the client only uses to remember things for itself (your last
+chamber, your last practice map) are not listed.
+
+## General
+
+### Menu
+| Row | What it does |
+|---|---|
+| **Cycle chamber pictures** | The main menu's background drifts through the chamber pictures. Off keeps one still picture |
+
+### Console
+| Row | What it does |
+|---|---|
+| **Show client details** | Also shows the client's own status lines and traces in the console: what a feature did, loads, the recorded partner's waits and the like. Off by default, so the console holds only what you need: errors, a feature that turned off and why, and the answers to the commands you run |
+| **Console height** | How far down the screen the client's console reaches, in percent (20 to 90, 40 by default) |
+| **Lines at the top left** | How many recent console lines show at the top left of the screen (0 to 32, 0 by default, which shows none) |
+| **Seconds at the top left** | How long a console line stays at the top left of the screen (1 to 60 seconds, 8 by default) |
+| **Filter** | The console shows only the lines that contain this text, ignoring case; empty (the default) shows every line. It is the same text as the console's **Filter** box: typing in the box changes it, and it is still there the next time you start the game |
+
+The client keeps the game's developer messages on (they show dimmed in the console) and turns the
+game's physics penetration error boxes off. Neither is a setting, and neither changes gameplay.
+
+![The Console rows under General, Show client details off](images/settings-console.png)
+
+### Chat
+| Row | What it does |
+|---|---|
+| **Client chat** | Shows coop chat in the client's own feed and chat box, where you can select, copy and paste, in place of the game's chat. Off brings the game's own chat back. See [Coop](Coop) |
+| **Seconds a chat line stays** | How long a chat line stays in the feed before it fades (1 to 60 seconds, 12 by default) |
+
+### Updates
+| Row | What it does |
+|---|---|
+| **Check for updates** | Once a day, asks whether a newer P2SR Client is out and says so in a short message and under **About**. Off, the client never asks, downloads or installs anything. Takes effect at the next start |
+| **Include pre-releases** | Test versions that come out before a full release count as updates too. On by default while there is no full release yet; off waits for full releases |
+| **Install updates automatically** | Downloads a newer version in the background while you play and installs it the next time you start the game. A short message says "Update 0.x.y downloaded: it installs the next time you start", and the next start says "Updated to version 0.x.y." Off, you're only told a new version is out. On by default |
+
+An update is only installed when it is signed by the client's release key and matches its
+checksums; the first beta's release has no signature, so it is only announced. Installing never
+restarts the game for you and never touches the Portal 2 folder: the new files go into the
+client's own folder before the game starts, and if anything goes wrong the old ones are put back
+and **About** says why. A build you made yourself never updates on its own.
+
+On a build you made yourself, with **Check for updates** on, the **Updates** heading has an
+**Install 0.x.y** button that takes you back to a published build: the newest release, or the
+newest pre-release while **Include pre-releases** is on. Pressing it once turns it into
+**Confirm install 0.x.y**; pressing that downloads the version and checks it exactly like an
+update. It replaces your build the next time you start the game. If the download doesn't match
+its signature or checksums, nothing is installed and a short message and **About** say why.
+
+![The Updates rows under General](images/settings-updates.png)
+
+![Install button on a build you made yourself, asking to confirm](images/settings-updates-dev-install.png)
 
 ## About
 Shows **P2SR Client**'s version and what the update check found: "This is the latest version.",
