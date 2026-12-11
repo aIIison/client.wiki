@@ -102,7 +102,9 @@ progress bar, with the run badge. It replaces the game's loading screen.
 
 The client has its own console in place of the game's. It drops down from the top of the screen.
 Open and close it with the key bound to **Console** (Controls > Game). You never need it for normal
-play.
+play. In a level, opening it pauses the game exactly as the game's own console does (the same
+pause, at the same moment, not the pause menu's), and closing it lets the game run again. Opened
+over the pause menu, it leaves the pause menu as it was.
 
 It shows the game's output with a **Filter** box (its text is kept for the next start, and
 *Settings > General > Console > Filter* edits it too), a **Copy** button, a **Clear** button and
