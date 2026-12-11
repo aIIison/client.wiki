@@ -207,8 +207,7 @@ Some lines never show, because nobody wrote them:
 - the sync lines a partner's SourceAutoRecord sends;
 - the join, leave and team lines the game itself hides, and whatever its own chat filter hides.
 
-Real chat from your partner always shows. To go back to the game's own chat, turn off *Settings >
-General > Chat > Client chat*. With the HUD turned off, the game's chat is back too.
+Real chat from your partner always shows. With the HUD turned off, the game's own chat is back.
 
 ## In the HUD and the finish panel
 
