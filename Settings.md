@@ -338,6 +338,7 @@ and stall the game. Single player and playing as orange are left as they are.
 ### Console
 | Row | What it does |
 |---|---|
+| **Show client details** | Also shows the client's own status lines and traces in the console: what a feature did, loads, the recorded partner's waits and the like. Off by default, so the console holds only what you need: errors, a feature that turned off and why, and the answers to the commands you run |
 | **Console height** | How far down the screen the client's console reaches, in percent (20 to 90, 40 by default) |
 | **Lines at the top left** | How many recent console lines show at the top left of the screen (0 to 32, 0 by default, which shows none) |
 | **Seconds at the top left** | How long a console line stays at the top left of the screen (1 to 60 seconds, 8 by default) |
@@ -345,6 +346,8 @@ and stall the game. Single player and playing as orange are left as they are.
 
 The client keeps the game's developer messages on (they show dimmed in the console) and turns the
 game's physics penetration error boxes off. Neither is a setting, and neither changes gameplay.
+
+![The Console rows under General, Show client details off](images/settings-console.png)
 
 ### Chat
 | Row | What it does |
