@@ -369,9 +369,18 @@ An update is only installed when it is signed by the client's release key and ma
 checksums; the first beta's release has no signature, so it is only announced. Installing never
 restarts the game for you and never touches the Portal 2 folder: the new files go into the
 client's own folder before the game starts, and if anything goes wrong the old ones are put back
-and **About** says why. A build you made yourself never updates.
+and **About** says why. A build you made yourself never updates on its own.
+
+On a build you made yourself, with **Check for updates** on, the **Updates** heading has an
+**Install 0.x.y** button that takes you back to a published build: the newest release, or the
+newest pre-release while **Include pre-releases** is on. Pressing it once turns it into
+**Confirm install 0.x.y**; pressing that downloads the version and checks it exactly like an
+update. It replaces your build the next time you start the game. If the download doesn't match
+its signature or checksums, nothing is installed and a short message and **About** say why.
 
 ![The Updates rows under General](images/settings-updates.png)
+
+![Install button on a build you made yourself, asking to confirm](images/settings-updates-dev-install.png)
 
 ## Mod settings
 A mod can add its own settings. They are on this page, under the mod's name, and the page shows
