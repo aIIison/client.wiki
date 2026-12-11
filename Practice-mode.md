@@ -69,7 +69,11 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
   it waits, it waits a little further back instead of in you. While it waits, it turns to look at
   you when you come near. If it has waited 10 seconds, a short notice says what for, such as
   "Partner waiting for airlock door 1". If a door it waits for still hasn't opened a minute
-  after the run's own wait there, it gives up and goes on with its run. When the chamber is done,
+  after the run's own wait there, it gives up and goes on with its run. Something its runner
+  caught in flight, such as the ball Bridge Testing flings across the room every few seconds, it
+  waits for, standing, until one comes its way ("Partner waiting for something to catch"); it
+  gives up after 10 seconds. If you're going into its portals just as it shoots one of them, it
+  holds the shot for a moment until you're through, as its runner's partner was. When the chamber is done,
   a short notice says how long it
   waited for you and how many times it was moved back to its run, and the run-finished panel shows
   the time it waited (see [Challenge mode](Challenge-mode)). Turn **Wait for me** off to
@@ -78,8 +82,9 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
   partner. With **Skip ahead to me** on (it is on at first), once you've waited 3 seconds at a
   door, fizzler or moving part it hasn't got to yet, it skips ahead along its run to where it
   waits there, with a short notice: "Partner skipped ahead to you". It never skips past a door or
-  portal of yours that isn't open yet, and it stops short of anything it does itself on the way,
-  such as shooting a portal, which it then does as in the run. It works with **Wait for me**.
+  portal of yours that isn't open yet, nor so far that something it picks up later (a cube still
+  falling from its dropper) isn't there yet, and it stops short of anything it does itself on the
+  way, such as shooting a portal, which it then does as in the run. It works with **Wait for me**.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
 - It follows you from chamber to chamber: **Next chamber** on the run-finished panel, a chamber
