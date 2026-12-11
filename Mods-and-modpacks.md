@@ -105,9 +105,13 @@ shows the `modpacks` folder in your file manager, and the page names it if you h
 - A modpack that has a problem shows its error under its name. The page's notice says why modpacks
   are off, or what the last change did.
 
-Modpacks load in Run mode too. Verifiers haven't approved them yet, so while at least one is
-loaded the run badge says "modpacks not verified", and your times still count. With none loaded
-the badge is unaffected.
+Any modpack loads in Practice mode. In Run mode only modpacks the speedrun moderators approved
+load, recognised by their exact files: change, add or remove a file and it is no longer the
+approved one. A switched-on modpack that isn't approved stays out in Run mode, and its row says
+"Not loaded in Run mode" with the reason. Switching to Run mode takes such modpacks out and loads
+the level again; their sounds come out when you leave the map, and until then the run badge reads
+"Run · not legal" and the attempt doesn't count. Back in Practice they load again. None is
+approved yet. See [What counts as a legal run](What-counts-as-a-legal-run#modpacks-only-approved-ones-in-run-mode).
 
 ## Safe mode
 
