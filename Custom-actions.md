@@ -36,6 +36,31 @@ it down and click the one you want. A new step starts at the value the setting h
 A step can also hold a game action: **Each press** and **While held** hold it while the key is
 down, **Toggle** holds it until the next press. A **Toggle** with **Duck** is a crouch toggle.
 
+## Key does...
+
+![A Key does step, choosing what Wheel Up does](images/custom-actions-key-does.png)
+
+**Add a step** also offers **Key does...**: while the action is on, a key you choose runs a game
+action instead of its own. For example, a **While held** action with *Mouse wheel up does Jump*
+jumps with the wheel while you hold the action's key, and the wheel is **Use** again (or whatever
+it was) the moment you let go.
+
+1. Pick **Key does...** in the step search.
+2. Press the key, mouse button or wheel to remap. **Esc** cancels.
+3. Pick the game action it should do instead.
+
+How it behaves:
+
+- It works in **Each press**, **Toggle** and **While held** actions, and follows **Only in**.
+  In an **Each press** action it lasts as long as the action's key is down.
+- It changes none of your binds and writes nothing to your settings, so a crash, an alt-tab or
+  quitting the game can never leave a key stuck on something else.
+- Ending the action while the remapped key is still down lets go of the game action it started.
+- Each remapped press still does exactly one action, and a remap is allowed in runs.
+- An action can have several **Key does** steps. They aren't the action's one game action, so
+  it can still hold one. **Esc** can't be remapped, and a key can be remapped once per action.
+- To change a remap, **Remove** it and add it again.
+
 ## The rules every step follows
 
 - A step sets its setting exactly as if you set it yourself. A number stays in its range.
