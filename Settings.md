@@ -140,7 +140,12 @@ Restore defaults.
   goes back to the mode you had, so a mode your screen can't show puts itself right.
 
 ## Video
-Sections **Display**, **Quality** and **Field of view**. These are the game's own options.
+Sections **Display**, **Quality** and **Field of view**, which hold the game's own options, then
+the client's **Portal gun**. A client row on Video, Audio or Controls works as it does on the
+client's own pages: the same controls, Reset, its menu (right click or **Shift+Enter**) with
+**Only in** and **Bind**, the search and the keys.
+
+![Video, with the client's Portal gun rows after the field of view](images/settings-video-portal-gun.png)
 
 | Row | What it does |
 |---|---|
@@ -161,6 +166,19 @@ Sections **Display**, **Quality** and **Field of view**. These are the game's ow
 | **Screenshots with saves** | Takes a screenshot with every save. Off by default, which makes saving faster. The client keeps it through every load |
 | **Field of view** | How wide the view is, 45 to 140 degrees. The client keeps it through every load |
 | **Portal gun field of view** | How wide the portal gun is drawn, 40 to 90 degrees. The client keeps it through every load |
+
+### Portal gun
+Both rows are off by default and only change how the gun looks to you. Both are
+allowed in runs: **No weapon sway** as SourceAutoRecord's is, and **No shadows on the portal gun**
+because it only changes how the gun is lit.
+
+| Row | What it does |
+|---|---|
+| **No weapon sway** | The portal gun stays fixed in view instead of trailing behind as you turn |
+| **No shadows on the portal gun** | Projected lights and the shadows of things in front of you no longer fall on the gun |
+
+A missing portal gun needs no row: when a single player level starts (a map or a save loads) and
+your gun has gone missing, the client brings it back as the game itself would, every time.
 
 ## Audio
 Sections **Volume**, **Voice** and **Menus**.
@@ -235,19 +253,6 @@ the main menu.
 | **Portal indicator pictures** | A folder in `crosshairs` holding four PNG files, `blue_placed`, `blue_empty`, `orange_placed` and `orange_empty`, drawn in place of the shapes: each side as far from the centre as the shapes' sides. **Shapes** by default; a set missing a file isn't listed |
 | **Portal indicator style** | Brackets like the game's (dim while the portal isn't placed), bars or squares (an outline while it isn't) |
 | **Blue portal colour**, **Orange portal colour** | Each side's colour as `#RRGGBB` |
-
-### Portal gun
-Both rows are off by default and only change how the gun looks to you. Both are
-allowed in runs: **No weapon sway** as SourceAutoRecord's is, and **No shadows on the portal gun**
-because it only changes how the gun is lit.
-
-| Row | What it does |
-|---|---|
-| **No weapon sway** | The portal gun stays fixed in view instead of trailing behind as you turn |
-| **No shadows on the portal gun** | Projected lights and the shadows of things in front of you no longer fall on the gun |
-
-A missing portal gun needs no row: when a single player level starts (a map or a save loads) and
-your gun has gone missing, the client brings it back as the game itself would, every time.
 
 ## Timer & splits
 
