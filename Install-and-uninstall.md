@@ -16,10 +16,10 @@ You need Portal 2 on Steam.
    shortcut to your desktop and a **P2SR Client** folder to the Start menu.
 4. Double-click **P2SR Client** to play. Steam needs to be running.
 
-To update, run `Install.cmd` again from a newer package. Your settings, history and demos are in
-a separate folder and are not touched. The client tells you when a newer release is out: a short
-message, and a line with a link to the release in *Settings > About*. It never downloads or
-installs anything itself.
+The client updates itself: it downloads a newer release in the background and installs it the
+next time you start it (*Settings > General > Updates*, [Settings](Settings)). To update by hand,
+run `Install.cmd` again from a newer package. Your settings, history and demos are in a separate
+folder and are not touched either way.
 
 ## From a release package (Linux)
 
@@ -30,7 +30,7 @@ installs anything itself.
    **P2SR Client (safe mode)** to your applications menu.
 4. Start **P2SR Client** from the applications menu. Steam needs to be running.
 
-To update, run `install.sh` from a newer package.
+The client updates itself as on Windows; to update by hand, run `install.sh` from a newer package.
 
 ## Add it to your Steam library (optional)
 

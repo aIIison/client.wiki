@@ -349,7 +349,17 @@ game's physics penetration error boxes off. Neither is a setting, and neither ch
 ### Updates
 | Row | What it does |
 |---|---|
-| **Check for updates** | Once a day, asks whether a newer P2SR Client is out and says so in a short message and under **About**. Nothing is downloaded or installed. Takes effect at the next start |
+| **Check for updates** | Once a day, asks whether a newer P2SR Client is out and says so in a short message and under **About**. Off, the client never asks, downloads or installs anything. Takes effect at the next start |
+| **Include pre-releases** | Test versions that come out before a full release count as updates too. On by default while there is no full release yet; off waits for full releases |
+| **Install updates automatically** | Downloads a newer version in the background while you play and installs it the next time you start the game. A short message says "Update 0.x.y downloaded: it installs the next time you start", and the next start says "Updated to version 0.x.y." Off, you're only told a new version is out. On by default |
+
+An update is only installed when it is signed by the client's release key and matches its
+checksums; the first beta's release has no signature, so it is only announced. Installing never
+restarts the game for you and never touches the Portal 2 folder: the new files go into the
+client's own folder before the game starts, and if anything goes wrong the old ones are put back
+and **About** says why. A build you made yourself never updates.
+
+![The Updates rows under General](images/settings-updates.png)
 
 ## Mod settings
 A mod can add its own settings. They are on this page, under the mod's name, and the page shows
@@ -455,8 +465,10 @@ section on the left, or press **Page Up** and **Page Down**, to scroll to it.
 ![The Triggers page asking before a revert](images/guide-triggers-page.png)
 
 ## About
-Shows **P2SR Client**'s version and, when a newer release is out, "Version 0.x.y is out." with an
-**Open release page** button that opens it in your browser. Without a connection it shows the
-last answer it had. It also shows the **Client folder** it runs from ("Nothing in the Portal 2 folder
+Shows **P2SR Client**'s version and what the update check found: "This is the latest version.",
+"Version 0.x.y is downloaded: it installs the next time you start.", or, when a newer release is
+out but isn't installing itself, "Version 0.x.y is out." with an **Open release page** button that
+opens it in your browser (and, when it can't install itself, why). Without a connection it shows
+the last answer it had. It also shows the **Client folder** it runs from ("Nothing in the Portal 2 folder
 is changed"), and the **License** (GPL-3.0, with a permission that lets mods use any license).
 `LICENSE.txt` and `THIRD_PARTY_NOTICES.md` in the client folder list the code it includes.
