@@ -169,8 +169,8 @@ hidden, the game's own challenge mode timer panel is hidden unless you turn it o
 workshop downloads are paused while the client runs, a portal gun that went missing in single
 player comes back when the level starts, a coop host (blue) sends heavy props to the partner all
 the time so they don't arrive in one stalling burst. **Keep partners when Steam logon fails**
-(*Settings > Performance > Fixes*, on by default) keeps a coop partner connected when Steam can't
-confirm their logon. **Render scale** and **Intensity** (*Settings > Video*) are allowed at
+(*Settings > Performance > Fixes*, on by default) keeps a coop partner connected when the connection
+to Steam fails or Steam answers too late; a partner who isn't logged on to Steam is still dropped. **Render scale** and **Intensity** (*Settings > Video*) are allowed at
 any value, like **Brightness**. **Don't sleep when unfocused** (*Settings > Performance > Fixes*) is allowed
 too: it only keeps the game at full speed while its window isn't focused. None of these change
 gameplay.

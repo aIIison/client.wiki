@@ -314,7 +314,7 @@ which the rules recommend; setting up EHM on purpose is still practice only.
 |---|---|
 | **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
 | **Don't sleep when unfocused** | When the game window isn't the one you're using, the game normally pauses a little every frame to save power, which slows it down. With this on it keeps running at full speed in the background. Windows only for now |
-| **Keep partners when Steam logon fails** | A coop partner stays connected when Steam can't confirm their logon or answers too late, instead of being dropped with "No Steam logon" |
+| **Keep partners when Steam logon fails** | A coop partner stays connected when the host's connection to Steam fails or Steam answers too late, instead of being dropped with "No Steam logon". A partner Steam says isn't logged on is still dropped, as in the game |
 | **Real frame time above 1000 fps** | Above 1000 fps the stock game counts every frame as at least a millisecond, so game time and physics run ahead of real time. With this on each frame counts as the time that really passed; below 1000 fps nothing changes |
 
 One more server fix from SourceAutoRecord is always on, allowed in runs, and has no row: when you
