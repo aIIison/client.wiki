@@ -31,7 +31,7 @@ It reads:
 | **Run · unverified mods** | A native mod other than the client's own is loaded |
 | **Run · unverified plugins** | A server plugin such as SourceAutoRecord runs in the game (see [Server plugins](#server-plugins)) |
 | **Run · unverified** | More than one of the reasons above, or the client can't read the game's `sv_cheats` or timescale and so can't vouch for the run |
-| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on; a game setting is outside the rules (see [Settings the rules limit](#settings-the-rules-limit)); a development command was used in Run mode; a modpack the moderators haven't approved is loaded; or the game was started for a scripted test |
+| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on; a game setting is outside the rules (see [Settings the rules limit](#settings-the-rules-limit)); a development command was used in Run mode; a modpack the moderators haven't approved is loaded; the game was started for a scripted test; or the client is a development build |
 | **Practice** | You are in Practice mode |
 
 A run that had cheats on stays **Run · not legal** after you turn them off again. Turning `sv_cheats`
@@ -48,6 +48,10 @@ switch to Run. A new attempt clears it once nothing of the kind is on.
 
 A game started for one of the client's scripted tests says **Run · not legal** with the reason
 "Test mode" for the whole session. You won't see it when you start the game the usual way.
+
+A development build of the client (one built from source, not a release) always says **Run · not
+legal** with the reason "Development build" in Run mode, because its demos are signed with a
+development key that verifiers don't accept. A release build and Practice mode are unaffected.
 
 ### Settings the rules limit
 
@@ -104,7 +108,7 @@ Demos or the pause menu), or press **C** on the main menu or the pause menu, to 
   the attempt or run going on), game settings the client can't read, a server plugin, unverified
   mods, a modpack that isn't approved for runs, a development command used in Run mode and each
   setting outside the rules.
-- **Counts, but shows as not verified**: test mode in a scripted test.
+- **Counts, but shows as not verified**: test mode in a scripted test, and a development build.
 
 Each line has a button that fixes it: **Switch to Run**, **Turn cheats off**, **Set to 1**, **Turn
 off**, **Turn them off**, or for a setting outside the rules **Set to** its nearest allowed value
