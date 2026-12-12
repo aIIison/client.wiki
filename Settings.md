@@ -353,6 +353,18 @@ bound key still works, and what it changes also lasts only for the session.
 start the game, except the rows tagged **Saved**, which keep their value. Practice mode rules are
 unchanged: the Run / Practice switch locks the practice tools in Run mode as before.
 
+#### Run
+The run options of a chamber's panel (the CM browser's and the pause menu's *Select chamber*), so
+you can change them mid-session. They are the same settings as there and in Settings (Timer,
+Challenge mode, Demos): a change in one place shows in the others, and they are all **Saved**.
+
+| Row | What it does |
+|---|---|
+| **Ghost** (Saved) | Races the run your splits compare against |
+| **Restart behind PB pace** (Saved) | Restarts the chamber once you fall behind PB pace |
+| **Auto demos** (Saved) | Records every attempt to a demo (the chamber panel's **Record demo**) |
+| **Compare against** (Saved) | What the timer's splits and final time are measured against: your PB, the world record or a run you chose |
+
 #### Gameplay
 | Row | What it does |
 |---|---|
@@ -384,11 +396,6 @@ trigger editor for the map you are playing.
 |---|---|
 | **Show triggers** | Draws triggers and split zones in the world. Practice mode only. Off at first |
 | **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
-
-#### Ghost
-| Row | What it does |
-|---|---|
-| **PB ghost** | Race the run your splits compare against |
 
 Not on the panel, and still in Settings: the segment loop splits, guest bookmarks, the recorded partner rows,
 slow walk, fullbright and the other preferences.
