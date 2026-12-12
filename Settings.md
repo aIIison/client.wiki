@@ -141,7 +141,7 @@ Restore defaults.
 
 ## Video
 Sections **Display** and **Quality**, which hold the game's own options, then **Portal gun**:
-the game's **Portal gun field of view** first, then the client's own rows, and last **Fullbright**. A client row on Video, Audio or Controls works as it does on the
+the game's **Portal gun field of view** first, then the client's own rows. **Fullbright** is at the end of **Quality**. A client row on Video, Audio or Controls works as it does on the
 client's own pages: the same controls, Reset, its menu (right click or **Shift+Enter**) with
 **Only in** and **Bind**, the search and the keys.
 
@@ -181,9 +181,9 @@ A missing portal gun needs no row: when a single player level starts (a map or a
 your gun has gone missing, the client brings it back as the game itself would, every time.
 
 ### Fullbright
-The last section of Video has two rows, **Fullbright** and **Fullbright brightness**.
+The end of Video's **Quality** section has two rows, **Fullbright** and **Fullbright brightness**.
 
-![Video, with the Fullbright section](images/settings-video-fullbright.png)
+![Video, with Fullbright at the end of Quality](images/settings-video-fullbright.png)
 
 | Row | What it does |
 |---|---|

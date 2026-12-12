@@ -88,10 +88,10 @@ Practice keys that are not bound do nothing. They are unbound until you pick the
 
 ## Movement options
 
-The last section has the client's movement rows. They work like any client row: **Reset**, a menu
+The game's **Movement** section ends with the client's movement rows. They work like any client row: **Reset**, a menu
 (right click or **Shift+Enter**) with **Only in** and **Bind**, and the search.
 
-![Controls, with the Movement options section](images/controls-movement-options.png)
+![Controls, with the movement rows at the end of Movement](images/controls-movement-options.png)
 
 | Row | What it does |
 |---|---|
