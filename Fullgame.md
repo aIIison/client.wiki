@@ -65,6 +65,9 @@ screen says "Solo Co-op runs can't start from the client yet."
 - The fullgame timer counts the game's ticks from the start rule, on map changes, and **Load
   removal** pauses it while the game loads. Both can be switched off in Settings (**Fullgame
   autosplitter**, **Load removal**).
+- Pausing doesn't add time, except on **Wakeup** (sp_a1_wakeup) in a single player run: the rules
+  time a pause there, so the timer counts it too. `p2sr_status` and the client's log show those
+  paused ticks for verifiers.
 - **Split per chapter** splits once per chapter, not on every map change.
 - Chapter runs time from the chapter's first map to its last map's end. Coop levels are timed
   from the moment the players get their screens back to the transition.
