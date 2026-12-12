@@ -45,7 +45,9 @@ newer answer shows the next time you open the chapter.
   the count and its share; the segment you reset in most is highlighted. A chamber without splits
   has no such list.
 - **Board**: the chamber's leaderboard. On this tab and on **Stats** your PB, the world record,
-  your gap and your rank sit on one line at the top, so more of the board fits. Each row has **Compare** (make this run
+  your gap and your rank sit on one line at the top, so more of the board fits. The list scrolls
+  through the whole board and opens on your place; **My PB** and **WR** jump to your run and to the
+  top. Each row has **Compare** (make this run
   what your splits compare against, see [Timer, splits, comparisons and the
   ghost](Timer,-splits,-comparisons-and-the-ghost)), **Watch** (play its demo, see [Demos](Demos-and-the-demo-viewer)) and **Video**
   (opens its page in your browser). A coop run shows both players, Atlas in blue above P-body in
@@ -84,9 +86,9 @@ Keys: the up and down arrows pick a chamber, left and right change the chapter, 
 switch the panel's tabs, **B** opens the board, **G** toggles the ghost, **C** switches between
 vs PB and vs WR, **Ctrl+F** jumps to the search box and **Esc** goes back.
 
-**Tab** walks through the panel: the board's rows (on the Board tab), then **Compare against** and
+**Tab** walks through the panel: the board (on the Board tab), then **Compare against** and
 the three switches; **Shift+Tab** goes back. The one you are on has a blue outline. Up and down move
-between them, left and right change it (the comparison, a switch, or which button of a board row),
+between them and through every run on the board, left and right change it (the comparison, a switch, or which button of a board row),
 Enter or Space selects, and Esc leaves the panel. The hints at the bottom of the screen show these
 keys while you are in the panel.
 
