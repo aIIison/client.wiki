@@ -102,35 +102,43 @@ If **Restart behind PB pace** is on, the client restarts for you once you are be
 
 ## When you finish
 
-![The run-finished panel](images/guide-run-finished.png)
+![The run-finished screen](images/guide-run-finished.png)
 
-The client's own run-finished panel replaces the game's scoreboard. It shows:
+The client's own run-finished screen replaces the game's scoreboard. It is one window with three
+columns and an action bar, and the game is paused behind it.
 
-- at the top right, whether the run was **Saved**, or **Not saved** with the reason and what to
-  change so the next one counts (for example "Turn off sv_cheats"; see
-  [What counts as a legal run](What-counts-as-a-legal-run)), and under it what happens with the
-  boards, for example "The game submits it to the boards" or "Not submitted to the boards". The
-  client holds back the game's own submission for a run that doesn't count,
-- your **Final time**, with a **New PB** tag when you beat your best, your **Gap to PB** and your
-  **PB**. After a new PB it reads **Previous PB**, the one you just beat,
-- **Sum of best**, the **World record**, your **Gap to WR** and your **Board rank**,
-- each split with its time and possible time save; one where you beat your best segment (a gold)
-  lights up as the panel opens,
-- **Golds**: how many new golds the run set, then how many splits it had,
-- **Recorded partner waited**: in a practice run with a recorded partner, how long it waited for
-  you. The row is there only when it waited.
+The header names the chamber, says whether the run was **Saved**, or **Not saved** with the reason
+and what to change so the next one counts (for example "Turn off sv_cheats"; see
+[What counts as a legal run](What-counts-as-a-legal-run)), and what happens with the boards, for
+example "The game submits it to the boards". The client holds back the game's own submission for a
+run that doesn't count.
+
+- **Level select** (left): the chapter tabs and the chapter's chambers with your PB and gap to the
+  world record. The chamber you just ran is marked. Pick any chamber and press Enter to load it
+  without going through the main menu.
+- **Run summary** (middle): your **Final time**, with a **New PB** tag when you beat your best, your
+  **Gap to PB** and **PB** (**Previous PB** after a new PB), **Sum of best**, the **World record**,
+  your **Gap to WR** and **Board rank**, each split with its time, your gold for it and the possible
+  time save (a split where you beat your best segment lights up as the screen opens), the **Golds**
+  count and, in a practice run with a recorded partner, how long it waited for you.
+- **Board** (right): **Top** shows the first places and **Around me** puts this run at its rank among
+  its neighbours. A row with a demo has a play icon: pick it and press Enter to watch. Under it a
+  small chart of your PB history for the chamber, each bar labelled with its time and the newest in
+  blue. With no board data the column says why and the rest still works.
 
 For a run that isn't saved, the gaps and the rank are greyed out: they show how the run went, but
 nothing changes.
 
 Buttons: **Restart** (R), **Next** with the next chamber's name, for example **Next: Smooth Jazz**
-(N), **Chamber list** (B), **Watch demo** (W). Left and right choose, Enter selects, and Esc closes
-the panel and takes you back to the chamber.
+(N), **Watch my demo** (W) and **Main menu** (M). Left and right move between the columns, up and
+down within one, Page Up and Page Down change the chapter, Tab switches the board between Top and
+Around me, and Enter acts on the focused column: it restarts from the run summary (so Enter-mashing
+still restarts), loads the chamber in the level select and watches the demo of a board row. Esc
+closes the screen and takes you back to the chamber. At 1280 pixels wide and below the board is a tab
+next to the run summary and the level select shows names and PBs only.
 
-**Chamber list** goes back to the screen you started from: this chamber browser, or the
-[Practice screen](Practice-mode#starting-practice) at the chamber you just finished when you
-started it there. That stays true after **Next**, and the end of **Watch demo** takes you to the
-same place.
+After **Watch my demo**, or a board demo, the end of the demo takes you to the screen you started
+from: this chamber browser, or the [Practice screen](Practice-mode#starting-practice).
 
 In coop, a guest sees "Your host's time", since the host's game times the chamber, and a line saying
 the host picks the next chamber. **Restart** works for the guest too and restarts for both of you
