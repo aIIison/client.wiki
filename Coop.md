@@ -214,9 +214,19 @@ Real chat from your partner always shows. With the HUD turned off, the game's ow
 The [HUD](The-HUD-and-the-HUD-editor) works for the host and for the guest (orange). The timer shows your partner's
 delta when they use the client too.
 
-A checkpoint both players have to reach is one row. Its time is the later of the two, and the line
-under it says when Blue (Atlas) and Orange (P-body) each got there. The PB, the golds and the sum of
-best count these checkpoints.
+A checkpoint both players have to reach is one row. Its time and delta are for when both got
+there (the later of the two). After its name, a blue pill for Blue (Atlas) and an orange one for
+Orange (P-body), always in that order, hold each player's own delta against the same player in the
+comparison: your PB, the WR, your best segments or the board run you picked. A pill turns gold when
+that player beat their own best segment there. Until a player gets there, their pill shows the
+comparison's time, dimmed, or a dash when the comparison has none for them. A split only one player
+has, like a button only Orange presses, shows just that player's pill. The run-finished panel's
+**Splits** tab shows the same pills.
+
+![Coop splits with a pill per player](images/coop-split-pills.png)
+
+The PB, the golds and the sum of best count these checkpoints, and each player also keeps best
+segments of their own, from the last checkpoint both had passed.
 
 A guest's run-finished panel shows "Your host's time", since the host's game times the chamber,
 and says the host picks the next chamber. Its **Restart** works for you too, as the Restart key does.
