@@ -463,6 +463,11 @@ chamber, your last practice map) are not listed.
 
 ## General
 
+### Interface
+| Row | What it does |
+|---|---|
+| **Interface scale** | How big the menus, screens and HUD are. **Auto** sizes them to your screen: normal size at 1080p, a little bigger on larger screens, a little smaller below 1080p. Pick 80% to 150% to set the size yourself |
+
 ### Menu
 | Row | What it does |
 |---|---|
