@@ -329,17 +329,10 @@ Split triggers split chambers at custom points, from the trigger sets on the
 ## Practice
 
 ### Practice tools
-These work in Practice mode only. See [Practice mode](Practice-mode).
+Preferences for practice. The in-play tools (savestates, bookmarks, noclip, timescale, EHM, the trigger view and editor) are on the [Session settings panel](Settings#session-settings-panel). See [Practice mode](Practice-mode).
 
 | Row | What it does |
 |---|---|
-| **Savestates** | Save and load the player's position and state |
-| **Bookmarks** | Bookmark positions and teleport back to them |
-| **Noclip** | Fly through walls |
-| **Timescale** | Slow the game down or speed it up |
-| **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use |
-| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use |
-| **Practice timescale** | The game's speed while the **Timescale** bind is on (0.1 to 10, 0.5 by default) |
 | **Guest bookmarks** | When you host online coop in Practice mode, lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
 
 ![Settings, Practice tools with the Guest bookmarks row](images/settings-practice-tools.png)
@@ -351,26 +344,61 @@ These work in Practice mode only. See [Practice mode](Practice-mode).
 | **Loop start split** | The split zone **Loop between splits** starts in |
 | **Loop end split** | The split zone that ends a pass of **Loop between splits** |
 
-### EHM
+### Session settings panel
+The tools you use while playing are not in Settings. Open **Session settings** in the pause menu
+(Esc in a level). The rows work as they do everywhere else: Enter switches a row, the arrows change a
+number, **Del** resets it, **Shift+Enter** opens its key and conditions, and **Esc** goes back. A
+bound key still works, and what it changes also lasts only for the session.
+
+**What you set here lasts until the game restarts.** Each row starts at its default every time you
+start the game, except the rows tagged **Saved**, which keep their value. Practice mode rules are
+unchanged: the Run / Practice switch locks the practice tools in Run mode as before.
+
+#### Gameplay
+| Row | What it does |
+|---|---|
+| **Noclip** | Fly through walls. Practice mode only |
+| **Timescale** | Slow the game down or speed it up. Practice mode only |
+| **Funnel into portals** | The game's help that eases you into a portal you walk toward (on by default). A run keeps it on; only Practice mode can switch it off |
+| **Practice timescale** (Saved) | The game's speed while the **Timescale** bind is on (0.1 to 10, 0.5 by default) |
+
+#### Savestates & bookmarks
+| Row | What it does |
+|---|---|
+| **Savestates** | Save and load the player's position and state. Practice mode only |
+| **Bookmarks** | Bookmark positions and teleport back to them. Practice mode only |
+| **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use |
+| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use |
+
+#### EHM
 **Prevent EHM** is a fix for the game's server, from SourceAutoRecord, which the rules recommend
-and allow in runs (off by default); setting up EHM on purpose is still practice only.
+and allow in runs; setting up EHM on purpose is still practice only.
 
 | Row | What it does |
 |---|---|
 | **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
-| **Custom EHM** | Lets the **Set slot serial** key give an entity slot the serial you choose, to set up entity handle misinterpretation (EHM) on purpose |
+| **Custom EHM** | Lets the **Set slot serial** key give an entity slot the serial you choose, to set up EHM on purpose |
 | **EHM entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
 | **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
 
-### Trigger tools
+#### Trigger tools
 Drawing and editing split triggers in the world, in Practice mode. The trigger sets themselves are
-on the [Triggers page](Settings#triggers-page).
+on the [Triggers page](Settings#triggers-page). The **Edit triggers** button on this section opens the
+trigger editor for the map you are playing.
 
 | Row | What it does |
 |---|---|
 | **Show triggers** | Draws triggers and split zones in the world. Practice mode only. Off at first |
-| **Trigger editor** | Makes and edits split triggers in the game. Practice mode only |
+| **Trigger editor** (Saved) | Makes and edits split triggers in the game. Practice mode only |
 | **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
+
+#### Ghost
+| Row | What it does |
+|---|---|
+| **PB ghost** | Race the run your splits compare against |
+
+Not on the panel, and still in Settings: segment loops, guest bookmarks, the recorded partner rows,
+slow walk, fullbright and the other preferences.
 
 ### Recorded partner
 See [Practice mode](Practice-mode).

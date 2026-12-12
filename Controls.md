@@ -97,7 +97,6 @@ The game's **Movement** section ends with the client's movement rows. They work 
 |---|---|
 | **Slow walk** | Walks at the speed below instead of the game's: you move forward, back and sideways slower, never faster. Off by default. Allowed in runs |
 | **Slow walk speed** | The speed, 0 to 175, 84 by default; 175 is the game's normal speed. It acts only while **Slow walk** is on |
-| **Funnel into portals** | The game's help that eases you into a portal you walk toward. On by default. Switching it off changes how you play, so only Practice mode does: in Run mode the row says so and the game's funnel stays on |
 
 Bind **Slow walk** to a key as a toggle, or as **On while held** for the usual hold-to-walk-slowly key.
 A row changes the game's value only while it differs from the default. Switching it off, or quitting
