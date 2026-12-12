@@ -322,6 +322,7 @@ Split triggers split chambers at custom points, from the trigger sets on the
 | Row | What it does |
 |---|---|
 | **Leaderboards** | Shows the challenge mode boards and downloads runs to watch |
+| **Leaderboard starting position** | Opens the [finish screen](Challenge-mode#when-you-finish) at **Around my PB** (default), **World record** or **Friends only**. Without a PB, the list starts at the top. |
 | **Use the old boards when offline** | When the boards can't be reached, reads single player times and demos from board.portal2.sr instead |
 | **Demo cache size (MB)** | How much disk downloaded board demos may use (32 to 65536, 1024 by default). The least recently watched go first |
 | **Import my times** (button) | Reads your PBs, PB history and golds from the boards again, as the first start does (see [Challenge mode](Challenge-mode#your-times-from-the-boards)). While an import runs, it says how far it got |

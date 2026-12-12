@@ -104,40 +104,32 @@ If **Restart behind PB pace** is on, the client restarts for you once you are be
 
 ![The run-finished screen](images/guide-run-finished.png)
 
-The client's own run-finished screen replaces the game's scoreboard. It is one window with three
-columns and an action bar, and the game is paused behind it.
+The game pauses when you finish. Your time, gap to PB, world record and board rank stay
+at the top while you look at other chambers. Select the save status under the chamber name
+or press **I** to see what happens to the submission and why a run didn't count.
+See [What counts as a legal run](What-counts-as-a-legal-run).
 
-The header names the chamber, says whether the run was **Saved**, or **Not saved** with the reason
-and what to change so the next one counts (for example "Turn off sv_cheats"; see
-[What counts as a legal run](What-counts-as-a-legal-run)), and what happens with the boards, for
-example "The game submits it to the boards". The client holds back the game's own submission for a
-run that doesn't count.
+- **Pick a chamber.** Choose a chapter above the list on the left. Select a chamber to see
+  its leaderboard, then choose **Play** or press **Enter** with the list focused. You can
+  also double-click a chamber to start it.
+- **Compare times.** Scroll the **Leaderboard** or jump to **My PB** or **WR**. Each gap
+  is relative to your PB for the selected chamber. Steam friends are highlighted. Turn on
+  **Friends only** to rank just you and your friends. **WR** returns to the full board.
+  Use the play icon to watch a demo. In coop, each player can have a separate demo.
+- **Review the run.** **Splits** always shows the chamber you finished. Check your split
+  times, golds, possible time save, sum of best, gap to WR and PB history here.
 
-- **Level select** (left): the chapter tabs and the chapter's chambers with your PB and gap to the
-  world record. The chamber you just ran is marked. Pick any chamber and press Enter to load it
-  without going through the main menu.
-- **Run summary** (middle): your **Final time**, with a **New PB** tag when you beat your best, your
-  **Gap to PB** and **PB** (**Previous PB** after a new PB), **Sum of best**, the **World record**,
-  your **Gap to WR** and **Board rank**, each split with its time, your gold for it and the possible
-  time save (a split where you beat your best segment lights up as the screen opens), the **Golds**
-  count and, in a practice run with a recorded partner, how long it waited for you.
-- **Board** (right): **Top** shows the first places and **Around me** puts this run at its rank among
-  its neighbours. A row with a demo has a play icon: pick it and press Enter to watch. Under it a
-  small chart of your PB history for the chamber, each bar labelled with its time and the newest in
-  blue. With no board data the column says why and the rest still works.
+The board opens around your PB by default, or at the top if you have no PB. Choose a different
+**Leaderboard starting position** in [Settings > Demos & boards > Leaderboards](Settings#leaderboards).
+The buttons on the finish screen only affect the current visit.
 
-For a run that isn't saved, the gaps and the rank are greyed out: they show how the run went, but
-nothing changes.
+**R** restarts, **N** loads the next chamber, **W** plays your demo and **M** goes to the
+main menu. **Esc** returns to the chamber. Use the arrow keys to move between and within
+lists, **Space** to open the chapter picker, **Page Up** or **Page Down** to change chapters
+and **Tab** to switch between Leaderboard and Splits. **Enter** restarts when the screen
+opens, loads a selected chamber or plays the selected leaderboard demo.
 
-Buttons: **Restart** (R), **Next** with the next chamber's name, for example **Next: Smooth Jazz**
-(N), **Watch my demo** (W) and **Main menu** (M). Left and right move between the columns, up and
-down within one, Page Up and Page Down change the chapter, Tab switches the board between Top and
-Around me, and Enter acts on the focused column: it restarts from the run summary (so Enter-mashing
-still restarts), loads the chamber in the level select and watches the demo of a board row. Esc
-closes the screen and takes you back to the chamber. At 1280 pixels wide and below the board is a tab
-next to the run summary and the level select shows names and PBs only.
-
-After **Watch my demo**, or a board demo, the end of the demo takes you to the screen you started
+After **Watch demo**, or a board demo, the end of the demo takes you to the screen you started
 from: this chamber browser, or the [Practice screen](Practice-mode#starting-practice).
 
 In coop, a guest sees "Your host's time", since the host's game times the chamber, and a line saying
