@@ -141,7 +141,7 @@ Restore defaults.
 
 ## Video
 Sections **Display** and **Quality**, which hold the game's own options, then **Portal gun**:
-the game's **Portal gun field of view** first, then the client's own rows. A client row on Video, Audio or Controls works as it does on the
+the game's **Portal gun field of view** first, then the client's own rows, and last **Fullbright**. A client row on Video, Audio or Controls works as it does on the
 client's own pages: the same controls, Reset, its menu (right click or **Shift+Enter**) with
 **Only in** and **Bind**, the search and the keys.
 
@@ -179,6 +179,20 @@ because it only changes how the gun is lit.
 
 A missing portal gun needs no row: when a single player level starts (a map or a save loads) and
 your gun has gone missing, the client brings it back as the game itself would, every time.
+
+### Fullbright
+The last section of Video has two rows, **Fullbright** and **Fullbright brightness**.
+
+![Video, with the Fullbright section](images/settings-video-fullbright.png)
+
+| Row | What it does |
+|---|---|
+| **Fullbright** | Lights every surface a little, so dark rooms are easier to see. Off by default. Allowed in runs |
+| **Fullbright brightness** | How much light it adds, 0 to 1, 0.1 by default. It acts only while **Fullbright** is on |
+
+The row changes the game's lighting only while it is on. Switching it off, or quitting the game,
+puts your own lighting back, so the game's own config never keeps it. Like any switch it can be
+limited to where it acts and bound to a key (toggle, or on while held) from its menu.
 
 ## Audio
 Sections **Volume**, **Voice** and **Menus**.

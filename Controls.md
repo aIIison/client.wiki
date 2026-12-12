@@ -86,6 +86,24 @@ row, waiting for a key. Renaming an action keeps its keys.
 
 Practice keys that are not bound do nothing. They are unbound until you pick them.
 
+## Movement options
+
+The last section has the client's movement rows. They work like any client row: **Reset**, a menu
+(right click or **Shift+Enter**) with **Only in** and **Bind**, and the search.
+
+![Controls, with the Movement options section](images/controls-movement-options.png)
+
+| Row | What it does |
+|---|---|
+| **Slow walk** | Walks at the speed below instead of the game's: you move forward, back and sideways slower, never faster. Off by default. Allowed in runs |
+| **Slow walk speed** | The speed, 0 to 175, 84 by default; 175 is the game's normal speed. It acts only while **Slow walk** is on |
+| **Funnel into portals** | The game's help that eases you into a portal you walk toward. On by default. Switching it off changes how you play, so only Practice mode does: in Run mode the row says so and the game's funnel stays on |
+
+Bind **Slow walk** to a key as a toggle, or as **On while held** for the usual hold-to-walk-slowly key.
+A row changes the game's value only while it differs from the default. Switching it off, or quitting
+the game, puts your own value back. In a run an **Only in** condition on **Slow walk** doesn't switch
+it by itself when a map loads, except in challenge mode before the attempt starts; a key press always works.
+
 ## If you used an older build
 
 Keys that earlier builds kept in the client's own settings (the restart key, the practice keys and
