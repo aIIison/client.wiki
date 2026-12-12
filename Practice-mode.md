@@ -105,8 +105,9 @@ browser](Challenge-mode) and press **Practice with this partner** on that run's 
 
 ## The tools
 
-Each tool is a key. Set the keys on the [Controls page](Controls) under **Practice**. The tools
-switch on and off in the pause menu's *Session settings* and work only in Practice mode.
+Each tool is a key. Set the keys on the [Controls page](Controls) under **Practice**. The tools have no
+on/off switch: they do nothing until you press their key, and work only in Practice mode. Their
+slots and values are in the pause menu's *Session settings*.
 
 | Tool | Controls row | What it does |
 |---|---|---|

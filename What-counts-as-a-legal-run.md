@@ -211,8 +211,8 @@ The badge is about your setup: the client itself isn't approved for submissions 
 ### Practice only: off in Run mode
 
 Savestates, bookmarks and teleports, noclip, timescale, segment loops, custom EHM (the **Set slot
-serial** key), the trigger view and the trigger editor. In Run mode their Settings rows are locked ("Practice mode only") and their keys
-do nothing.
+serial** key), the trigger view and the trigger editor. In Run mode their keys and buttons
+do nothing but say they work in Practice mode only, and the trigger view's row is locked.
 
 ### Mods
 

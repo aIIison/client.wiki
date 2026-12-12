@@ -50,8 +50,8 @@ newer answer shows the next time you open the chapter.
   ghost](Timer,-splits,-comparisons-and-the-ghost)), **Watch** (play its demo, see [Demos](Demos-and-the-demo-viewer)) and **Video**
   (opens its page in your browser). A coop run shows both players, Atlas in blue above P-body in
   orange, each with a **Watch** for the demo from their side; on older runs, where the boards don't
-  know who hosted, they have no colour. With a recorded partner on (Settings, Client, Practice), a coop
-  run with a demo also has **Practice with this partner**: it makes that run the one your splits
+  know who hosted, they have no colour. In a coop
+  chamber, a run with a demo also has **Practice with this partner**: it makes that run the one your splits
   compare against and starts the chamber in Solo Co-op with its partner (see [Practice
   mode](Practice-mode)).
 

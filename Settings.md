@@ -329,7 +329,7 @@ Split triggers split chambers at custom points, from the trigger sets on the
 ## Practice
 
 ### Practice tools
-Preferences for practice. The in-play tools (savestates, bookmarks, noclip, timescale, EHM, the trigger view and editor) are on the [Session settings panel](Settings#session-settings-panel). See [Practice mode](Practice-mode).
+Preferences for practice. The in-play tools' settings (savestate and bookmark slots, the practice timescale, EHM, the trigger view) are on the [Session settings panel](Settings#session-settings-panel). The tools themselves (savestates, bookmarks, noclip, timescale, segment loops, custom EHM, the trigger editor and the recorded partner) have no on/off row: they do nothing until you press their key or button, and in Run mode their keys say they work in Practice mode only. See [Practice mode](Practice-mode).
 
 | Row | What it does |
 |---|---|
@@ -340,7 +340,6 @@ Preferences for practice. The in-play tools (savestates, bookmarks, noclip, time
 ### Segment loops
 | Row | What it does |
 |---|---|
-| **Segment loops** | Replay one segment of a chamber in a loop |
 | **Loop start split** | The split zone **Loop between splits** starts in |
 | **Loop end split** | The split zone that ends a pass of **Loop between splits** |
 
@@ -357,16 +356,12 @@ unchanged: the Run / Practice switch locks the practice tools in Run mode as bef
 #### Gameplay
 | Row | What it does |
 |---|---|
-| **Noclip** | Fly through walls. Practice mode only |
-| **Timescale** | Slow the game down or speed it up. Practice mode only |
 | **Funnel into portals** | The game's help that eases you into a portal you walk toward (on by default). A run keeps it on; only Practice mode can switch it off |
 | **Practice timescale** (Saved) | The game's speed while the **Timescale** bind is on (0.1 to 10, 0.5 by default) |
 
 #### Savestates & bookmarks
 | Row | What it does |
 |---|---|
-| **Savestates** | Save and load the player's position and state. Practice mode only |
-| **Bookmarks** | Bookmark positions and teleport back to them. Practice mode only |
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use |
 | **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use |
 
@@ -377,7 +372,6 @@ and allow in runs; setting up EHM on purpose is still practice only.
 | Row | What it does |
 |---|---|
 | **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
-| **Custom EHM** | Lets the **Set slot serial** key give an entity slot the serial you choose, to set up EHM on purpose |
 | **EHM entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
 | **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
 
@@ -389,7 +383,6 @@ trigger editor for the map you are playing.
 | Row | What it does |
 |---|---|
 | **Show triggers** | Draws triggers and split zones in the world. Practice mode only. Off at first |
-| **Trigger editor** (Saved) | Makes and edits split triggers in the game. Practice mode only |
 | **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
 
 #### Ghost
@@ -397,7 +390,7 @@ trigger editor for the map you are playing.
 |---|---|
 | **PB ghost** | Race the run your splits compare against |
 
-Not on the panel, and still in Settings: segment loops, guest bookmarks, the recorded partner rows,
+Not on the panel, and still in Settings: the segment loop splits, guest bookmarks, the recorded partner rows,
 slow walk, fullbright and the other preferences.
 
 ### Recorded partner
@@ -405,7 +398,6 @@ See [Practice mode](Practice-mode).
 
 | Row | What it does |
 |---|---|
-| **Recorded partner** | Offers **With a recorded partner** for coop maps on the Practice screen (on by default) |
 | **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
 | **Recorded partner pull-back** | The distance, in units, beyond which the recorded partner moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
 | **Show partner pull-backs** | A short notice when the recorded partner is moved a long way back to its run (on by default); short moves are only counted, in the notice at the chamber's end |
