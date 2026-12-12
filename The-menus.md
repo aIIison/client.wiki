@@ -16,12 +16,18 @@ The left side lists where you can go:
 | **Settings** | [Settings](Settings): HUD editor, binds, mods |
 | **Quit to desktop** | Closes the game, after asking: press it again (or Enter again) to quit, Esc to stay |
 
-The right side shows the **Continue** card for the chamber you played last (your personal best,
-the world record, your gap to it and your attempts) with a **Resume** button. On a fresh install it
-says "Nothing played yet". Under it, **This session** counts your attempts, new PBs and play time,
-and **Recent PBs** lists your latest personal bests, one row per chamber: its number in the chapter,
-its name, when you set it, the time and what it took off. Click a row to open that chamber in the
-[chamber browser](Challenge-mode).
+A blue line marks the selected entry. Press **Right** to move to **Resume** and **Left** to
+return to Challenge mode.
+
+The right side groups your times and session totals in one panel.
+
+- **Continue** shows your last chamber, personal best, world record, gap to the record and
+  number of attempts. Choose **Resume** to play it again. Before your first chamber, the panel
+  says "Nothing played yet".
+- **Recent PBs** shows one row per chamber with its number, name, when you set the time, the
+  time itself and how much you improved. Click a row to open that chamber in the
+  [chamber browser](Challenge-mode).
+- **This session** shows your attempts, new PBs and play time.
 
 The top right has the run badge (see [What counts as a legal run](What-counts-as-a-legal-run)) and the
 **Run** / **Practice** switch. The bottom line shows the client's version and status dots for
@@ -51,7 +57,7 @@ in the pause menu" while you are in Run mode. Details are in
 
 ![The pause menu](images/guide-pause-menu.png)
 
-Esc in a level opens the client's pause menu instead of the game's.
+Press **Esc** in a level to open the pause menu. A blue line marks the selected action.
 
 | Entry | What it does |
 |---|---|
