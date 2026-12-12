@@ -27,7 +27,7 @@ Each action lists the keys it has. An action can have several.
 - **Add key**: click it, then press a key, a mouse button or the mouse wheel. The button says
   **Press a key** while it waits, and Esc cancels.
 - The small **x** on a key removes just that key.
-- **Clear** removes all of the action's keys. A row with none says **Not bound**. A bar at the top
+- **Clear** (the circled x) removes all of the action's keys. A row with none says **Not bound**. A bar at the top
   then says what was cleared, with **Undo**, for a few seconds.
 - **Reset** puts an action back on the game's own keys (W for **Move forward**, Ctrl for **Duck**).
   It shows only while the keys differ. The client's actions and **Team chat** have no keys by

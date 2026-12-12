@@ -158,7 +158,7 @@ by default). The game shows beside the panel:
 - **Move left** / **Move right** puts the panel on the other side of the screen, and **Collapse**
   folds it to its title bar (**Expand** opens it again). Zone names under the open panel are
   dimmed.
-- **SPLITS, IN ORDER**: the rules, with **Zone where I stand**, **Up**, **Down**, **Remove** and
+- **SPLITS, IN ORDER**: the rules, with **Zone where I stand**, **Up** and **Down** (arrow buttons), **Remove** (the bin) and
   **Undo**. The **Drop a split zone** key (F8 by default) also drops a zone where you stand.
 - **Undo** (or Ctrl+Z) takes back your last change: a removed rule, a move, a rename, a new
   action, a drag or a turn. One drag, or one name typed, is one step.

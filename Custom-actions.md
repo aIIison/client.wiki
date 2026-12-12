@@ -10,9 +10,11 @@ on the left.
 Each action shows its name, its keys and what it does ("While held · 2 settings and a game action").
 
 - **New action** at the top makes one and opens it.
-- **Edit** opens the action under its row; **Done** closes it.
+A row's buttons are small icons; hold the mouse over one to see its name.
+
+- **Edit** (the pencil) opens the action under its row; **Done editing** closes it.
 - **Duplicate** makes a copy with the same steps.
-- **Delete** asks once more, then deletes the action and takes it off its keys.
+- **Delete** (the bin, red under the mouse) asks once more, then deletes the action and takes it off its keys.
 
 ## Editing an action
 

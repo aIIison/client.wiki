@@ -9,7 +9,7 @@ logic. Modpacks replace game files, like materials and models. Both live in your
 *Settings > Mods* lists every mod in one list, and the navigation on the left names each one with
 a dot for its state (blue loaded, orange off in Run mode, a ring off, red error); click a name to
 jump to it. To add a mod, put its folder in `mods` inside your data folder and restart the game.
-**Open mods folder** at the top shows that folder in your file manager. The page names the folder
+**Open mods folder** (the folder icon) at the top shows that folder in your file manager. The page names the folder
 if you have none yet ("No mods yet. To add one, put its folder in ..."). The search at the top
 searches every Settings page, mods included.
 
@@ -62,7 +62,7 @@ On Linux, or for LiveSplit One, switch on **Use LiveSplit One** in the mod's set
 `modpacks` folder of your data folder, with loose files in the game's layout (`materials/...`,
 `models/...`) or VPK files. A VPK put straight into the `modpacks` folder is a modpack too, named
 after its file: one `.vpk` on its own, or a `name_dir.vpk` with its `name_000.vpk` and so on next
-to it (those archives go with it and aren't modpacks of their own). **Open folder** at the top
+to it (those archives go with it and aren't modpacks of their own). **Open folder** (the folder icon) at the top
 shows the `modpacks` folder in your file manager, and the page names it if you have none yet.
 
 - **VPK files** go at the top of the modpack's folder: one `.vpk` file on its own, or a
@@ -70,7 +70,7 @@ shows the `modpacks` folder in your file manager, and the page names it if you h
   version 1 VPKs only; the row says so for another version and leaves it out. The client mounts a
   copy, so you can edit or replace your VPK while the game runs and press **Reload**.
 
-- Each row has a switch to turn the modpack on or off, and **Up** and **Down** to change its place.
+- Each row has a switch to turn the modpack on or off, and up and down arrow buttons (**Up** and **Down**) to change its place.
   By keyboard: **Up** and **Down** move between the rows, **Left**, **Right** or **Enter** switch
   one, **Shift+Up** and **Shift+Down** move a modpack in the order, and **Page Up** and **Page
   Down** scroll between *Load order* and *How they load*, which are one list, and on to the pages

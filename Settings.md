@@ -38,7 +38,7 @@ section to scroll the list to it. As you scroll, the section you are reading sta
   but the run badge will say so while it is on ([What counts as a legal run](What-counts-as-a-legal-run)).
 - **Reset**, the round arrow button at the end of a row, shows only on a row whose value isn't
   its default, and puts it back. Hold the mouse over a row's buttons to see their names. Each
-  section heading has **Reset section**, which shows when any row under it was changed and puts
+  section heading has **Reset section** (the same round arrow), which shows when any row under it was changed and puts
   all of them back at once (locked rows stay as they are).
 - Changes are saved at once.
 
@@ -423,13 +423,13 @@ section on the left, or press **Page Up** and **Page Down**, to scroll to it.
 - **Base sets** are the community's sets from portal2-mtriggers, for every map you haven't made
   your own set for.
 - The set in use now is tagged **Loaded now**.
-- **Edit** opens the [trigger editor](Practice-mode#trigger-view-and-trigger-editor) on that set
+- **Edit** (the pencil) opens the [trigger editor](Practice-mode#trigger-view-and-trigger-editor) on that set
   when its map is the one you are playing (Practice mode); for another map it says to load it
   first. While you play a map that has no set yet, **Make a set for this map** at the top does the
   same.
-- **Export for SAR** writes your set in SourceAutoRecord's command syntax. **Revert to base**
-  deletes only your own file for that map. It asks first: press **Revert to base** again to do
-  it, or **Cancel**. For a map with no base set it reads **Delete**.
+- **Export for SAR** (the tray with an arrow) writes your set in SourceAutoRecord's command syntax. **Revert to base**
+  (the back arrow) deletes only your own file for that map. It asks first: press **Revert to base**
+  again to do it, or **Cancel**. For a map with no base set it is **Delete** (the bin).
 
 ![The Triggers page asking before a revert](images/guide-triggers-page.png)
 

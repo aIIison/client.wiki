@@ -113,7 +113,7 @@ See [What counts as a legal run](What-counts-as-a-legal-run).
   its leaderboard, then choose **Play** or press **Enter** with the list focused. You can
   also double-click a chamber to start it.
 - **Compare times.** Scroll the **Leaderboard** or jump to **My PB** or **WR**. Each gap
-  is relative to your PB for the selected chamber. Steam friends are highlighted. Turn on
+  is relative to your PB for the selected chamber. Steam friends have a small friend icon on their picture. Turn on
   **Friends only** to rank just you and your friends. **WR** returns to the full board.
   Use the play icon to watch a demo. In coop, each player can have a separate demo.
 - **Review the run.** **Splits** always shows the chamber you finished. Check your split
