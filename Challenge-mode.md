@@ -50,12 +50,14 @@ newer answer shows the next time you open the chapter.
   top. Each row has **Compare** (make this run
   what your splits compare against, see [Timer, splits, comparisons and the
   ghost](Timer,-splits,-comparisons-and-the-ghost)), **Watch** (play its demo, see [Demos](Demos-and-the-demo-viewer)) and **Video**
-  (opens its page in your browser). A coop run shows both players, Atlas in blue above P-body in
-  orange, each with a **Watch** for the demo from their side; on older runs, where the boards don't
-  know who hosted, they have no colour. In a coop
-  chamber, a run with a demo also has **Practice with this partner**: it makes that run the one your splits
-  compare against and starts the chamber in Solo Co-op with its partner (see [Practice
-  mode](Practice-mode)).
+  (opens its page in your browser). A coop run shows both players side by side, Atlas in blue and
+  P-body in orange, each with their own **Watch** (the demo from their side), **Video** (when that
+  player uploaded one) and **Practice with this partner**, and the run's one **Compare** beside its
+  time. On older runs, where the boards don't know who hosted, the players have no colour.
+  **Practice with this partner** makes that run the one your splits compare against and starts the
+  chamber in Solo Co-op with that player as your recorded partner, you as the other robot (see
+  [Practice mode](Practice-mode)). On an older run the client first downloads that player's demo
+  to find out which robot they were, then starts.
 
   ![A coop board with Practice with this partner](images/guide-board-practice-partner.png)
  A download shows its progress with a **Cancel** button. The
@@ -117,7 +119,9 @@ See [What counts as a legal run](What-counts-as-a-legal-run).
 - **Compare times.** Scroll the **Leaderboard** or jump to **My PB** or **WR**. Each gap
   is relative to your PB for the selected chamber. Steam friends have a small friend icon on their picture. Turn on
   **Friends only** to rank just you and your friends. **WR** returns to the full board.
-  Use the play icon to watch a demo. In coop, each player can have a separate demo.
+  Use the demo icon to watch a demo and the play icon to open a video. In coop, each player has
+  their own demo, video and **Practice with this partner**, which leaves the chamber and starts it
+  in Solo Co-op with that player as your recorded partner.
 - **Review the run.** **Splits** always shows the chamber you finished. Check your split
   times, golds, possible time save, sum of best, gap to WR and PB history here.
 

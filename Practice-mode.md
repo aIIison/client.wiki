@@ -41,8 +41,10 @@ or couldn't be downloaded. The download starts as soon as you pick the chamber, 
 quicker. Without a demo, **With recorded partner** can't be picked. When the download failed,
 **Retry download** tries again.
 
-To practise with another run's partner, open the chamber's **Board** tab in the [chamber
-browser](Challenge-mode) and press **Practice with this partner** on that run's row.
+To practise with another run's player, open the chamber's **Board** tab in the [chamber
+browser](Challenge-mode) (or the board on the finish screen) and press **Practice with this
+partner** next to that player's name. They become your recorded partner and **You play** switches
+to the other robot.
 
 - The partner presses the same keys it pressed in the run, so it walks, jumps, shoots portals and
   presses buttons by the game's own rules.
