@@ -427,11 +427,11 @@ See [Practice mode](Practice-mode).
 | Row | What it does |
 |---|---|
 | **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
-| **Recorded partner pull-back** | The distance, in units, beyond which the recorded partner moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
-| **Show partner pull-backs** | A short notice when the recorded partner is moved a long way back to its run (on by default); short moves are only counted, in the notice at the chamber's end |
+| **Recorded partner pull-back** | Only where the game can't place the recorded partner on its run every tick: the distance, in units, beyond which it moves back to its run at once; closer, it's steered back (0 to 256, 16 by default; 0 keeps it on the recorded positions) |
+| **Show partner pull-backs** | Only where the game can't place the recorded partner on its run: a short notice when it is moved a long way back to its run (on by default); short moves are only counted, in the notice at the chamber's end |
 | **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
-| **Wait for me** | The recorded partner waits for you where its run needed you: at doors, airlocks, fizzlers and moving parts, for your portals and for what you pick up (on by default); off, it keeps to its run's time. Also on the Practice screen |
-| **Skip ahead to me** | When you wait at a door, fizzler or moving part the recorded partner hasn't got to, it skips ahead along its run to wait there, never past a closed gate (on by default). Works with Wait for me. Also on the Practice screen |
+| **Wait for me** | The recorded partner waits for you where its run needed you: at doors, airlocks, fizzlers and moving parts, for your portals and for what you pick up (off by default); off, it keeps to its run's time. Also on the Practice screen |
+| **Skip ahead to me** | When you wait at a door, fizzler or moving part the recorded partner hasn't got to, it skips ahead along its run to wait there, never past a closed gate (off by default). Works with Wait for me. Also on the Practice screen |
 
 ## Triggers page
 The **Triggers** page is the list of split trigger sets, not rows. It is one list in two

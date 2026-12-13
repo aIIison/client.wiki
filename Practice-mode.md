@@ -46,12 +46,12 @@ browser](Challenge-mode) (or the board on the finish screen) and press **Practic
 partner** next to that player's name. They become your recorded partner and **You play** switches
 to the other robot.
 
-- The partner presses the same keys it pressed in the run, so it walks, jumps, shoots portals and
-  presses buttons by the game's own rules.
-- If it strays a little from where the run had it, it's steered back smoothly. Further than the
-  **Recorded partner pull-back** distance, or on the wrong side of a portal, it's moved back at
-  once. A short notice says so when the move is a long one; turn it off with **Show partner
-  pull-backs**.
+- Every tick the partner is exactly where its runner was, moving as they moved, so it never
+  drifts off its run. It looks, shoots portals and presses use with the same keys as in the run.
+- On a game where the client can't place it like that, it walks by its own keys instead: a little
+  off its run, it's steered back smoothly; further than the **Recorded partner pull-back**
+  distance, or on the wrong side of a portal, it's moved back at once. A short notice says so
+  when the move is a long one; turn it off with **Show partner pull-backs**.
 - Just before it shoots a portal or presses use, it's put exactly where the run had it, so the
   shot starts from the same spot and the portal lands where the run's did, unless the world has
   changed (your own portals in the way, for example).
@@ -78,8 +78,9 @@ to the other robot.
   holds the shot for a moment until you're through, as its runner's partner was. When the chamber is done,
   a short notice says how long it
   waited for you and how many times it was moved back to its run, and the run-finished panel shows
-  the time it waited (see [Challenge mode](Challenge-mode)). Turn **Wait for me** off to
-  have it keep to its run's time instead, as if you were as fast as its runner's partner.
+  the time it waited (see [Challenge mode](Challenge-mode)). All this waiting happens only with
+  **Wait for me** on; it's off at first, and the partner keeps to its run's time, as if you were
+  as fast as its runner's partner.
 - If you're faster than its run, it doesn't hurry: you wait for it, as you would for a real
   partner. With **Skip ahead to me** on (it is on at first), once you've waited 3 seconds at a
   door, fizzler or moving part it hasn't got to yet, it skips ahead along its run to where it
