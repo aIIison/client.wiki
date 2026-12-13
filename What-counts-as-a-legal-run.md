@@ -28,10 +28,11 @@ It reads:
 |---|---|
 | **Run · legal** | Nothing the client knows about is in the way |
 | **Run · fixes not verified** | Something the client does that verifiers haven't approved yet is on (see below) |
+| **Run · modpack not approved** | A modpack the moderators haven't approved yet is loaded (see [Modpacks](#modpacks-pending-approval-in-run-mode)) |
 | **Run · unverified mods** | A native mod other than the client's own is loaded |
 | **Run · unverified plugins** | A server plugin such as SourceAutoRecord runs in the game (see [Server plugins](#server-plugins)) |
 | **Run · unverified** | More than one of the reasons above, or the client can't read the game's `sv_cheats` or timescale and so can't vouch for the run |
-| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on; a game setting is outside the rules (see [Settings the rules limit](#settings-the-rules-limit)); a development command was used in Run mode; a modpack the moderators haven't approved is loaded; the game was started for a scripted test; or the client is a development build |
+| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on; a game setting is outside the rules (see [Settings the rules limit](#settings-the-rules-limit)); a development command was used in Run mode; the game was started for a scripted test; or the client is a development build |
 | **Practice** | You are in Practice mode |
 
 A run that had cheats on stays **Run · not legal** after you turn them off again. Turning `sv_cheats`
@@ -106,9 +107,9 @@ Demos or the pause menu), or press **C** on the main menu or the pause menu, to 
 
 - **Keeps attempts from counting**: Practice mode, cheats, a changed game speed (now, or earlier in
   the attempt or run going on), game settings the client can't read, a server plugin, unverified
-  mods, a modpack that isn't approved for runs, a development command used in Run mode and each
-  setting outside the rules.
-- **Counts, but shows as not verified**: test mode in a scripted test, and a development build.
+  mods, a development command used in Run mode and each setting outside the rules.
+- **Counts, but shows as not verified**: a modpack the moderators haven't approved yet, test mode
+  in a scripted test, and a development build.
 
 Each line has a button that fixes it: **Switch to Run**, **Turn cheats off**, **Set to 1**, **Turn
 off**, **Turn them off**, or for a setting outside the rules **Set to** its nearest allowed value
@@ -192,18 +193,19 @@ them on conditions the client meets: Run mode counts **Shadow depth refresh rate
 view rate** as off below 30 a second, and **No shadows from in-world screens** acts only in the coop hub. The **All
 performance fixes** switch turns them all off or on at once.
 
-### Modpacks: only approved ones in Run mode
+### Modpacks: pending approval in Run mode
 
 **Modpacks** are files mounted over the game's (see [Mods and modpacks](Mods-and-modpacks#modpacks)).
-Any modpack loads in Practice mode. In Run mode only modpacks the speedrun moderators approved
-load, and they leave the badge as it is. A modpack is approved by its exact files: changing,
-adding or removing any file in it means it is no longer the approved modpack. None is approved
-yet.
+Any modpack loads in Practice mode and in Run mode. The speedrun moderators approve modpacks by
+their exact files: changing, adding or removing any file in it means it is no longer the
+approved modpack. None is approved yet. Approved ones leave the badge as it is. One that isn't
+approved marks the run pending approval, like a fix the verifiers haven't approved: the badge
+reads **Run · modpack not approved**, the pre-run check names it under "Counts, but shows as not
+verified", and the attempt counts.
 
-Switching to Run mode takes every other modpack out at once and loads the level again, so
-nothing of it stays on screen; its sounds come out when you leave the map. While one that isn't
-approved is still loaded, the badge reads **Run · not legal**, the pre-run check names it, and
-the attempt doesn't count.
+A modpack that changes collision (holds a `.phy` file) changes gameplay, so it loads in Run mode
+only once it is approved. Switching to Run mode takes such a modpack out at once and loads the
+level again, so nothing of it stays on screen; its sounds come out when you leave the map.
 
 A stock setup's badge reads **Run · legal**.
 The badge is about your setup: the client itself isn't approved for submissions to the boards yet.
