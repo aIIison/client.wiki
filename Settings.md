@@ -202,6 +202,7 @@ Sections **Volume**, **Voice** and **Menus**.
 | **Master volume** | Every sound the game makes |
 | **Music volume** | The soundtrack, on top of the master volume |
 | **Mute in the background** | No sound while the game window isn't focused |
+| **Mute dialogue** | Silences GLaDOS, Wheatley, the announcer, Cave Johnson, the cores and the potato, and other sounds no longer duck under them. Off by default |
 | **Voice volume** | Your coop partner's voice chat |
 | **Menu sounds** | The client's menus play the game's own UI sounds. On by default |
 | **Menu sound volume** | How loud the menu sounds are, on top of the master volume (80% by default) |
@@ -219,6 +220,13 @@ same ones:
 | A number's **-** or **+**, a step through values | `ui/move.wav` |
 | A screen opened or closed with a key (F1, Esc) | `ui/ui_coop_hud_activate_01.wav`, `ui/ui_coop_hud_deactivate_01.wav` |
 | A message that something worked, or failed | `ui/beepclear.wav`, `ui/menu_invalid.wav` |
+
+**Mute dialogue** only changes what you hear. The lines still play, in silence, so scenes,
+captions and everything that waits for a line happen at the same moment as with it off. Switching
+it off in the middle of a line plays the rest of the line. It lasts through map loads and configs.
+Music and the tractor beam, gel and other sound layers behave as they do with it off. Verifiers
+haven't approved it yet, so while it is on a run shows **Run · fixes not verified** (see
+[What counts as a legal run](What-counts-as-a-legal-run)).
 
 ## Controls
 The mouse (**Mouse sensitivity**, **Invert mouse**, **Raw input**), then every gameplay key, then
