@@ -107,9 +107,11 @@ to the other robot.
 
 ## The tools
 
-Each tool is a key. Set the keys on the [Controls page](Controls) under **Practice**. The tools have no
-on/off switch: they do nothing until you press their key, and work only in Practice mode. Their
-slots and values are in the pause menu's *Session settings*.
+Each tool is a key. Set the keys on the [Controls page](Controls) under **Practice**. With no key
+bound, use the tool from the pause menu's *Session settings*: each tool has a row or button there that
+does exactly what its key does (noclip, timescale and the segment loop are switches that show whether
+the tool is on; the bookmark and savestate slots have Save and Load buttons; the EHM serial has a Set
+button). The tools work only in Practice mode; in Run mode their rows are greyed out.
 
 | Tool | Controls row | What it does |
 |---|---|---|

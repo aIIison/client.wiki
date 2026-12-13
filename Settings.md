@@ -338,7 +338,9 @@ Split triggers split chambers at custom points, from the trigger sets on the
 ## Practice
 
 ### Practice tools
-Preferences for practice. The in-play tools' settings (savestate and bookmark slots, the practice timescale, EHM, the trigger view) are on the [Session settings panel](Settings#session-settings-panel). The tools themselves (savestates, bookmarks, noclip, timescale, segment loops, custom EHM, the trigger editor and the recorded partner) have no on/off row: they do nothing until you press their key or button, and in Run mode their keys say they work in Practice mode only. See [Practice mode](Practice-mode).
+Preferences for practice. The in-play tools and their settings (noclip, timescale, segment loops, the recorded partner, savestate and bookmark slots, EHM, the trigger view) are on the [Session settings panel](Settings#session-settings-panel), where each tool has a row or button that does what its key does. See [Practice mode](Practice-mode).
+
+**In Run mode, every row that only works in Practice is greyed out**, here and on the Session settings panel: it keeps its value but can't be changed. Each section with such rows says so under its heading, with a **Switch to Practice** button.
 
 | Row | What it does |
 |---|---|
@@ -359,8 +361,14 @@ number, **Del** resets it, **Shift+Enter** opens its key and conditions, and **E
 bound key still works, and what it changes also lasts only for the session.
 
 **What you set here lasts until the game restarts.** Each row starts at its default every time you
-start the game, except the rows tagged **Saved**, which keep their value. Practice mode rules are
-unchanged: the Run / Practice switch locks the practice tools in Run mode as before.
+start the game, except the rows tagged **Saved**, which keep their value. In Run mode every
+practice-only row is greyed out with its value kept, and a note at the top has **Switch to Practice**.
+
+The tools that act when you use them have rows too, so you can use them with no key bound. A tool's
+row shows what the tool is doing now and does exactly what its key does: press the key and the row
+follows.
+
+![Session settings in Practice mode: the Noclip, Timescale, Loop and Recorded partner rows, and Save and Load beside the slots](images/session-settings-tools.png)
 
 #### Run
 The run options of a chamber's panel (the CM browser's and the pause menu's *Select chamber*), so
@@ -378,13 +386,17 @@ Challenge mode, Demos): a change in one place shows in the others, and they are 
 | Row | What it does |
 |---|---|
 | **Funnel into portals** | The game's help that eases you into a portal you walk toward (on by default). A run keeps it on; only Practice mode can switch it off |
-| **Practice timescale** (Saved) | The game's speed while the **Timescale** bind is on (0.1 to 10, 0.5 by default) |
+| **Noclip** | Flies through walls while on, the same as the **Noclip** key |
+| **Timescale** | Plays at the practice timescale while on, the same as the **Timescale** key |
+| **Practice timescale** (Saved) | The game's speed while **Timescale** is on (0.1 to 10, 0.5 by default) |
+| **Loop between splits** | Loops the segment between the **Loop start split** and **Loop end split** while on, the same as its key |
+| **Recorded partner** | In a coop chamber, starts it again with a board run's partner as the other robot; off stops the partner (see [Practice mode](Practice-mode)) |
 
 #### Savestates & bookmarks
 | Row | What it does |
 |---|---|
-| **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use |
-| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use |
+| **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use. The two buttons beside it save and load that bookmark |
+| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate |
 
 #### EHM
 **Prevent EHM** is a fix for the game's server, from SourceAutoRecord, which the rules recommend
@@ -394,7 +406,7 @@ and allow in runs; setting up EHM on purpose is still practice only.
 |---|---|
 | **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
 | **EHM entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
-| **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
+| **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM). The check button beside it is **Set slot serial** |
 
 #### Trigger tools
 Drawing and editing split triggers in the world, in Practice mode. The trigger sets themselves are
