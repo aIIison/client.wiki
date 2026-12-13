@@ -123,7 +123,8 @@ See [What counts as a legal run](What-counts-as-a-legal-run).
   their own demo, video and **Practice with this partner**, which leaves the chamber and starts it
   in Solo Co-op with that player as your recorded partner.
 - **Review the run.** **Splits** always shows the chamber you finished. Check your split
-  times, golds, possible time save, sum of best, gap to WR and PB history here.
+  times, golds, possible time save, sum of best, gap to WR and PB history here. After a practice
+  attempt it shows the split times only, without golds, time saves or sum of best.
 
 The board opens around your PB by default, or at the top if you have no PB. Choose a different
 **Leaderboard starting position** in [Settings > Demos & boards > Leaderboards](Settings#leaderboards).

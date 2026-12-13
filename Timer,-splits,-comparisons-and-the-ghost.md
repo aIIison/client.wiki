@@ -34,6 +34,11 @@ Like in LiveSplit, the splits also show:
 
 Each of the three has its own switch in the HUD editor ([The HUD](The-HUD-and-the-HUD-editor)).
 
+None of the three shows in Practice mode: savestates, noclip and the other practice tools make a
+segment's time meaningless, so a practice attempt never shows a gold, a possible time save or a
+sum of best, and never saves a gold. The golds you already have stay. The mode an attempt starts
+in decides for the whole attempt: switching mid-attempt changes it from the next one.
+
 In coop, each player also gets a pill on the split's row with their own delta against the same
 player in the comparison ([Coop](Coop#in-the-hud-and-the-finish-panel)).
 
