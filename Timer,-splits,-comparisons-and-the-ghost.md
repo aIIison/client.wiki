@@ -16,7 +16,10 @@ is started and ended is in [Fullgame](Fullgame).
 A split is a named point inside a chamber, like "Entry" or "Button". The client takes them from
 the community's split triggers for that map (and from your own, if you made some, see
 [Practice mode](Practice-mode#trigger-view-and-trigger-editor)). While you play, each split shows
-its time and how far ahead or behind the comparison you are at that point. The base sets update
+its time and how far ahead or behind the comparison you are at that point: **Delta** is your time
+there minus the comparison's, and nothing else. A split you haven't reached yet has no delta; its
+**Time** shows the comparison's time there, dimmed, as the time to beat. When the comparison has
+split times, a split it never reached is left out until you reach it. The base sets update
 once a day unless you turn that off (*Settings > Timer & splits > Custom splits > Update the community trigger
 sets*). The switch for splitting at all is *Split triggers* in the same section.
 
@@ -71,7 +74,9 @@ have splits of the same names. Otherwise, with split triggers that are all zones
 own), they come from the run's demo: the times the run went through each zone.
 
 In coop, the timer also shows your **Partner**'s delta on its own line, marked with your partner's
-robot colour, and the splits get a **Partner** column beside your own delta.
+robot colour. Where the splits have no player pills, they get a **Partner** column beside your own
+delta; with pills, those already hold your partner's delta, so the column stays away and the timer
+keeps its solo width.
 
 ## The ghost
 

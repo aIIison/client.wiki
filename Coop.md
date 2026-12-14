@@ -214,14 +214,21 @@ Real chat from your partner always shows. With the HUD turned off, the game's ow
 The [HUD](The-HUD-and-the-HUD-editor) works for the host and for the guest (orange). The timer shows your partner's
 delta when they use the client too.
 
-A checkpoint both players have to reach is one row. Its time and delta are for when both got
-there (the later of the two). After its name, a blue pill for Blue (Atlas) and an orange one for
-Orange (P-body), always in that order, hold each player's own delta against the same player in the
-comparison: your PB, the WR, your best segments or the board run you picked. A pill turns gold when
-that player beat their own best segment there. Until a player gets there, their pill shows the
-comparison's time, dimmed, or a dash when the comparison has none for them. A split only one player
-has, like a button only Orange presses, shows just that player's pill. The run-finished panel's
-**Splits** tab shows the same pills.
+A checkpoint both players have to reach is one row. Its **Delta** is the time both of you got
+there (the later of the two) minus the comparison's time for both: your PB, the WR, your best
+segments or the board run you picked. Until both are there, the row has no delta, and **Time**
+shows the comparison's time, dimmed, as the time to beat.
+
+Under the split's name, a blue pill for Blue (Atlas) and an orange one for Orange (P-body), always
+in that order, hold each player's own delta against the same player in the comparison. A pill
+turns gold when that player beat their own best segment there. A pill shows a dimmed dash until
+its player gets there, and a dash when the comparison has no split for them. A split only one
+player has, like a button only Orange presses, shows just that player's pill. The pills sit on
+their own line, so the timer is as wide in coop as in solo; a long split name is shortened with
+"…" instead.
+
+A split the comparison never reached, for either player, gets no row until one of you reaches it.
+The run-finished panel's **Splits** tab shows the same pills.
 
 ![Coop splits with a pill per player](images/coop-split-pills.png)
 
