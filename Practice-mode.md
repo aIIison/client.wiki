@@ -47,19 +47,19 @@ partner** next to that player's name. They become your recorded partner and **Yo
 to the other robot.
 
 - Every tick the partner is exactly where its runner was, moving as they moved, so it never
-  drifts off its run. It looks, shoots portals and presses use with the same keys as in the run.
-- On a game where the client can't place it like that, it walks by its own keys instead: a little
-  off its run, it's steered back smoothly; further than the **Recorded partner pull-back**
-  distance, or on the wrong side of a portal, it's moved back at once. A short notice says so
-  when the move is a long one; turn it off with **Show partner pull-backs**.
-- Just before it shoots a portal or presses use, it's put exactly where the run had it, so the
-  shot starts from the same spot and the portal lands where the run's did, unless the world has
-  changed (your own portals in the way, for example).
+  drifts off its run, and its jumps, flings and trips through portals look as they did in the run.
+  It looks, shoots portals and presses use with the same keys as in the run, from the same spot,
+  so its portals land where the run's did, unless the world has changed (your own portals in the
+  way, for example).
+- It never stands in you: where its run would put it inside you, it steps just beside you (or onto
+  you, or under you, whichever is nearest) and goes back to its run as soon as you're out of the way.
+- If the game can't place it on its run, there is no recorded partner: the chamber plays without
+  one and a short notice says so.
 - What it does to the chamber happens as in its run: every button it pressed (by standing on it,
   brushing past it or using it), every cube or ball it picked up or dropped. If your game doesn't
   get the same result within a few ticks of the run's moment, the partner gets it anyway: the
   button goes down (or up), or the object goes into (or out of) its hands. An object it was
-  carrying that gets left behind, for example when it's moved back to its run through a wall, is
+  carrying that gets left behind, for example when it's moved through a portal ahead of it, is
   put back in its hands. On Fling Crushers it opens the first door with its own two quick presses,
   as its runner did, and you don't need to press anything.
 - It waits for you at doors, airlock doors, fizzlers and moving parts such as stairs, the exit
@@ -67,8 +67,7 @@ to the other robot.
   until it opens, then goes on. It waits for your portals too: before going through a pair of your
   portals that its run went through, and before shooting its own portal where, in the run, your
   robot had just placed a portal or picked something up (on Lasers, it shoots the portal that
-  raises the stairs only once you've taken the turret out of the laser). If you're standing where
-  it waits, it waits a little further back instead of in you. While it waits, it turns to look at
+  raises the stairs only once you've taken the turret out of the laser). While it waits, it turns to look at
   you when you come near. If it has waited 10 seconds, a short notice says what for, such as
   "Partner waiting for airlock door 1". If a door it waits for still hasn't opened a minute
   after the run's own wait there, it gives up and goes on with its run. Something its runner
@@ -77,12 +76,12 @@ to the other robot.
   gives up after 10 seconds. If you're going into its portals just as it shoots one of them, it
   holds the shot for a moment until you're through, as its runner's partner was. When the chamber is done,
   a short notice says how long it
-  waited for you and how many times it was moved back to its run, and the run-finished panel shows
+  waited for you, and the run-finished panel shows
   the time it waited (see [Challenge mode](Challenge-mode)). All this waiting happens only with
   **Wait for me** on; it's off at first, and the partner keeps to its run's time, as if you were
   as fast as its runner's partner.
 - If you're faster than its run, it doesn't hurry: you wait for it, as you would for a real
-  partner. With **Skip ahead to me** on (it is on at first), once you've waited 3 seconds at a
+  partner. With **Skip ahead to me** on (it's off at first), once you've waited 3 seconds at a
   door, fizzler or moving part it hasn't got to yet, it skips ahead along its run to where it
   waits there, with a short notice: "Partner skipped ahead to you". It never skips past a door or
   portal of yours that isn't open yet, nor so far that something it picks up later (a cube still
