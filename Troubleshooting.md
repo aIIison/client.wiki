@@ -67,7 +67,7 @@ It takes effect at the next start, and is Windows only for now.
 **A mod or modpack seems to break the game.**
 Start the game with **P2SR Client (safe mode)** (Start menu, or the applications menu on Linux) to
 have every mod off, then switch the mod off on the Mods page. See [Mods and modpacks](Mods-and-modpacks#safe-mode). For a modpack, switch it off on the Modpacks page
-and press **Reload**.
+and press **Reload** (the circling arrows icon at the top).
 
 **The leaderboards show nothing.**
 The boards need an internet connection. Check *Settings > Demos & boards > Leaderboards*: **Leaderboards**

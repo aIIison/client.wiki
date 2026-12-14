@@ -7,8 +7,8 @@ button at the top right leaves; **Esc** does the same.
 
 The left side lists the pages, in this order: the game's own settings first, **Video**, **Audio**
 and **Controls**, then the client's own, **HUD & crosshair**, **Timer & splits**, **Demos & boards**,
-**Practice**, **Triggers** and **Performance**, then **Mods**, **Modpacks** and **Mod settings**
-(while a mod has settings), **General** and **About**. **Page Up** and **Page Down** turn through
+**Practice**, **Triggers** and **Performance**, then **Mods** and **Modpacks**, **General** and
+**About**. **Page Up** and **Page Down** turn through
 them in the same order, and so do the search results.
 Every page with sections (the client's own pages, **Video**, **Audio**, **Controls**, **Modpacks**
 and **Triggers**) is one list of all its
@@ -16,7 +16,7 @@ sections, with a heading over each, and its sections are listed under the open p
 section to scroll the list to it. As you scroll, the section you are reading stays highlighted.
 
 - **Search all settings** at the top of the page finds rows on every page: the client's own
-  sections and mods, **Video**, **Audio** and **Controls**. It looks at a row's name,
+  sections, mods and their settings, **Video**, **Audio** and **Controls**. It looks at a row's name,
   its description and its section, and every word you type has to appear somewhere ("hud scale"
   and "scale hud" find the same row). Pages without rows of their own, like **Triggers**, are
   found by their name. Matches are grouped by page, then by section; "No settings match your
@@ -501,10 +501,9 @@ The mods page: [Mods and modpacks](Mods-and-modpacks).
 ## Modpacks
 The modpacks page: [Mods and modpacks](Mods-and-modpacks#modpacks).
 
-## Mod settings
-A mod can add its own settings. They are on this page, under the mod's name, and the page shows
-only while a mod has settings. Rows the client only uses to remember things for itself (your last
-chamber, your last practice map) are not listed.
+A mod can add its own settings. They are on the **Mods** page: click the mod's name in the
+navigation, or its **Settings** button, to open them
+([A mod's settings](Mods-and-modpacks#a-mods-settings)).
 
 ## General
 

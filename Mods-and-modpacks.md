@@ -8,7 +8,7 @@ logic. Modpacks replace game files, like materials and models. Both live in your
 
 *Settings > Mods* lists every mod in one list, and the navigation on the left names each one with
 a dot for its state (blue loaded, orange off in Run mode, a ring off, red error); click a name to
-jump to it. To add a mod, put its folder in `mods` inside your data folder and restart the game.
+open that mod's settings, or, for a mod without settings, to jump to it in the list. To add a mod, put its folder in `mods` inside your data folder and restart the game.
 **Open mods folder** (the folder icon) at the top shows that folder in your file manager. The page names the folder
 if you have none yet ("No mods yet. To add one, put its folder in ..."). The search at the top
 searches every Settings page, mods included.
@@ -35,10 +35,22 @@ Once you have changed a switch, the notice at the top offers **Quit to apply**: 
 then quits the game, and the mods load as switched when you start it again.
 
 The keyboard works the page as it works Settings: **Up** and **Down** move between mods, **Left**
-and **Right** switch the mod off and on, **Enter** flips it, and **Page Up** and **Page Down** go
-to the page before or after. **Esc** clears the search, else closes the page.
+and **Right** switch the mod off and on, **Enter** flips it, **Shift+Enter** opens its settings,
+and **Page Up** and **Page Down** go to the page before or after. **Esc** clears the search, else
+closes the page.
 
-Each mod's settings show on the Mod settings page under the mod's name.
+### A mod's settings
+
+![A mod's settings on the Mods page](images/guide-mod-settings.png)
+
+A mod that has settings has a **Settings** button (the sliders icon) beside its switch; a mod
+without settings has none. The button, the mod's name in the navigation, or **Shift+Enter** opens
+its settings in place of the list, under the mod's name and version. They work like any other
+Settings rows: change them with the mouse or the keyboard (**Up** and **Down** move, **Left** and
+**Right** change a value, **Enter** switches or binds, **Del** resets, **Shift+Enter** or a right
+click opens Key & conditions). The back arrow next to the mod's name, **Esc**, or **Mods** in the
+navigation takes you back to the list. The search at the top finds a mod's settings too, under
+the mod's name, and opens them at the row it found.
 
 ### LiveSplit
 
@@ -50,7 +62,8 @@ client's challenge mode and fullgame times. It only sends times and is allowed i
 2. Start the game. The main menu shows "LiveSplit connected" once it is connected; the mod keeps
    retrying quietly until LiveSplit is up.
 
-On Linux, or for LiveSplit One, switch on **Use LiveSplit One** in the mod's settings, open
+On Linux, or for LiveSplit One, switch on **Use LiveSplit One** in the mod's settings (*Settings >
+Mods*, click **LiveSplit**), open
 **Connect to Server** in LiveSplit One and enter `ws://localhost:16834`, with timing set to
 **Game Time**. The default port is 16834 for both.
 
@@ -62,8 +75,9 @@ On Linux, or for LiveSplit One, switch on **Use LiveSplit One** in the mod's set
 `modpacks` folder of your data folder, with loose files in the game's layout (`materials/...`,
 `models/...`) or VPK files. A VPK put straight into the `modpacks` folder is a modpack too, named
 after its file: one `.vpk` on its own, or a `name_dir.vpk` with its `name_000.vpk` and so on next
-to it (those archives go with it and aren't modpacks of their own). **Open folder** (the folder icon) at the top
+to it (those archives go with it and aren't modpacks of their own). **Open modpacks folder** (the folder icon) at the top
 shows the `modpacks` folder in your file manager, and the page names it if you have none yet.
+**Reload** (the circling arrows icon beside it) reads the folders again; see below.
 
 - **VPK files** go at the top of the modpack's folder: one `.vpk` file on its own, or a
   `name_dir.vpk` with its `name_000.vpk`, `name_001.vpk` and so on next to it. The game reads
