@@ -79,7 +79,8 @@ Where the rules write a banned setting with a value next to it (`rate`, `cl_inte
 A setting outside the rules makes the badge **Run · not legal**, with a reason such as "fps_max is
 outside the rules (allowed 30–999)" or "rate was changed from the game's 30000 (the rules ban
 changing it)". The [pre-run check](#the-pre-run-check) has a button that sets it back: to the
-nearest allowed value, or to the game's own. If a setting goes outside the rules while an attempt
+best value for a run (`fps_max` 999, full movement speed), to the nearest allowed value for a
+personal choice such as the field of view, or to the game's own. If a setting goes outside the rules while an attempt
 or run is going, that attempt doesn't count even after you set it back, like cheats; the next
 attempt clears it.
 
