@@ -539,7 +539,7 @@ game's physics penetration error boxes off. Neither is a setting, and neither ch
 ### Updates
 | Row | What it does |
 |---|---|
-| **Check for updates** | Once a day, asks whether a newer P2SR Client is out and says so in a short message and under **About**. Off, the client never asks, downloads or installs anything. Takes effect at the next start |
+| **Check for updates** | Every time the client starts, asks whether a newer P2SR Client is out and says so in a short message and under **About**. Off, the client never asks, downloads or installs anything. Takes effect at the next start |
 | **Include pre-releases** | Test versions that come out before a full release count as updates too. On by default while there is no full release yet; off waits for full releases |
 | **Install updates automatically** | Downloads a newer version in the background while you play and installs it the next time you start the game. A short message says "Update 0.x.y downloaded: it installs the next time you start", and the next start says "Updated to version 0.x.y." Off, you're only told a new version is out. On by default |
 
