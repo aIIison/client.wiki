@@ -224,9 +224,8 @@ same ones:
 **Mute dialogue** only changes what you hear. The lines still play, in silence, so scenes,
 captions and everything that waits for a line happen at the same moment as with it off. Switching
 it off in the middle of a line plays the rest of the line. It lasts through map loads and configs.
-Music and the tractor beam, gel and other sound layers behave as they do with it off. Verifiers
-haven't approved it yet, so while it is on a run shows **Run · fixes not verified** (see
-[What counts as a legal run](What-counts-as-a-legal-run)).
+Music and the tractor beam, gel and other sound layers behave as they do with it off. It is
+allowed in runs.
 
 ## Controls
 The mouse (**Mouse sensitivity**, **Invert mouse**, **Raw input**), then every gameplay key, then

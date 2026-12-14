@@ -19,7 +19,7 @@ is *Settings > HUD & crosshair > HUD > HUD*.
 | **Performance** | Your frame rate; turn on more to see the frame time, the 1% low, the slowest and fastest frames, and graphs of the frame time and frame rate |
 | **Jump stats** | Practice only. Your last jump: the speed you gained or lost in the air, your takeoff speed, and how far and how high it went. Before your first jump each shows a dash |
 | **Strafe sync** | Practice only. How well your mouse turns matched your strafe keys during the jump, in percent |
-| **Coop connection** | Coop only. Your ping, packet loss and choke to your partner. It says **Good**, or **Lagging** in orange when the connection is the problem |
+| **Coop connection** | Online coop only (hidden in split screen). Your ping, packet loss and choke to your partner. It says **Good**, or **Lagging** in orange when the connection is the problem |
 
 While a demo plays, the HUD shows the recorded run ([Demos](Demos-and-the-demo-viewer#the-hud-while-you-watch)).
 
