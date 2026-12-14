@@ -159,7 +159,7 @@ seek bar you can click. The buttons:
 | **-5 s** | Left arrow | Back five seconds |
 | **Play** / **Pause** | Space | Plays or pauses |
 | **+5 s** | Right arrow | Forward five seconds |
-| **Frame** | F | One frame forward |
+| **Frame** | F | One frame forward, and pauses (two ticks in a single-player demo) |
 | **Slower** / **Faster** | Down / Up arrow | Changes the speed, shown between them |
 | **Blue: name** / **Orange: name** | B | A coop run from a board: switches to that player's side |
 | **Hide bar** | C | Fades out only the bar; the HUD stays, and its bottom elements move back down. **C** brings it back |
@@ -167,6 +167,10 @@ seek bar you can click. The buttons:
 | **Stop** | Esc | Ends the demo |
 
 Going back keeps the bar up and shows where the demo now is.
+
+In a single-player demo every jump (the seek bar, **-5 s**, **+5 s**, **Start** and **Frame**) lands
+on a tick that keeps the demo smooth, so it may land a tick away from where you clicked, and plays
+on as smoothly as from the start.
 
 Switching sides goes on from the same moment, paused or not, at the same speed. The other player's
 demo downloads while you watch; if it isn't there yet, the run plays on until it is, and the bar
