@@ -16,7 +16,7 @@ is *Settings > HUD & crosshair > HUD > HUD*.
 | **Position** | Where you are: X, Y and Z in world units |
 | **Angles** | Where you look: pitch and yaw (roll too, if you turn it on) in degrees |
 | **Velocity** | Your velocity along X, Y and Z in u/s; the Speed element shows its length |
-| **Performance** | Your frame rate; turn on more to see the frame time, the 1% low, the slowest and fastest frames, and graphs of the frame time and frame rate |
+| **Performance** | Your frame rate; turn on more to see the frame time, the 1% low, the slowest and fastest frames, your input delay and render time, and graphs of the frame time, frame rate and input delay |
 | **Jump stats** | Practice only. Your last jump: the speed you gained or lost in the air, your takeoff speed, and how far and how high it went. Before your first jump each shows a dash |
 | **Strafe sync** | Practice only. How well your mouse turns matched your strafe keys during the jump, in percent |
 | **Coop connection** | Online coop only (hidden in split screen). Your ping, packet loss and choke to your partner. It says **Good**, or **Lagging** in orange when the connection is the problem |
@@ -176,7 +176,7 @@ And each one has its own:
 | **Fullgame timer** | **Sum of best**, **Possible time save**, **Gold highlight** |
 | **Position**, **Velocity** | **X**, **Y**, **Z**, **Decimal places** (0 to 3, 2 by default; Run mode shows at most 2, as the speedrun rules allow), **Title**, **Axis labels**, **Layout** (**Column** or **Row**, all on one line) |
 | **Angles** | **Pitch**, **Yaw**, **Roll** (off by default), and the same **Decimal places**, **Title**, **Axis labels** and **Layout** |
-| **Performance** | **FPS** (on by default), **Frame time**, **1% low**, **Min / max**, **Frame time graph**, **FPS graph**, **Graph length** (2 to 10 s, 5 by default), **Frame time graph top** (20 ms by default), **FPS graph top** (300 by default), **Title**, **Labels**, **Layout** |
+| **Performance** | **FPS** (on by default), **Frame time**, **1% low**, **Min / max**, **Input delay** (**Off**, **Average** or **With 1% high**; off by default), **Render time**, **Frame time graph**, **FPS graph**, **Input delay graph**, **Graph length** (2 to 10 s, 5 by default), **Frame time graph top** (20 ms by default), **FPS graph top** (300 by default), **Input delay graph top** (40 ms by default), **Title**, **Labels**, **Layout** |
 | **Jump stats** | **Speed gain**, **Takeoff speed**, **Distance**, **Height**, **Title**, **Labels**, **Layout** |
 | **Strafe sync** | **Title** |
 
@@ -184,3 +184,15 @@ The Performance element's FPS and frame time average the last half second, and i
 rate of your slowest 1% of frames) and min / max cover the last five seconds. The numbers change
 four times a second. The frame time graph shows the slowest frame of each 1/30 s, so a stutter
 stands out; anything past a graph's top is drawn at the top.
+
+![The Performance element with its input delay and render time](images/guide-hud-latency.png)
+
+**Input delay** is the time from the game reading your mouse and keys to that frame being on
+your screen. Its label says what it is measured to: **Input to screen** where the client can see
+when the driver shows the frame, **Input to present** where it can't (the moment the frame is
+handed to the driver, a little earlier). It averages the last half second, like FPS; **With 1%
+high** adds **Delay 1% high**, the delay that only your worst 1% of frames over the last five
+seconds go past. **Render time** is the time from the start of a frame to the graphics card
+finishing it, which only an NVIDIA card with **NVIDIA Reflex** on (Settings, Video) reports; it
+doesn't show anywhere else. The **Input delay graph** shows the longest delay of each 1/30 s.
+These are measured only while one of them is on, so they cost nothing when they're off.
