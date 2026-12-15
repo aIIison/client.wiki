@@ -154,7 +154,7 @@ client's own pages: the same controls, Reset, its menu (right click or **Shift+E
 | Row | What it does |
 |---|---|
 | **Resolution** | The game's size in pixels |
-| **Display mode** | **Fullscreen**, **Windowed** or **Windowed, no border** |
+| **Display mode** | **Exclusive fullscreen** (switches the display to the game's resolution), **Borderless fullscreen** (keeps the desktop's and alt-tabs at once; both run equally fast) or **Windowed** |
 | **Render scale** | Draws the 3D view at 25% to 100% of the resolution and stretches it to fill the screen: lower is faster and blurrier. Allowed in runs at any value. The client keeps it across restarts |
 | **Brightness** | The display gamma, 1.6 to 2.6: lower is brighter. Works in every display mode |
 | **Intensity** | Multiplies every colour on the screen, 0.2 to 2.0: 1.0 leaves the picture as it is. Allowed in runs at any value. The client keeps it across restarts |
