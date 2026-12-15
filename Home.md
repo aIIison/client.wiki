@@ -25,6 +25,7 @@ exception is sending a bug report, which asks you to copy the output of `p2sr_st
 | [Practice mode](Practice-mode) | Savestates, bookmarks, noclip, timescale, segment loops, trigger view and editor |
 | [Controls](Controls) | The mouse and every key, and how the keys are saved |
 | [Settings](Settings) | Every Settings page and section, row by row |
+| [Custom actions](Custom-actions) | Your own bindable actions made of settings, game options and one game action |
 | [Fullgame](Fullgame) | Categories, the Vault and Container Ride saves, chapter and course runs |
 | [Coop](Coop) | The lobby, picking a chamber, resetting coop progress |
 | [Demos and the demo viewer](Demos-and-the-demo-viewer) | Recorded runs, Watch demo, the playback bar |

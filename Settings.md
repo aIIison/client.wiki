@@ -7,8 +7,8 @@ button at the top right leaves; **Esc** does the same.
 
 The left side lists the pages, in this order: the game's own settings first, **Video**, **Audio**
 and **Controls**, then the client's own, **HUD & crosshair**, **Timer & splits**, **Demos & boards**,
-**Practice**, **Triggers** and **Performance**, then **Mods** and **Modpacks**, **General** and
-**About**. **Page Up** and **Page Down** turn through
+**Practice**, **Triggers**, **Custom actions** and **Performance**, then **Mods** and **Modpacks**,
+**General** and **About**. **Page Up** and **Page Down** turn through
 them in the same order, and so do the search results.
 Every page with sections (the client's own pages, **Video**, **Audio**, **Controls**, **Modpacks**
 and **Triggers**) is one list of all its
@@ -145,7 +145,9 @@ Restore defaults.
 
 ## Video
 Sections **Display** and **Quality**, which hold the game's own options, then **Portal gun**:
-the game's **Portal gun field of view** first, then the client's own rows. **Fullbright** is at the end of **Quality**. A client row on Video, Audio or Controls works as it does on the
+the game's **Portal gun field of view** first, then the client's own rows. **NVIDIA Reflex** or
+**AMD Anti-Lag 2** is at the end of **Display** on a graphics card that has it, and **Fullbright**
+is at the end of **Quality**. A client row on Video, Audio or Controls works as it does on the
 client's own pages: the same controls, Reset, its menu (right click or **Shift+Enter**) with
 **Only in** and **Bind**, the search and the keys.
 
@@ -159,7 +161,7 @@ client's own pages: the same controls, Reset, its menu (right click or **Shift+E
 | **Brightness** | The display gamma, 1.6 to 2.6: lower is brighter. Works in every display mode |
 | **Intensity** | Multiplies every colour on the screen, 0.2 to 2.0: 1.0 leaves the picture as it is. Allowed in runs at any value. The client keeps it across restarts |
 | **FPS cap** | The highest frame rate the game draws at, 30 to 999. The client keeps it across restarts |
-| **Vertical sync** | Waits for the display before each frame, in fullscreen and in a borderless or normal window: no tearing, more input delay |
+| **Vertical sync** | Waits for the display before each frame: no tearing, more input delay. It works the same in every display mode: a borderless or normal window follows it too, not only fullscreen |
 | **Field of view** | How wide the view is, 45 to 140 degrees. The client keeps it through every load |
 | **Anti-aliasing** | **Off**, **2x MSAA**, **4x MSAA** or **8x MSAA** |
 | **Anisotropic filtering** | **Off**, **2x**, **4x**, **8x** or **16x** |
@@ -169,6 +171,24 @@ client's own pages: the same controls, Reset, its menu (right click or **Shift+E
 | **Motion blur** | Blurs the view while it turns fast |
 | **Portal visibility optimization** | Draws through portals only what their visibility sets say can be seen. Off by default. The client keeps it through every load |
 | **Screenshots with saves** | Takes a screenshot with every save. Off by default, which makes saving faster. The client keeps it through every load |
+
+### NVIDIA Reflex and AMD Anti-Lag 2
+The graphics card makers' own ways to start each frame just in time, so what you do shows on screen
+sooner. The row shows only on a graphics card that has it: **NVIDIA Reflex** on an NVIDIA card,
+**AMD Anti-Lag 2** on an AMD card, and neither on other cards. Both are allowed in runs and leave
+the run badge as it is.
+
+![Video's Display section on an NVIDIA card, with NVIDIA Reflex at the end](images/settings-video-display.png)
+
+| Row | What it does |
+|---|---|
+| **NVIDIA Reflex** | **Off** (the default), **On**, or **On + Boost**, which also keeps the graphics card's clocks up. A change applies the next time you start the game |
+| **AMD Anti-Lag 2** | **Off** (the default) or **On**. A change applies the next time you start the game |
+
+Either one takes the place of **Low latency**'s own pacing (*Performance > Frame rate & latency*)
+while it is on: the two would only add delay together, so **Low latency** steps aside. Both are off
+by default: in the client's measurements Reflex showed frames later than **Low latency** with no
+frame cap and with vertical sync, and Anti-Lag 2 hasn't been measured yet.
 
 ### Portal gun
 **No weapon sway** and **No shadows on the portal gun** are off by default and only change how
@@ -315,6 +335,8 @@ Split triggers split chambers at custom points, from the trigger sets on the
 | **Split per chapter** | Splits once per chapter instead of on every map change |
 | **Experimental categories** | Adds Single Player SLA and its chapters to the categories. Menuing is timed there, and the client's own menu makes those times differ from the stock game's |
 | **Single player start** | How Single Player and chapter 1 runs start: **New game**, **Container Ride save** or **Vault save** |
+| **Chapter runs start with betsrighter** | Chapters 2 to 9 start as they would in the middle of a full game run: the player takes no damage. A board variable on speedrun.com. On by default |
+| **Chapter 9 starts with crouch fly** | Chapter 9 starts with the funnel crouch fly a full game run carries over from Repulsion Polarity. A board variable on speedrun.com. On by default |
 
 ### Coop
 | Row | What it does |
@@ -364,7 +386,8 @@ number, **Del** resets it, **Shift+Enter** opens its key and conditions, and **E
 bound key still works, and what it changes also lasts only for the session.
 
 **What you set here lasts until the game restarts.** Each row starts at its default every time you
-start the game, except the rows tagged **Saved**, which keep their value. In Run mode every
+start the game, except the four **Run** rows and **Practice timescale**, which are saved and keep
+their value. In Run mode every
 practice-only row is greyed out with its value kept, and a note at the top has **Switch to Practice**.
 
 The tools that act when you use them have rows too, so you can use them with no key bound. A tool's
@@ -376,14 +399,14 @@ follows.
 #### Run
 The run options of a chamber's panel (the CM browser's and the pause menu's *Select chamber*), so
 you can change them mid-session. They are the same settings as there and in Settings (Timer,
-Challenge mode, Demos): a change in one place shows in the others, and they are all **Saved**.
+Challenge mode, Demos): a change in one place shows in the others, and they are all saved.
 
 | Row | What it does |
 |---|---|
-| **Ghost** (Saved) | Races the run your splits compare against |
-| **Restart behind PB pace** (Saved) | Restarts the chamber once you fall behind PB pace |
-| **Auto demos** (Saved) | Records every attempt to a demo (the chamber panel's **Record demo**) |
-| **Compare against** (Saved) | What the timer's splits and final time are measured against: your PB, the world record or a run you chose |
+| **Ghost** | Races the run your splits compare against |
+| **Restart behind PB pace** | Restarts the chamber once you fall behind PB pace |
+| **Auto demos** | Records every attempt to a demo (the chamber panel's **Record demo**) |
+| **Compare against** | What the timer's splits and final time are measured against: your PB, your best segments, the world record or a run you chose |
 
 #### Gameplay
 | Row | What it does |
@@ -391,7 +414,7 @@ Challenge mode, Demos): a change in one place shows in the others, and they are 
 | **Funnel into portals** | The game's help that eases you into a portal you walk toward (on by default). A run keeps it on; only Practice mode can switch it off |
 | **Noclip** | Flies through walls while on, the same as the **Noclip** key |
 | **Timescale** | Plays at the practice timescale while on, the same as the **Timescale** key |
-| **Practice timescale** (Saved) | The game's speed while **Timescale** is on (0.1 to 10, 0.5 by default) |
+| **Practice timescale** | The game's speed while **Timescale** is on (0.1 to 10, 0.5 by default). Saved |
 | **Loop between splits** | Loops the segment between the **Loop start split** and **Loop end split** while on, the same as its key |
 | **Recorded partner** | In a coop chamber, starts it again with a board run's partner as the other robot; off stops the partner (see [Practice mode](Practice-mode)) |
 
@@ -455,35 +478,49 @@ section on the left, or press **Page Up** and **Page Down**, to scroll to it.
 ![The Triggers page asking before a revert](images/guide-triggers-page.png)
 
 ## Performance
+Rows that make the game run faster or show what you do sooner, in five sections: **Frame rate &
+latency**, **Rendering**, **Input**, **Loading** and **Fixes**. Every row on the page is allowed in
+runs and leaves the run badge as it is ([What counts as a legal run](What-counts-as-a-legal-run#allowed-in-a-run)).
+Every switch is on by default except **Don't sleep when unfocused**.
 
-### Performance fixes
-Fixes the client applies to make the game run faster on the Vulkan renderer. Verifiers approved
-them for runs, so they leave the run badge as it is. The top row, **All performance fixes**,
-switches every fix below off or back on at once, for comparing the game with and without them.
-**Newer DXVK** at the bottom isn't one of them, but it is allowed in runs too.
+![Settings, the Performance page](images/settings-performance.png)
 
+The top row, **All performance fixes**, switches every row of the first four sections off or back on
+at once, for comparing the game with and without them. **Newer DXVK** and the rows under **Fixes**
+keep their own switches.
+
+A row whose place in the game the client couldn't find stays off, and its row says "Unavailable:"
+and why. Each row's description in the game says what it does in plain words.
+
+### Frame rate & latency
 | Row | What it does |
 |---|---|
-| **All performance fixes** | Switches all the rows below |
-| **Steadier frame limiter** | Times each frame from when the last one was due, so the game runs at your `fps_max` instead of about 2% below it. A late frame starts the timing over: no extra frames are run to catch up, and game time stays real time |
-| **Low latency** | Starts each frame just in time when frames would wait for the graphics card or the display, so your input reaches the screen sooner. Off by default: it helps with no frame cap (about 2 ms sooner at 2560x1440) or with vsync (about 4 ms sooner), and changes nothing below a cap your graphics card keeps up with. Game time is unchanged |
-| **Shadow receiver cache** | Skips rebuilding unchanged projected-light shadow receivers |
-| **Keep multicore rendering** | Keeps the game's multicore rendering on |
-| **Faster flashlight flush** | Flushes flashlight surfaces faster |
-| **Fewer controller probes** | Checks empty controller slots once a second, not every frame |
-| **Skip empty occlusion pass** | Skips the occlusion pass on maps without occluders |
-| **No shadows from in-world screens** | Keeps in-world screens out of shadow maps in the coop hub (the only map it acts on) |
-| **Reuse shadow depth maps** | Reuses depth maps another view drew this frame |
-| **Partner view rate** | How many times a second the coop partner's view renders (120 by default, 0 is every frame). Runs allow 0 or 30 and up: in Run mode 1 to 29 count as 0 |
-| **Shadow depth refresh rate** | Reuses shadow depth maps across frames, refreshed this often (120 by default, 0 is off). Runs allow 0 or 30 and up: in Run mode 1 to 29 count as off |
-| **Render queue depth** | How many frames the render thread may run behind the game: 1, the default, is the engine's own; 2 can be smoother |
-| **Skip loading screen delays** | Skips the loading screen's fade-in and minimum time on map changes and restarts |
-| **Loading screen repaint rate** | How often the loading screen repaints during a load (4 a second by default; 0 is the stock rate) |
-| **Uncapped frame rate during loads** | Lifts the frame cap while a level loads and puts your value back afterwards |
+| **All performance fixes** | Switches every row of Frame rate & latency, Rendering, Input and Loading off, or back on |
+| **Steadier frame limiter** | Runs the game at your **FPS cap** (Video) instead of about 2% below it, timing each frame from when the last one was due, and waits on a precise timer instead of keeping a processor core busy. A late frame starts the timing over: no extra frames are run to catch up, and game time stays real time |
+| **Low latency** | When frames would wait for the graphics card or the display (no frame cap, or **Vertical sync** on), starts each frame just in time, so what you do shows on screen sooner: about 2 ms sooner with no cap and about 4 ms with vertical sync in the client's measurements. Below a cap your graphics card keeps up with, it changes little. Game time is unchanged. It steps aside while **NVIDIA Reflex** or **AMD Anti-Lag 2** (Video) is on. Windows only for now |
+| **Render queue depth** | How many frames the renderer may work behind the game: 1, the default, is the game's own; 2 can be smoother |
+
+### Rendering
+| Row | What it does |
+|---|---|
+| **Faster rendering** | One switch for six fixes that skip shadow and lighting work that wouldn't change the picture, and keep the game's multicore rendering on: unchanged shadows aren't drawn again, rooms with many lights draw faster, the hidden-object pass is skipped on maps with nothing to hide behind, in-world screens stay out of shadows in the coop hub, and shadow work another view already did this frame is reused. A higher frame rate in lit rooms, with the same picture |
+| **Shadow depth refresh rate** | Also reuses shadows across frames, drawn again this many times a second (0 to 1000, 120 by default; 0 turns it off). Lower is faster. Runs allow 0 or 30 and up: in Run mode 1 to 29 count as off |
+| **Partner view rate** | How many times a second your coop partner's view (the picture-in-picture, or the other half in split screen) is drawn (0 to 1000, 120 by default; 0 draws it every frame). Lower is faster. Runs allow 0 or 30 and up: in Run mode 1 to 29 count as 0 |
 | **Newer DXVK** | Renders through DXVK 3.0.2, the tested build that comes with the client, instead of the game's older one. Takes effect at the next start. The game's own file stays as it is. Windows only for now |
 
-A fix whose place in the game the client couldn't find stays off, and its row says "Unavailable:"
-and why. Each row's description in the game says what it does in plain words.
+### Input
+| Row | What it does |
+|---|---|
+| **Mouse on its own thread** | Reads the mouse on a thread of its own, so a 4000 or 8000 Hz mouse no longer lowers the frame rate. Aiming, clicks and the wheel stay the same, on the same frames. It acts while **Raw input** (Controls) is on. Windows only for now |
+| **Fewer controller probes** | Looks for newly plugged-in controllers once a second instead of on every frame |
+
+### Loading
+| Row | What it does |
+|---|---|
+| **Faster loads** | Skips the loading screen's fade-in and minimum time, and lifts the frame cap while a level loads, so map changes and restarts are quicker. Your cap comes back after |
+| **Loading screen repaint rate** | How many times a second the loading screen redraws during a load (0 to 1000, 0 by default, which is the game's own rate) |
+
+![The Input, Loading and Fixes sections](images/settings-performance-fixes.png)
 
 ### Fixes
 Every row here is allowed in runs. **Don't sleep when unfocused** is off by default, the other
@@ -491,7 +528,7 @@ rows on.
 
 | Row | What it does |
 |---|---|
-| **Don't sleep when unfocused** | When the game window isn't the one you're using, the game normally pauses a little every frame to save power, which slows it down. With this on it keeps running at full speed in the background. Windows only for now |
+| **Don't sleep when unfocused** | When the game window isn't the one you're using, the game normally pauses a little every frame to save power, which slows it down. With this on it keeps running at full speed in the background, which costs power. Windows only for now |
 | **Keep partners when Steam logon fails** | A coop partner stays connected when the host's connection to Steam fails or Steam answers too late, instead of being dropped with "No Steam logon". A partner Steam says isn't logged on is still dropped, as in the game |
 | **Real frame time above 1000 fps** | Above 1000 fps the stock game counts every frame as at least a millisecond, so game time and physics run ahead of real time. With this on each frame counts as the time that really passed; below 1000 fps nothing changes |
 

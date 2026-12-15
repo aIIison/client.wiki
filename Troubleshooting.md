@@ -51,9 +51,10 @@ report: the same reason is in its issues list.
 Switch to **Practice** with the Run / Practice switch in the pause menu or the main menu.
 
 **The badge says "Run · fixes not verified".**
-Something verifiers haven't approved yet is on. The performance fixes, Newer DXVK, No shadows on
-the portal gun, Render scale and Intensity are approved and don't affect the badge. A loaded
-modpack shows as "modpacks not verified" instead. See [What counts as a legal run](What-counts-as-a-legal-run).
+Something verifiers haven't approved yet is on. Every row on the Performance page, NVIDIA Reflex,
+AMD Anti-Lag 2, No shadows on the portal gun, Render scale and Intensity are approved and don't
+affect the badge. A modpack the moderators haven't approved shows as "Run · modpack not approved"
+instead. See [What counts as a legal run](What-counts-as-a-legal-run).
 
 **The badge says "Run · not legal" but cheats are off.**
 `sv_cheats` or the timescale was changed earlier in the attempt or run going on, so it can't count.
@@ -63,6 +64,10 @@ back. See [What counts as a legal run](What-counts-as-a-legal-run#the-run-badge)
 
 **Newer DXVK changed nothing.**
 It takes effect at the next start, and is Windows only for now.
+
+**There is no NVIDIA Reflex or AMD Anti-Lag 2 row, or it changed nothing.**
+Each row shows only on a graphics card that has it, under *Settings > Video > Display*. A change
+applies the next time you start the game.
 
 **A mod or modpack seems to break the game.**
 Start the game with **P2SR Client (safe mode)** (Start menu, or the applications menu on Linux) to

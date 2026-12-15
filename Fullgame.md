@@ -53,6 +53,16 @@ reinstall it to add it", or the same for the Container Ride.
 The same choice is in *Settings > Timer & splits > Fullgame > Single player start*, and the category is in
 *Settings > Timer & splits > Fullgame > Category*.
 
+### Chapter runs
+
+A chapter run from chapter 2 on starts the way that chapter starts in the middle of a full game
+run, as speedrun.com's board variables have it. Two rows in *Settings > Timer & splits > Fullgame*,
+both on by default, set this up:
+
+- **Chapter runs start with betsrighter**: in chapters 2 to 9 the player takes no damage.
+- **Chapter 9 starts with crouch fly**: chapter 9 starts with the funnel crouch fly carried over
+  from Repulsion Polarity.
+
 ### Coop categories
 
 An online coop category needs a partner. **Play** on one opens the [coop lobby](Coop) for a

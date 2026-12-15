@@ -187,12 +187,26 @@ follows real time at any frame rate; below 1000 fps nothing changes. It is on by
 **Real frame time above 1000 fps** in *Settings > Performance > Fixes*, and is allowed in runs on or
 off.
 
-Every row under *Settings > Performance > Performance fixes* is allowed too: the shadow, flashlight,
-occlusion, frame limiter, loading and render-queue fixes, and **Newer DXVK**. They are timing-neutral,
-measured against wall time ([the verification pass](https://github.com/aIIison/client/blob/main/docs/verification.md)), and verifiers approved
-them on conditions the client meets: Run mode counts **Shadow depth refresh rate** and **Partner
-view rate** as off below 30 a second, and **No shadows from in-world screens** acts only in the coop hub. The **All
-performance fixes** switch turns them all off or on at once.
+Every row on *Settings > Performance* is allowed too, on or off:
+
+- **Frame rate & latency**: **Steadier frame limiter**, **Low latency** (on by default) and **Render
+  queue depth**.
+- **Rendering**: **Faster rendering**, **Shadow depth refresh rate**, **Partner view rate** and
+  **Newer DXVK**.
+- **Input**: **Mouse on its own thread** (on by default) and **Fewer controller probes**.
+- **Loading**: **Faster loads** and **Loading screen repaint rate**.
+- **Fixes**: the three rows above.
+
+**NVIDIA Reflex** and **AMD Anti-Lag 2** (*Settings > Video > Display*) are allowed at any value.
+These rows change when a frame starts or how fast it is drawn, never game time: each was measured
+against wall time ([the verification pass](https://github.com/aIIison/client/blob/main/docs/verification.md)).
+The shadow, flashlight, occlusion, frame limiter, loading and render-queue fixes and **Newer DXVK**
+were approved by verifiers on conditions the client meets: Run mode counts **Shadow depth refresh
+rate** and **Partner view rate** as off below 30 a second, and **Faster rendering**'s in-world
+screen fix acts only in the coop hub. The client counts **Low latency**, **Mouse on its own
+thread**, **NVIDIA Reflex** and **AMD Anti-Lag 2** as allowed on that same proof; like the rest of
+the client, they wait for the verifiers' approval. The **All performance fixes** switch turns the
+first four sections off or on at once.
 
 ### Modpacks: pending approval in Run mode
 

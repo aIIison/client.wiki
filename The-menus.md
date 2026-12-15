@@ -66,8 +66,8 @@ Press **Esc** in a level to open the pause menu. A blue line marks the selected 
 | **Select chamber** | Another chamber, still in challenge mode. See below |
 | **Swap host** | In coop with a partner on the client: you both press it, and the host role goes to the guest. See [Coop](Coop#swapping-who-hosts) |
 | **Settings** | Opens Settings (HUD editor, binds, mods) |
-| **HUD layout** | Opens the [HUD editor](The-HUD-and-the-HUD-editor) to drag the HUD's elements into place |
 | **Session settings** | Opens the [Session settings panel](Settings#session-settings-panel): the savestate and bookmark slots, the practice timescale, EHM, the trigger view, the PB ghost. Their values last until the game restarts. The trigger editor opens from there |
+| **HUD layout** | Opens the [HUD editor](The-HUD-and-the-HUD-editor) to drag the HUD's elements into place |
 | **Exit to menu** | Leaves the level for the main menu |
 | **Quit to desktop** | Closes the game |
 
