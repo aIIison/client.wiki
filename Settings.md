@@ -182,8 +182,8 @@ the run badge as it is.
 
 | Row | What it does |
 |---|---|
-| **NVIDIA Reflex** | **Off** (the default), **On**, or **On + Boost**, which also keeps the graphics card's clocks up. A change applies the next time you start the game |
-| **AMD Anti-Lag 2** | **Off** (the default) or **On**. A change applies the next time you start the game |
+| **NVIDIA Reflex** | **Off** (the default), **On**, or **On + Boost**, which also keeps the graphics card's clocks up. A change applies at once, with no restart |
+| **AMD Anti-Lag 2** | **Off** (the default) or **On**. A change applies at once, with no restart |
 
 Either one takes the place of **Low latency**'s own pacing (*Performance > Frame rate & latency*)
 while it is on: the two would only add delay together, so **Low latency** steps aside. Both are off
