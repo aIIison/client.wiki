@@ -362,6 +362,11 @@ Split triggers split chambers at custom points, from the trigger sets on the
 
 ## Practice
 
+### Savestates
+| Row | What it does |
+|---|---|
+| **Instant savestates** | Starts the game with savestates for Practice mode, which load in an instant (off by default). They replace the game's memory allocator, so no run counts in a game started with them. Applies at the next start; **Restart with instant savestates** and **Restart for runs** change it for one start (see [Practice mode](Practice-mode#instant-savestates)) |
+
 ### Practice tools
 Preferences for practice. The in-play tools and their settings (noclip, timescale, segment loops, the recorded partner, savestate and bookmark slots, EHM, the trigger view) are on the [Session settings panel](Settings#session-settings-panel), where each tool has a row or button that does what its key does. See [Practice mode](Practice-mode).
 
@@ -422,7 +427,7 @@ Challenge mode, Demos): a change in one place shows in the others, and they are 
 | Row | What it does |
 |---|---|
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use. The two buttons beside it save and load that bookmark |
-| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate |
+| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate. In a game started without instant savestates there are none: the row says so, and its button restarts the game with them |
 
 #### EHM
 **Prevent EHM** is a fix for the game's server, from SourceAutoRecord, which the rules recommend

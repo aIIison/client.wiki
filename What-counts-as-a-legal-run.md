@@ -32,7 +32,7 @@ It reads:
 | **Run · unverified mods** | A native mod other than the client's own is loaded |
 | **Run · unverified plugins** | A server plugin such as SourceAutoRecord runs in the game (see [Server plugins](#server-plugins)) |
 | **Run · unverified** | More than one of the reasons above, or the client can't read the game's `sv_cheats` or timescale and so can't vouch for the run |
-| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on; a game setting is outside the rules (see [Settings the rules limit](#settings-the-rules-limit)); a development command was used in Run mode; the game was started for a scripted test; or the client is a development build |
+| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on; a game setting is outside the rules (see [Settings the rules limit](#settings-the-rules-limit)); a development command was used in Run mode; the game was started with instant savestates; the game was started for a scripted test; or the client is a development build |
 | **Practice** | You are in Practice mode |
 
 A run that had cheats on stays **Run · not legal** after you turn them off again. Turning `sv_cheats`
@@ -49,6 +49,14 @@ switch to Run. A new attempt clears it once nothing of the kind is on.
 
 A game started for one of the client's scripted tests says **Run · not legal** with the reason
 "Test mode" for the whole session. You won't see it when you start the game the usual way.
+
+A game started with instant savestates (*Settings > Practice > Instant savestates*, or **Restart
+with instant savestates**) says **Run · not legal** with the reason "Instant savestates" for the
+whole session: they replace the game's memory allocator as it starts, which runs can't have. The
+reason goes into the demos' signed data, and no time is uploaded to the boards. **Restart for
+runs**, beside the Run / Practice switch and in the pre-run check, starts the game again without
+them, back where you were (see [Practice mode](Practice-mode#instant-savestates)). A game started
+the usual way has none of them.
 
 A development build of the client (one built from source, not a release) always says **Run · not
 legal** with the reason "Development build" in Run mode, because its demos are signed with a
@@ -108,12 +116,13 @@ Demos or the pause menu), or press **C** on the main menu or the pause menu, to 
 
 - **Keeps attempts from counting**: Practice mode, cheats, a changed game speed (now, or earlier in
   the attempt or run going on), game settings the client can't read, a server plugin, unverified
-  mods, a development command used in Run mode and each setting outside the rules.
+  mods, a development command used in Run mode, instant savestates and each setting outside the
+  rules.
 - **Counts, but shows as not verified**: a modpack the moderators haven't approved yet, test mode
   in a scripted test, and a development build.
 
 Each line has a button that fixes it: **Switch to Run**, **Turn cheats off**, **Set to 1**, **Turn
-off**, **Turn them off**, or for a setting outside the rules **Set to** its nearest allowed value
+off**, **Turn them off**, **Restart for runs**, or for a setting outside the rules **Set to** its nearest allowed value
 (for example **Set to 999** for `fps_max`), or the game's own value for a setting the rules ban
 changing (for example **Set to 30000** for `rate`). Some fixes only take effect later, and
 the line says when instead: mods switched off go from the next start, and a modpack's

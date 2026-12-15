@@ -111,7 +111,8 @@ Each tool is a key. Set the keys on the [Controls page](Controls) under **Practi
 bound, use the tool from the pause menu's *Session settings*: each tool has a row or button there that
 does exactly what its key does (noclip, timescale and the segment loop are switches that show whether
 the tool is on; the bookmark and savestate slots have Save and Load buttons; the EHM serial has a Set
-button). The tools work only in Practice mode; in Run mode their rows are greyed out.
+button). In a game started without instant savestates the savestate slot has a **Restart with
+instant savestates** button instead (see below). The tools work only in Practice mode; in Run mode their rows are greyed out.
 
 | Tool | Controls row | What it does |
 |---|---|---|
@@ -122,10 +123,31 @@ button). The tools work only in Practice mode; in Run mode their rows are greyed
 | Segment loops | **Restart segment**, **Loop between bookmarks**, **Loop between splits** | Go back to the start of the looping segment; loop from bookmark 1 to bookmark 2; or loop between two split zones |
 | Custom EHM | **Set slot serial** | The next time the entity in the **EHM entity slot** setting is removed, its slot gets the **EHM serial** setting's serial (16384 by default, the one that causes entity handle misinterpretation). The game says which slot changed |
 
+### Instant savestates
+
 Savestates are kept in memory. They load in a moment without a loading screen, and they work in
 challenge mode: the timer and the splits go back too. Each one takes about 350 MB of memory and
-lasts until you change the map or quit. If that can't start, `p2sr_status` says why, and savestates
-use the game's own save files instead: slower, and not in challenge mode.
+lasts until you change the map or quit.
+
+They only exist in a game started with them. To keep a copy of the game's memory, they replace
+the game's memory allocator as it starts, so **no run counts in a game started with them**: the
+badge says **Run · not legal** even in Run mode (see [What counts as a legal run](What-counts-as-a-legal-run)).
+That is why they are off by default and why changing them needs a new start:
+
+- **Settings > Practice > Instant savestates** decides what the game starts with from then on.
+- **Restart with instant savestates** starts the game again with them, once. It is beside the
+  **Savestate slot** in *Session settings* when they're off, and at the top of the main menu, the
+  pause menu and the Practice screen in Practice mode while the setting is on but this game
+  started without them.
+- **Restart for runs** starts the game again without them, once. It is beside the **Run** /
+  **Practice** switch and in the pre-run check while the game has them.
+
+A restart closes the game and starts it again in a few seconds, back where you were: the same map
+(or menu screen) in Practice mode with instant savestates, or in Run mode without them. Coop and
+split screen don't carry over: the game comes back to the main menu and says so, and you start
+the session with your partner again. Without instant savestates, the savestate keys only say what
+they need. On Linux the game can't restart itself yet: change the setting and start the game
+again.
 
 In Solo Co-op (split screen) a savestate holds both robots, so it works there too. In online coop
 it doesn't: your partner's game keeps going and couldn't follow a load.
@@ -135,8 +157,8 @@ In online coop the host's mode is both players' mode, and a guest has noclip and
 needs the same P2SR version, and its **Guest bookmarks** setting (on by default) can refuse them.
 If a load doesn't happen, the guest sees why, for example "your host isn't in Practice mode".
 
-There is no setting for this: savestates only work in Practice mode, so they don't affect the run
-badge.
+Savestates only work in Practice mode. A game started with instant savestates is never legal, in
+either mode, until you restart for runs.
 
 **Loop between splits** uses the two split zones named in *Settings > Practice > Segment loops*:
 **Loop start split** (**First split zone** by default) and **Loop end split** (**Next split zone**
