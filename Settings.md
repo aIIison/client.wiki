@@ -26,8 +26,12 @@ section to scroll the list to it. As you scroll, the section you are reading sta
   box opens the first match. **Esc** clears the search; with no search, it goes back.
 - **Numbers** can be typed: click anywhere on the row. Enter or clicking away keeps the number, **Esc**
   puts the old one back. **Up** and **Down** step it like **-** and **+**; hold **Shift** (or use
-  **Page Up** and **Page Down**) for ten steps at once, **Alt** for a tenth of one. The HUD layout
-  editor's numbers work the same way.
+  **Page Up** and **Page Down**) for ten steps at once, **Alt** for a tenth of one. A step suits
+  the number: most go in small steps while the value is small and larger ones as it grows (0.1s
+  below 1, 1s up to 10, 10s up to 100), and a few have their own. Frame rate caps step through
+  common rates (30, 60, 120, 144, 165, 240, 300, 360, 500 and the highest), fields of view go by
+  1, volumes and render scale by 5%, and mouse sensitivity by 0.01 below 1 and 0.1 above. The
+  HUD layout editor's numbers and custom actions' steps work the same way.
 - **Ctrl+F** jumps to the search box, here and on every other screen that has one. The search box
   on **Video**, **Audio** and **Controls** is the same one.
 - A switch toggles with a click. A number has **-** and **+** buttons and can also be typed:
