@@ -159,7 +159,7 @@ client's own pages: the same controls, Reset, its menu (right click or **Shift+E
 | **Brightness** | The display gamma, 1.6 to 2.6: lower is brighter. Works in every display mode |
 | **Intensity** | Multiplies every colour on the screen, 0.2 to 2.0: 1.0 leaves the picture as it is. Allowed in runs at any value. The client keeps it across restarts |
 | **FPS cap** | The highest frame rate the game draws at, 30 to 999. The client keeps it across restarts |
-| **Vertical sync** | Waits for the display before each frame: no tearing, more input delay |
+| **Vertical sync** | Waits for the display before each frame, in fullscreen and in a borderless or normal window: no tearing, more input delay |
 | **Field of view** | How wide the view is, 45 to 140 degrees. The client keeps it through every load |
 | **Anti-aliasing** | **Off**, **2x MSAA**, **4x MSAA** or **8x MSAA** |
 | **Anisotropic filtering** | **Off**, **2x**, **4x**, **8x** or **16x** |
@@ -466,6 +466,7 @@ switches every fix below off or back on at once, for comparing the game with and
 |---|---|
 | **All performance fixes** | Switches all the rows below |
 | **Steadier frame limiter** | Times each frame from when the last one was due, so the game runs at your `fps_max` instead of about 2% below it. A late frame starts the timing over: no extra frames are run to catch up, and game time stays real time |
+| **Low latency** | Starts each frame just in time when frames would wait for the graphics card or the display, so your input reaches the screen sooner. Off by default: it helps with no frame cap (about 2 ms sooner at 2560x1440) or with vsync (about 4 ms sooner), and changes nothing below a cap your graphics card keeps up with. Game time is unchanged |
 | **Shadow receiver cache** | Skips rebuilding unchanged projected-light shadow receivers |
 | **Keep multicore rendering** | Keeps the game's multicore rendering on |
 | **Faster flashlight flush** | Flushes flashlight surfaces faster |
