@@ -112,8 +112,8 @@ Each tool is a key. Set the keys on the [Controls page](Controls) under **Practi
 bound, use the tool from the pause menu's *Session settings*: each tool has a row or button there that
 does exactly what its key does (noclip, timescale and the segment loop are switches that show whether
 the tool is on; the bookmark and savestate slots have Save and Load buttons; the EHM serial has a Set
-button). In a game started without instant savestates, the **Instant savestates** row has a
-restart button beside it (see below). The tools work only in Practice mode; in Run mode the panel
+button). In a game started without instant savestates, the **Savestates & bookmarks** heading
+has **Restart with instant savestates** (see below). The tools work only in Practice mode; in Run mode the panel
 hides their sections and offers **Switch to Practice**.
 
 | Tool | Controls row | What it does |
@@ -134,22 +134,24 @@ lasts until you change the map or quit.
 They only exist in a game started with them. To keep a copy of the game's memory, they replace
 the game's memory allocator as it starts, so **no run counts in a game started with them**: the
 badge says **Run · not legal** even in Run mode (see [What counts as a legal run](What-counts-as-a-legal-run)).
-That is why they are off by default and why changing them needs a new start:
+That is why they aren't a setting, and why only a new start changes them:
 
-- **Settings > Practice > Instant savestates** decides what the game starts with from then on.
-- **Restart with instant savestates** starts the game again with them, once. It is beside the
-  **Instant savestates** row in *Session settings* when they're off, and at the top of the main menu, the
-  pause menu and the Practice screen in Practice mode while the setting is on but this game
-  started without them.
-- **Restart for runs** starts the game again without them, once. It is beside the **Run** /
+- **Restart with instant savestates** starts the game again with them, for that game only. In
+  Practice mode it is at the top of the main menu, the pause menu and the Practice screen, and on
+  the **Savestates & bookmarks** heading in *Session settings*, while the game has none.
+- **Restart for runs** starts the game again without them. It is beside the **Run** /
   **Practice** switch and in the pre-run check while the game has them.
+- **The next time you start P2SR Client** after a game with them, it asks before the game starts:
+  **Start with instant savestates** or **Start for runs**. Start for runs is the default, so Enter,
+  Escape or closing the window gives a game where runs count. The answer is for that start only.
+  After a game without them it asks nothing.
 
 A restart closes the game and starts it again in a few seconds, back where you were: the same map
 (or menu screen) in Practice mode with instant savestates, or in Run mode without them. Coop and
 split screen don't carry over: the game comes back to the main menu and says so, and you start
 the session with your partner again. Without instant savestates, the savestate keys only say what
-they need. On Linux the game can't restart itself yet: change the setting and start the game
-again.
+they need. On Linux the game can't restart itself yet, so instant savestates aren't available
+there for now.
 
 In Solo Co-op (split screen) a savestate holds both robots, so it works there too. In online coop
 it doesn't: your partner's game keeps going and couldn't follow a load.

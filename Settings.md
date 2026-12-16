@@ -362,11 +362,6 @@ Split triggers split chambers at custom points, from the trigger sets on the
 
 ## Practice
 
-### Savestates
-| Row | What it does |
-|---|---|
-| **Instant savestates** | Starts the game with savestates for Practice mode, which load in an instant (off by default). They replace the game's memory allocator, so no run counts in a game started with them. Applies at the next start; **Restart with instant savestates** and **Restart for runs** change it for one start (see [Practice mode](Practice-mode#instant-savestates)) |
-
 ### Practice tools
 Preferences for practice. The in-play tools and everything you change while playing (noclip,
 timescale, segment loops and their splits, the recorded partner and its options, savestate and
@@ -392,7 +387,7 @@ and out as you switch.
 time you start the game says so under its heading. The rows that are also in Settings (Compare
 against, Ghost, Restart behind PB pace, Auto-restart margin, Auto demos, Always show partner's view)
 and the preferences that belong to a tool (Practice timescale, the loop splits, the recorded
-partner's options, Guest bookmarks, Instant savestates) are saved and keep their value.
+partner's options, Guest bookmarks) are saved and keep their value.
 
 The tools that act when you use them have rows too, so you can use them with no key bound. A tool's
 row shows what the tool is doing now and does exactly what its key does: press the key and the row
@@ -422,11 +417,14 @@ there and in Settings (Timer, Challenge mode, Demos): a change in one place show
 | **Practice timescale** | The game's speed while **Timescale** is on (0.1 to 10, 0.5 by default). Saved |
 
 #### Savestates & bookmarks
+In Practice mode the heading has a restart button: **Restart with instant savestates** in a game
+started without them, **Restart for runs** in one started with them (see
+[Practice mode](Practice-mode#instant-savestates)). Instant savestates are not a setting.
+
 | Row | What it does |
 |---|---|
 | **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate |
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use. The two buttons beside it save and load that bookmark |
-| **Instant savestates** | Starts the game with savestates that load in an instant (see [Practice mode](Practice-mode#instant-savestates)). When the setting differs from the game you are playing, a button beside it restarts the game with it |
 | **Guest bookmarks** | Only while you host online coop: lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
 
 #### Segment loops
