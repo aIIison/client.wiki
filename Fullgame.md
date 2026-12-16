@@ -89,3 +89,26 @@ screen says "Solo Co-op runs can't start from the client yet."
 
 The built-in LiveSplit mod sends your challenge mode and fullgame times to LiveSplit or LiveSplit
 One. See [Mods and modpacks](Mods-and-modpacks).
+
+### Importing your LiveSplit splits
+
+Coming from LiveSplit? Bring your fullgame and chapter history along: in Settings (**Timer &
+splits**, the **Fullgame** section), the **Import LiveSplit splits** row's folder button opens
+your system's file dialog. Pick your `.lss` splits file and a review shows how it fits:
+
+![The LiveSplit import's review](images/guide-livesplit-import.png)
+
+- The **category** is guessed from the file's category name and its segments; change it if it's
+  wrong. **Splits per chapter** switches between one split per map and one per chapter.
+- Each segment shows its PB split and best segment, and the split it lands on. Segments are
+  matched by name (map and chapter names, common short names); LiveSplit's subsplit marks are left out and each section's name shows above its first segment, and a skipped segment's time counts in the next split and by order when
+  the counts are the same. Change any segment's split, or set it to **Skip**.
+- When your splits start at a different time than the client's start (for example a Vault save
+  start against a new game), a warning says so. Times are imported as they are.
+- **Import** brings in your PB and its splits, your best segments, your finished runs as PB
+  history and your attempt count. Game Time is used when the file has it, Real Time otherwise.
+
+Your own times are never replaced by slower ones: the faster PB and the faster best segment of
+each split count. Importing the same category again replaces the earlier import. The row's
+**Undo** button removes every LiveSplit import and leaves your own runs as they were. Individual
+level categories aren't imported.

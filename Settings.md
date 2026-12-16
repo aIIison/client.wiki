@@ -337,6 +337,7 @@ Split triggers split chambers at custom points, from the trigger sets on the
 | **Single player start** | How Single Player and chapter 1 runs start: **New game**, **Container Ride save** or **Vault save** |
 | **Chapter runs start with betsrighter** | Chapters 2 to 9 start as they would in the middle of a full game run: the player takes no damage. A board variable on speedrun.com. On by default |
 | **Chapter 9 starts with crouch fly** | Chapter 9 starts with the funnel crouch fly a full game run carries over from Repulsion Polarity. A board variable on speedrun.com. On by default |
+| **Import LiveSplit splits** | The folder button picks a LiveSplit `.lss` file and shows how it matches before importing its PB, best segments, finished runs and attempts; the other button undoes the import ([Fullgame](Fullgame)) |
 
 ### Coop
 | Row | What it does |
