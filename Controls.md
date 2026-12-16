@@ -1,7 +1,8 @@
 ![The Controls page](images/guide-controls.png)
 
 *Settings > Controls* is the one page for the mouse and every gameplay key, the client's actions
-included. It is one list: **Mouse** first, then the key sections below, then **Setting binds** and **Custom actions**.
+included. It is one list: **Mouse** first, then the key sections below, then **Your keys**, every
+key you have bound in one place.
 
 ## The mouse
 
@@ -34,7 +35,7 @@ Each action lists the keys it has. An action can have several.
   default, so they have no **Reset**: **Clear** does that.
 - **Restore defaults** at the top does **Reset** for every row of the page that has a default: the
   three mouse rows and every action that has default keys. Keys of the client's actions
-  (**Restart**, the practice keys) and **Setting binds** stay. It can be undone too.
+  (**Restart**, the practice keys), settings' keys and custom actions' keys stay. It can be undone too.
 - A row shows more than four keys as "+N".
 - One key can do several things. Adding a key that is in use keeps what it did, and a line under
   the row says what else it does ("W also does Remote view"), commands the page doesn't know
@@ -64,25 +65,38 @@ defaults.
 | **Coop** | **Ping**, **Gestures**, **Remote view** (your partner's view), **Voice chat**, **Chat**, **Team chat** |
 | **Game** | **Quick save**, **Quick load**, **Pause**, **Screenshot**, **Console** (opens and closes the console, the client's own while its console is on) |
 
-## Setting binds
+## Your keys
 
-![A new setting bind waiting for its key](images/guide-controls-setting-bind.png)
+![Your keys, with a key that does two things and a custom action's keys](images/controls-your-keys.png)
 
-**Setting binds** lists the keys you gave to settings: a switch's **Toggle**,
-**On while held** or **Off while held**, and a number's two values. It is always in the list on the
-left; while it has none it says how to add one. When you pick a bind in a setting's key menu, or
-**Choose a key** in a number's **Key & conditions** bar, Controls scrolls down to the new row,
-which waits for the key and stays in view until you press one or cancel. You can clear these keys
-there or from the row's own menu ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)). A row
-goes away when its last key is cleared. A number's key is named by its values: "Console height: 40 / 60"
-toggles between them, "Console height: 60 while held, else 40" holds one of them while the key
-is down.
+A key can get its job in three places: an action on this page, a setting's key
+([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)) and a [custom action](Custom-actions).
+**Your keys**, the last section, lists every bound key once, wherever it was set up: letters and
+digits first, then the named keys (Space, Shift, the F-keys...), then the mouse and its wheel.
+Each line names the key, what it does ("Jump", "Split per chapter: toggle", "Crouch toggle") and
+where that was set up: **Controls**, the section of the setting's row (for example **Fullgame**),
+**Custom action**, or **Console or cfg** for a bind this page has no row for. A key with several
+jobs lists them together ("Move forward, Remote view · Controls"). A custom action's **Key
+does...** step shows on the same line ("Jump · Controls; Scroll jump makes it Duck while on"): the
+key does that while the action is on. The search finds a key by its name or by what it does.
 
-## Custom actions
+A line in orange is a conflict: the key does several things on each press, or several custom
+actions remap it (the one turned on last wins).
 
-**Custom actions**, the last section, has a row for each of your own actions, named after it. Make
-and edit them on [Custom actions](Custom-actions); its **Set key** brings you here, to the action's
-row, waiting for a key. Renaming an action keeps its keys.
+Each line has:
+
+- **Change key**: press another key, and everything this key does moves there; what the other key
+  did stays on it. Esc cancels. A move can be undone like a Clear.
+- **Clear** (the circled x): takes everything off the key.
+- **Go to** (the target): opens what set the key up: the action's row on this page, the setting's
+  row, or the custom action in its editor. For a key with several jobs, the first one.
+
+When you pick a bind in a setting's key menu, or **Choose a key** in a number's **Key & conditions**
+bar, or **Set key** on a custom action, Controls scrolls down to **Your keys**, where a line at the
+top waits for the key (**Not bound**, or **Another key** when it has keys already) and stays in
+view until you press one or cancel. A setting's key is named by the row and what it does: "Console
+height: 40 / 60" toggles between two values, "Console height: 60 while held, else 40" holds one of
+them while the key is down.
 
 Practice keys that are not bound do nothing. They are unbound until you pick them.
 

@@ -75,8 +75,10 @@ How it behaves:
 
 ## Keys
 
-![Controls, the Custom actions section](images/custom-actions-controls.png)
+![Your keys on Controls, with custom actions' keys](images/controls-your-keys.png)
 
-[Controls](Controls) has a **Custom actions** section after **Setting binds**, with a row for each
-action. Bind, clear and undo there as for any other key. While you have no actions it says where to
-make one.
+An action's key is set with **Set key** in its editor, which opens [Controls](Controls#your-keys)
+at **Your keys**, waiting for the key. **Your keys** lists every key with its job, an action's
+keys and its **Key does...** remaps included: a remap shows on its key's line, as what the key
+does while the action is on.
+Change or clear a key there; **Go to** on an action's line brings you back to its editor.

@@ -112,8 +112,8 @@ click or **Shift+Enter**. A number key you made with an earlier build keeps work
 The menu opens above the row's controls when there isn't room for it below, so a row at the
 bottom of a page shows all of it.
 
-Picking one opens [Controls](Controls) and scrolls it down to the new row under **Setting binds**,
-already waiting for the key. Those keys
+Picking one opens [Controls](Controls#your-keys) and scrolls it down to **Your keys**, where a new
+line waits for the key. Those keys
 are listed there with every other key, so you can change or clear them later. A bound row's menu
 shows its keys too, with a **Remove** entry for each one and **Remove all binds** when there are
 several. A held key wins over
@@ -253,7 +253,7 @@ allowed in runs.
 
 ## Controls
 The mouse (**Mouse sensitivity**, **Invert mouse**, **Raw input**), then every gameplay key, then
-**Setting binds** and **Custom actions**. Described on its own page: [Controls](Controls).
+**Your keys**, every bound key in one list. Described on its own page: [Controls](Controls).
 
 ## Custom actions
 Your own actions, made of settings, game options and one game action, each with its own key.
