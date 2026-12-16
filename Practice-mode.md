@@ -147,9 +147,15 @@ That is why they aren't a setting, and why only a new start changes them:
   After a game without them it asks nothing.
 
 A restart closes the game and starts it again in a few seconds, back where you were: the same map
-(or menu screen) in Practice mode with instant savestates, or in Run mode without them. Coop and
-split screen don't carry over: the game comes back to the main menu and says so, and you start
-the session with your partner again. Without instant savestates, the savestate keys only say what
+(or menu screen) in Practice mode with instant savestates, standing where you stood and moving as
+you moved, or in Run mode without them, at the map's start. Split screen comes back as split
+screen on the same map, both players at their spots in Practice mode. It is one screen from start
+to end: the game fades into a screen that says what it switches to, that screen stays where the
+game's window was while the game closes and starts again, and its bar runs on until you are back.
+In exclusive fullscreen the display may blink once while the game swaps. Online coop doesn't carry
+over: the game comes back to the main menu and says so, and you start the session with your
+partner again. If the game can't put you back where you were, it starts the map from its start
+and tells you why. Without instant savestates, the savestate keys only say what
 they need. On Linux the game can't restart itself yet, so instant savestates aren't available
 there for now.
 
