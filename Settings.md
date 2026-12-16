@@ -627,6 +627,10 @@ one more you run yourself. Your cfg files are only read, never changed.
 - **Load rules**: settings you only use on some maps or categories become [load rules](Load-rules).
 - **Skipped**: anything the client has nothing like, each with the reason.
 
+The review has a search over every section, sections and file trees that fold, the file and line
+each change comes from, and a switch on each line to leave it out; [Moving from SAR](Moving-from-SAR#the-sar-setup)
+has the details.
+
 When your cfg files bind those keys again (at every start, or when you run one), the client puts
 your imported binds back, so you don't need to edit them. A key you change yourself afterwards
 stays as you set it.
