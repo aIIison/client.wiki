@@ -32,6 +32,28 @@ The review lists every change before you press **Apply**:
 
 ![The SAR setup import's review](images/settings-sar-import.png)
 
+**Going through a big setup**
+
+- **Search** (the field at the top, or **Ctrl+F**) filters every section at once: files, key
+  binds, settings, custom actions, trigger sets, load rules and skipped lines. It finds a key, its
+  old or new bind, a setting's name or a file name. Matches are marked and each section's heading
+  counts them ("3 of 12"). **Esc** empties the search, a second **Esc** closes the review.
+- **Sections fold**: click a heading (or its arrow) to fold or open it; the review remembers it
+  until you quit. **Skipped** starts folded.
+- **Files sit under the file that runs them**, as deep as your `exec` lines go. A file that runs
+  others has an arrow and, when folded, says how many files it holds. Files under the first level
+  start folded; while you search, the ones holding a match open by themselves.
+- **Where each line comes from**: every bind, setting, action, rule and skipped line names its
+  file and line (`binds.cfg:12`); point at it to see that line of your cfg.
+- **Leave single lines out**: each bind, setting, custom action, trigger set and load rule has
+  its own switch. The counts at the bottom follow. A key that starts a custom action you leave
+  out is left out with it.
+- **Keyboard**: **Up** and **Down** move, **Space** switches the line or folds the heading,
+  **Left** and **Right** fold, **Enter** applies.
+
+![Searching the review for "fov"](images/settings-sar-import-search.png)
+
+![A key, two settings and a custom action switched off](images/settings-sar-import-off.png)
 **What comes over**
 
 - **Key binds** become the client's own: a toggle alias switches the matching Settings row, a
