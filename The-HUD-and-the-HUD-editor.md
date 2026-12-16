@@ -160,6 +160,11 @@ the element. Its top names the element and where it sits, with three buttons:
 Every change shows at once and is saved with the layout you are editing, so an
 element can look different in each layout. **Cancel** puts the options back too.
 
+An element with many options, such as **Performance**, lists them under small headings
+(**Frame rate**, **Latency**, **Graphs**, **Display**). When they don't all fit on the screen, the
+list scrolls inside the panel with the mouse wheel; the option you click or type in always
+scrolls fully into view.
+
 Every element has these, the fullgame timer and mods' elements included:
 
 | Option | What it does |
