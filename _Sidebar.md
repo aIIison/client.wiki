@@ -1,6 +1,7 @@
 **[Player guide](Home)**
 
 - [Install and uninstall](Install-and-uninstall)
+- [Moving from SAR](Moving-from-SAR)
 - [The menus](The-menus)
 - [Challenge mode](Challenge-mode)
 - [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost)

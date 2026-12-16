@@ -18,6 +18,7 @@ exception is sending a bug report, which asks you to copy the output of `p2sr_st
 | Page | What it covers |
 |---|---|
 | [Install and uninstall](Install-and-uninstall) | Getting the client, its shortcut, adding it to Steam, updating, removing it |
+| [Moving from SAR](Moving-from-SAR) | Bringing your SAR setup and LiveSplit splits over, and undoing it |
 | [The menus](The-menus) | Main menu, pause menu, loading screen, console, Run and Practice mode |
 | [Challenge mode](Challenge-mode) | The chamber browser, the board, the run-finished panel |
 | [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost) | What the timer measures and what it compares against |

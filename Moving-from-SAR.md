@@ -1,0 +1,85 @@
+Coming from SourceAutoRecord (SAR) and LiveSplit? The client can bring your setup and your times
+over, so you don't start from nothing: your binds, settings and split triggers from SAR or
+srconfigs, and your fullgame PBs and golds from a LiveSplit splits file. Both imports show every
+change before anything happens, and both can be undone.
+
+## Where to find the imports
+
+**On the first start.** Once your times have come in from the boards, the main menu shows a
+card once: **Import SAR setup** (only when the client finds a SAR setup in Portal 2's `cfg`
+folder), **Import LiveSplit splits** and **Not now**. **Esc** is the same as **Not now**. The card
+doesn't come back, so if you skip it, use Settings.
+
+![The first start's import card on the main menu](images/guide-import-offer.png)
+
+**Any time later.** Both imports are in *Settings > General > Import*, one row each. **Import…**
+starts the import. **Undo** shows only while there is an import to undo, and the note under the
+row says when it was imported, in your local time.
+
+| Row | What it does |
+|---|---|
+| **Import SAR setup** | **Import…** opens the review of your SAR setup; **Undo** puts everything the import changed back |
+| **Import LiveSplit splits** | **Import…** picks a LiveSplit `.lss` file and shows how it matches; **Undo** takes every LiveSplit import out again |
+
+![The Import section under Settings > General](images/settings-import.png)
+
+## The SAR setup
+
+The client reads Portal 2's `cfg` folder: `autoexec.cfg` and the files it runs (listed under
+it), other files that use SAR's commands, and srconfigs if you use it. Each file has a switch, and
+**Add file…** takes one more that you run yourself. Your cfg files are only read, never changed.
+The review lists every change before you press **Apply**:
+
+![The SAR setup import's review](images/settings-sar-import.png)
+
+**What comes over**
+
+- **Key binds** become the client's own: a toggle alias switches the matching Settings row, a
+  +/- pair holds it, a value flip switches between two values, and scroll redirects or binds that
+  do several things become [custom actions](Custom-actions). A bind that only works in challenge
+  mode gets that row's **Only in**. Plain game binds stay as they are.
+- **Settings**: SAR settings the client has a row for (Prevent EHM, no weapon sway, and so on).
+- **Trigger sets**: your `sar_speedrun_cc` splits, on the [Triggers page](Settings#triggers-page).
+
+**What is listed but not applied**
+
+- **Needs Load rules**: settings you only use on some maps. The review lists them so you can
+  set them up per map yourself.
+
+**What is skipped, and why**
+
+Each skipped line says why. The common reasons:
+
+- The client has nothing like the SAR command or setting (ghost servers, SAR events the client
+  has no rule for, commands that run as the game quits).
+- A bind does more than a client bind can: it runs game commands on and off, holds several game
+  actions (the rules allow one per key press), or cycles through more than two states.
+- srconfigs' own setup (category detection, toasts, ghost servers, demo names): the client does
+  what runs need of these itself.
+- A condition or an exec the client can't follow, or a file that isn't there.
+
+When your cfg files bind those keys again (at every start, or when you run one by hand), the
+client puts your imported binds back, so you don't need to edit them. A key you change yourself
+afterwards stays as you set it.
+
+**Undo** on the **Import SAR setup** row puts your binds, settings, custom actions and
+trigger sets back as they were before the import.
+
+## LiveSplit splits
+
+Pick your `.lss` file and the review shows which category it is and how each segment lands on
+the client's splits; change the category or any segment if the guess is wrong. **Import** brings
+in your PB and its splits, your best segments, your finished runs as PB history and your attempt
+count. [Fullgame](Fullgame#importing-your-livesplit-splits) has the details.
+
+- Your own times are never replaced by slower ones: the faster PB and the faster best segment
+  count.
+- Individual level categories aren't imported: the client has no place for them.
+- **Undo** on the **Import LiveSplit splits** row takes every LiveSplit import out; your own runs
+  stay.
+
+## Your times from the boards
+
+Your challenge mode PBs, PB history and golds come from the boards by themselves on the first
+start, and *Settings > Demos & boards > Leaderboards > Import my times* reads them again
+([Challenge mode](Challenge-mode#your-times-from-the-boards)).

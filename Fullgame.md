@@ -92,9 +92,9 @@ One. See [Mods and modpacks](Mods-and-modpacks).
 
 ### Importing your LiveSplit splits
 
-Coming from LiveSplit? Bring your fullgame and chapter history along: in Settings (**Timer &
-splits**, the **Fullgame** section), the **Import LiveSplit splits** row's folder button opens
-your system's file dialog. Pick your `.lss` splits file and a review shows how it fits:
+Coming from LiveSplit? Bring your fullgame and chapter history along: in *Settings > General >
+Import*, the **Import LiveSplit splits** row's **Import…** button opens your system's file
+dialog (the main menu offers it once on the first start too, see [Moving from SAR](Moving-from-SAR)). Pick your `.lss` splits file and a review shows how it fits:
 
 ![The LiveSplit import's review](images/guide-livesplit-import.png)
 

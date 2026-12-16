@@ -341,7 +341,6 @@ Split triggers split chambers at custom points, from the trigger sets on the
 | **Single player start** | How Single Player and chapter 1 runs start: **New game**, **Container Ride save** or **Vault save** |
 | **Chapter runs start with betsrighter** | Chapters 2 to 9 start as they would in the middle of a full game run: the player takes no damage. A board variable on speedrun.com. On by default |
 | **Chapter 9 starts with crouch fly** | Chapter 9 starts with the funnel crouch fly a full game run carries over from Repulsion Polarity. A board variable on speedrun.com. On by default |
-| **Import LiveSplit splits** | The folder button picks a LiveSplit `.lss` file and shows how it matches before importing its PB, best segments, finished runs and attempts; the other button undoes the import ([Fullgame](Fullgame)) |
 
 ### Coop
 | Row | What it does |
@@ -604,10 +603,16 @@ game's physics penetration error boxes off. Neither is a setting, and neither ch
 | **Seconds a chat line stays** | How long a chat line stays in the feed before it fades (1 to 60 seconds, 12 by default) |
 
 ### Import
+Both imports, coming from SAR and LiveSplit, in one place. [Moving from SAR](Moving-from-SAR) says
+what each brings over, what it skips and why, and how to undo it.
+
 | Row | What it does |
 |---|---|
-| **Import SAR setup** | **Import…** opens a review of your SourceAutoRecord setup: your binds, settings and split triggers from SAR or srconfigs. Nothing changes until you press **Apply** |
-| **Undo import** | Shown after an import, with when it was imported. **Undo** puts your binds, settings, custom actions, load rules and trigger sets back as they were before it |
+| **Import SAR setup** | **Import…** opens a review of your SourceAutoRecord setup: your binds, settings and split triggers from SAR or srconfigs. Nothing changes until you press **Apply**. **Undo** puts your binds, settings, custom actions, load rules and trigger sets back as they were before the import |
+| **Import LiveSplit splits** | **Import…** picks a LiveSplit `.lss` file and shows how it matches before importing its PB, best segments, finished runs and attempts; **Undo** takes every LiveSplit import out again ([Fullgame](Fullgame#importing-your-livesplit-splits)) |
+
+**Undo** shows only while there is an import to undo, and the note under the row says when it was
+imported, in your local time.
 
 The review reads Portal 2's `cfg` folder: `autoexec.cfg` with the files it runs listed under it,
 other files that use SAR, and srconfigs if you use it. Each file has a switch; **Add file…** takes
