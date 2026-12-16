@@ -38,7 +38,24 @@ The review lists every change before you press **Apply**:
   +/- pair holds it, a value flip switches between two values, and scroll redirects or binds that
   do several things become [custom actions](Custom-actions). A bind that only works in challenge
   mode gets that row's **Only in**. Plain game binds stay as they are.
-- **Settings**: SAR settings the client has a row for (Prevent EHM, no weapon sway, and so on).
+- **Settings**: every SAR setting the client has a row for, with its value:
+
+  | SAR | Client |
+  |---|---|
+  | `sar_force_fov` | Video > Display: Field of view (the number, kept from 45 to 140) |
+  | `sar_force_viewmodel_fov` | Video > Portal gun: Portal gun field of view (kept from 40 to 90) |
+  | `sar_crosshair_mode`, `sar_quickhud_mode` | HUD & crosshair > Crosshair: Custom crosshair, Custom portal indicator (0 off, 1 on; a .png crosshair is skipped) |
+  | `cl_crosshair_t`, `cl_crosshairdot`, `cl_crosshairalpha` | HUD & crosshair > Crosshair: Crosshair style (Classic or T), Centre dot, Opacity |
+  | `sar_prevent_ehm`, `sar_frametime_uncap`, `sar_disable_no_focus_sleep`, `sar_prevent_steam_logon_disconnect` | Performance > Fixes: Prevent EHM, Real frame time above 1000 fps, Don't sleep when unfocused, Keep partners when Steam logon fails |
+  | `sar_disable_weapon_sway`, `sar_disable_viewmodel_shadows` | Video > Portal gun: No weapon sway, No shadows on the portal gun |
+  | `sar_fast_load_preset`, `sar_loads_uncap` | Performance > Loading: Faster loads |
+  | `sar_autorecord` | Demos & boards > Demos: Auto demos |
+  | `sar_demo_blacklist_all` | Demos & boards > Demos: Block demo commands (All commands) |
+
+  SAR's HUD settings (`sar_hud_*`, `sar_ihud`, `sar_sr_hud`, `sar_strafesync`) don't come over:
+  the skipped line names the client's element to show in the HUD editor instead (Position,
+  Velocity, Inputs, Timer, Strafe sync and so on). Crosshair sizes and colours are skipped too:
+  set them in *HUD & crosshair > Crosshair*.
 - **Trigger sets**: your `sar_speedrun_cc` splits, on the [Triggers page](Settings#triggers-page).
 - **Load rules**: settings your `sar_on_load` lines change only on some maps or in some
   categories become [load rules](Load-rules), which set them at those loads and put them back
