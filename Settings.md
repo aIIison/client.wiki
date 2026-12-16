@@ -368,66 +368,102 @@ Split triggers split chambers at custom points, from the trigger sets on the
 | **Instant savestates** | Starts the game with savestates for Practice mode, which load in an instant (off by default). They replace the game's memory allocator, so no run counts in a game started with them. Applies at the next start; **Restart with instant savestates** and **Restart for runs** change it for one start (see [Practice mode](Practice-mode#instant-savestates)) |
 
 ### Practice tools
-Preferences for practice. The in-play tools and their settings (noclip, timescale, segment loops, the recorded partner, savestate and bookmark slots, EHM, the trigger view) are on the [Session settings panel](Settings#session-settings-panel), where each tool has a row or button that does what its key does. See [Practice mode](Practice-mode).
-
-**In Run mode, every row that only works in Practice is greyed out**, here and on the Session settings panel: it keeps its value but can't be changed. Each section with such rows says so under its heading, with a **Switch to Practice** button.
-
-| Row | What it does |
-|---|---|
-| **Guest bookmarks** | When you host online coop in Practice mode, lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
-
-![Settings, Practice tools with the Guest bookmarks row](images/settings-practice-tools.png)
-
-### Segment loops
-| Row | What it does |
-|---|---|
-| **Loop start split** | The split zone **Loop between splits** starts in |
-| **Loop end split** | The split zone that ends a pass of **Loop between splits** |
+Preferences for practice. The in-play tools and everything you change while playing (noclip,
+timescale, segment loops and their splits, the recorded partner and its options, savestate and
+bookmark slots, guest bookmarks, EHM, the trigger view) are on the
+[Session settings panel](Settings#session-settings-panel), where each tool has a row or button that
+does what its key does. See [Practice mode](Practice-mode).
 
 ### Session settings panel
-The tools you use while playing are not in Settings. Open **Session settings** in the pause menu
-(Esc in a level). The rows work as they do everywhere else: Enter switches a row, the arrows change a
-number, **Del** resets it, **Shift+Enter** opens its key and conditions, and **Esc** goes back. A
-bound key still works, and what it changes also lasts only for the session.
+What you change while playing is not in Settings. Open **Session settings** in the pause menu (Esc
+in a level). The rows work as they do everywhere else: Enter switches a row, the arrows change a
+number, **Del** resets it, **Shift+Enter** opens its key and conditions, and **Esc** or **Back**
+closes the panel. A click anywhere beside the panel closes it too, and a click on a pause menu
+entry (**Resume**, **Restart chamber**, **Settings**...) does what the entry does at the same time.
+A bound key still works.
 
-**What you set here lasts until the game restarts.** Each row starts at its default every time you
-start the game, except the four **Run** rows and **Practice timescale**, which are saved and keep
-their value. In Run mode every
-practice-only row is greyed out with its value kept, and a note at the top has **Switch to Practice**.
+The panel only shows what applies where you are. **Run** is always there; the practice sections show
+in Practice mode, **Recorded partner** in a coop chamber, **Coop** in coop, and **Guest bookmarks**
+while you host online coop. **In Run mode the practice sections are hidden**, and one line at the top
+says the practice tools are in Practice mode, with a **Switch to Practice** button. Sections fade in
+and out as you switch.
+
+**Most rows here last until the game restarts.** A section whose tools start at their default every
+time you start the game says so under its heading. The rows that are also in Settings (Compare
+against, Ghost, Restart behind PB pace, Auto-restart margin, Auto demos, Always show partner's view)
+and the preferences that belong to a tool (Practice timescale, the loop splits, the recorded
+partner's options, Guest bookmarks, Instant savestates) are saved and keep their value.
 
 The tools that act when you use them have rows too, so you can use them with no key bound. A tool's
 row shows what the tool is doing now and does exactly what its key does: press the key and the row
 follows.
 
-![Session settings in Practice mode: the Noclip, Timescale, Loop and Recorded partner rows, and Save and Load beside the slots](images/session-settings-tools.png)
+![Session settings in Practice mode: the Run and Practice tools sections, and Save and Load beside the slots](images/session-settings-tools.png)
 
 #### Run
 The run options of a chamber's panel (the CM browser's and the pause menu's *Select chamber*), so
-you can change them mid-session. They are the same settings as there and in Settings (Timer,
-Challenge mode, Demos): a change in one place shows in the others, and they are all saved.
+you can change them mid-session. Apart from **Funnel into portals** they are the same settings as
+there and in Settings (Timer, Challenge mode, Demos): a change in one place shows in the others.
 
 | Row | What it does |
 |---|---|
+| **Compare against** | What the timer's splits and final time are measured against: your PB, your best segments, the world record or a run you chose |
 | **Ghost** | Races the run your splits compare against |
 | **Restart behind PB pace** | Restarts the chamber once you fall behind PB pace |
+| **Auto-restart margin** | How far behind PB pace **Restart behind PB pace** waits before it restarts. Shows only while that is on |
 | **Auto demos** | Records every attempt to a demo (the chamber panel's **Record demo**) |
-| **Compare against** | What the timer's splits and final time are measured against: your PB, your best segments, the world record or a run you chose |
+| **Funnel into portals** | The game's help that eases you into a portal you walk toward (on by default). A challenge mode run and Practice mode can switch it off; a fullgame run keeps it on (see [What counts as a legal run](What-counts-as-a-legal-run)) |
 
-#### Gameplay
+#### Practice tools
 | Row | What it does |
 |---|---|
-| **Funnel into portals** | The game's help that eases you into a portal you walk toward (on by default). A run keeps it on; only Practice mode can switch it off |
 | **Noclip** | Flies through walls while on, the same as the **Noclip** key |
 | **Timescale** | Plays at the practice timescale while on, the same as the **Timescale** key |
 | **Practice timescale** | The game's speed while **Timescale** is on (0.1 to 10, 0.5 by default). Saved |
-| **Loop between splits** | Loops the segment between the **Loop start split** and **Loop end split** while on, the same as its key |
-| **Recorded partner** | In a coop chamber, starts it again with a board run's partner as the other robot; off stops the partner (see [Practice mode](Practice-mode)) |
 
 #### Savestates & bookmarks
 | Row | What it does |
 |---|---|
+| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate |
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use. The two buttons beside it save and load that bookmark |
-| **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate. In a game started without instant savestates there are none: the row says so, and its button restarts the game with them |
+| **Instant savestates** | Starts the game with savestates that load in an instant (see [Practice mode](Practice-mode#instant-savestates)). When the setting differs from the game you are playing, a button beside it restarts the game with it |
+| **Guest bookmarks** | Only while you host online coop: lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
+
+#### Segment loops
+The **Restart segment** button on this section starts the segment you are looping again.
+
+| Row | What it does |
+|---|---|
+| **Loop between splits** | Loops the segment between the **Loop start split** and **Loop end split** while on, the same as its key |
+| **Loop start split** | The split zone **Loop between splits** starts in |
+| **Loop end split** | The split zone that ends a pass of **Loop between splits** |
+| **Loop between bookmarks** | Loops between two bookmarks while on, the same as its key |
+
+#### Recorded partner
+In a coop chamber. See [Practice mode](Practice-mode#a-recorded-partner).
+
+| Row | What it does |
+|---|---|
+| **Recorded partner** | Starts the chamber again with a board run's partner as the other robot; off stops the partner |
+| **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
+| **Wait for me** | The recorded partner waits for you where its run needed you: at doors, airlocks, fizzlers and moving parts, for your portals and for what you pick up (off by default); off, it keeps to its run's time. Also on the Practice screen |
+| **Skip ahead to me** | When you wait at a door, fizzler or moving part the recorded partner hasn't got to, it skips ahead along its run to wait there, never past a closed gate (off by default). Works with Wait for me. Also on the Practice screen |
+| **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
+
+#### Coop
+| Row | What it does |
+|---|---|
+| **Always show partner's view** | The same setting as in Settings: keeps your partner's view on screen in coop |
+
+#### Trigger tools
+Drawing and editing split triggers in the world, in Practice mode. The trigger sets themselves are
+on the [Triggers page](Settings#triggers-page). The **Edit triggers** button on this section opens the
+trigger editor for the map you are playing.
+
+| Row | What it does |
+|---|---|
+| **Show triggers** | Draws triggers and split zones in the world. Off at first |
+| **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
 
 #### EHM
 **Prevent EHM** is a fix for the game's server, from SourceAutoRecord, which the rules recommend
@@ -439,28 +475,8 @@ and allow in runs; setting up EHM on purpose is still practice only.
 | **EHM entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
 | **EHM serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM). The check button beside it is **Set slot serial** |
 
-#### Trigger tools
-Drawing and editing split triggers in the world, in Practice mode. The trigger sets themselves are
-on the [Triggers page](Settings#triggers-page). The **Edit triggers** button on this section opens the
-trigger editor for the map you are playing.
-
-| Row | What it does |
-|---|---|
-| **Show triggers** | Draws triggers and split zones in the world. Practice mode only. Off at first |
-| **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
-
-Not on the panel, and still in Settings: the segment loop splits, guest bookmarks, the recorded partner rows,
-slow walk, fullbright and the other preferences.
-
-### Recorded partner
-See [Practice mode](Practice-mode).
-
-| Row | What it does |
-|---|---|
-| **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
-| **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
-| **Wait for me** | The recorded partner waits for you where its run needed you: at doors, airlocks, fizzlers and moving parts, for your portals and for what you pick up (off by default); off, it keeps to its run's time. Also on the Practice screen |
-| **Skip ahead to me** | When you wait at a door, fizzler or moving part the recorded partner hasn't got to, it skips ahead along its run to wait there, never past a closed gate (off by default). Works with Wait for me. Also on the Practice screen |
+A fullgame run's **Category** and **Split per chapter** stay in Settings (the Fullgame section),
+with slow walk, fullbright and the other preferences.
 
 ## Triggers page
 The **Triggers** page is the list of split trigger sets, not rows. It is one list in two

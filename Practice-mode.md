@@ -33,7 +33,8 @@ need to be online the first time.
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
 
 **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the same choice as in
-Settings), **Wait for me** and **Skip ahead to me** (on or off, the same as in Settings), the
+*Session settings*), **Wait for me** and **Skip ahead to me** (on or off, the same as in *Session
+settings > Recorded partner*), the
 **Run** the partner replays
 (its runners, and whether it's the world record or its place on the board), its **Time**, and how
 its **Demo** is doing: waiting for the board, downloading, ready, no demo of the partner's robot,
@@ -111,8 +112,9 @@ Each tool is a key. Set the keys on the [Controls page](Controls) under **Practi
 bound, use the tool from the pause menu's *Session settings*: each tool has a row or button there that
 does exactly what its key does (noclip, timescale and the segment loop are switches that show whether
 the tool is on; the bookmark and savestate slots have Save and Load buttons; the EHM serial has a Set
-button). In a game started without instant savestates the savestate slot has a **Restart with
-instant savestates** button instead (see below). The tools work only in Practice mode; in Run mode their rows are greyed out.
+button). In a game started without instant savestates, the **Instant savestates** row has a
+restart button beside it (see below). The tools work only in Practice mode; in Run mode the panel
+hides their sections and offers **Switch to Practice**.
 
 | Tool | Controls row | What it does |
 |---|---|---|
@@ -136,7 +138,7 @@ That is why they are off by default and why changing them needs a new start:
 
 - **Settings > Practice > Instant savestates** decides what the game starts with from then on.
 - **Restart with instant savestates** starts the game again with them, once. It is beside the
-  **Savestate slot** in *Session settings* when they're off, and at the top of the main menu, the
+  **Instant savestates** row in *Session settings* when they're off, and at the top of the main menu, the
   pause menu and the Practice screen in Practice mode while the setting is on but this game
   started without them.
 - **Restart for runs** starts the game again without them, once. It is beside the **Run** /
@@ -154,16 +156,17 @@ it doesn't: your partner's game keeps going and couldn't follow a load.
 
 In online coop the host's mode is both players' mode, and a guest has noclip and bookmarks only
 ([Coop](Coop#run-or-practice-mode)). A guest's bookmark loads through the host's game: the host
-needs the same P2SR version, and its **Guest bookmarks** setting (on by default) can refuse them.
+needs the same P2SR version, and its **Guest bookmarks** row (*Session settings > Savestates &
+bookmarks*, shown while hosting; on by default) can refuse them.
 If a load doesn't happen, the guest sees why, for example "your host isn't in Practice mode".
 
 Savestates only work in Practice mode. A game started with instant savestates is never legal, in
 either mode, until you restart for runs.
 
-**Loop between splits** uses the two split zones named in *Settings > Practice > Segment loops*:
+**Loop between splits** uses the two split zones named in *Session settings > Segment loops*:
 **Loop start split** (**First split zone** by default) and **Loop end split** (**Next split zone**
 by default). The lists show the current map's splits. The key starts the loop, or ends one that is
-running.
+running. The section's **Restart segment** button starts the looped segment again.
 
 ## Trigger view and trigger editor
 

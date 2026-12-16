@@ -238,7 +238,13 @@ The badge is about your setup: the client itself isn't approved for submissions 
 
 Savestates, bookmarks and teleports, noclip, timescale, segment loops, custom EHM (the **Set slot
 serial** key), the trigger view and the trigger editor. In Run mode their keys and buttons
-do nothing but say they work in Practice mode only, and the trigger view's row is locked.
+do nothing but say they work in Practice mode only, and the *Session settings* panel hides their
+sections.
+
+**Funnel into portals** (the game's help into a portal you walk toward) is on in Run mode in a
+fullgame run, where its row is locked. In a challenge mode run you may switch it off, and the run
+stays legal; the demo's signed data records it as allowed there. Practice mode can always switch it
+off.
 
 ### Mods
 
