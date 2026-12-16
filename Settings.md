@@ -7,7 +7,7 @@ button at the top right leaves; **Esc** does the same.
 
 The left side lists the pages, in this order: the game's own settings first, **Video**, **Audio**
 and **Controls**, then the client's own, **HUD & crosshair**, **Timer & splits**, **Demos & boards**,
-**Practice**, **Triggers**, **Custom actions**, **Load rules** and **Performance**, then **Mods** and **Modpacks**,
+**Practice**, **Triggers**, **Custom actions** and **Performance**, then **Mods** and **Modpacks**,
 **General** and **About**. **Page Up** and **Page Down** turn through
 them in the same order, and so do the search results.
 Every page with sections (the client's own pages, **Video**, **Audio**, **Controls**, **Modpacks**
@@ -63,7 +63,7 @@ The whole list works without the mouse. The keys are listed under the list:
 A click on a row moves the keyboard there too, without the outline. The Mods and Modpacks pages
 work the same way ([Mods and modpacks](Mods-and-modpacks)).
 
-### A row's menu: where it acts, and its keys
+### A row's menu: values by place, and its keys
 
 Right-click a row for its **Key & conditions** menu (**Shift+Enter** on the keyboard; the hints
 under the list name both). Rows have no button for it. The menu opens under the row's controls
@@ -73,20 +73,48 @@ Space picks, and Esc closes it.
 
 ![A row's Key & conditions menu, opened by a right click](images/settings-row-menu.png)
 
-**Only in** limits where the row acts. There are three groups, and you can tick any mix:
+**By place** gives the row another value in certain places. The row keeps its own value, and
+each place you add has a value of its own. The menu lists them ("Challenge mode: 60"); pick one to
+change it, or **Add a place…** for a new one (up to 8).
 
-- **Single player** or **Coop**
-- **Blue** or **Orange**: the coop colour you play. The host is blue and the partner is orange. In
-  splitscreen you count as both.
-- **Challenge mode**, **Fullgame** or **Practice**. Practice means Practice mode is on, whatever
-  you play.
+![A row's values by place, open under it](images/settings-by-place-editor.png)
 
-Ticks in the same group are alternatives, and every group you ticked has to match. **Coop** plus
-**Orange** means "only when I play orange in coop". **Anywhere** clears all the ticks. A limited
-row shows where it acts as a tag next to its name. Where its limit doesn't match, the row acts
-as off, or at its default for a number. Its note then says "Off here: it acts only in Coop", for
-example. The row keeps its one value and its limit, both saved with your settings. At the menu
-only the mode is known, so the colour and player ticks wait for the level to load.
+The list opens under the row and pushes the rows below down. Its first line is the row's own
+value (**Everywhere else**). Then each place has a line with its value and the row's own control
+(a switch, or a number with - and +), **Move up**, **Move down** and **Remove**. **Add a place**
+at the end adds a new line. Click a place's name to open it under its line:
+
+- **Where**: three groups, and you can pick any mix. **Single player** or **Coop**; **Blue** or
+  **Orange** (the coop colour you play: the host is blue and the partner is orange, and in
+  splitscreen you count as both); **Challenge mode**, **Full game** or **Practice** (Practice
+  mode on, whatever you play). Picks in the same group are alternatives, and every group you
+  picked has to match: **Coop** plus **Orange** means "when I play orange in coop".
+- **Maps**: **Choose maps** opens a search over every official map, by name or chapter; tick the
+  ones you want. **Any map** clears them. With both maps and **Where**, both have to match.
+
+![A place's maps being picked](images/settings-by-place-maps.png)
+
+Every change is kept at once; **Done** (or Esc) closes the list. A new place counts once it
+names somewhere or some maps.
+
+The **FPS cap**, **Field of view** and the other Video options the client keeps for you change by
+place too: a tag after the option's name shows its places, and clicking it opens the same list
+under the option.
+
+While you are in a place, the row has that place's value; when you leave it, the row is back at
+its own value. At the menu you are in no place. If several places match, one that names maps
+wins over one that doesn't, then the one higher in the list. Run mode still applies on top: a
+Practice mode only setting stays off in a run whatever its place says, and settings that change
+how you move only change at a load in Practice mode and challenge mode.
+
+A row with places shows the first as a tag next to its name, and how many more ("CM: 60 · +2").
+Its note says when a place sets it where you are ("Coop here: On"). **Changed by place**, next to
+the search in the bar at the top, lists every setting that has places.
+
+![Changed by place: every setting with places](images/settings-by-place-filter.png)
+
+A setting's **Only in** from before became one of its places: the setting is off (or at its
+default) on its own, and has its old value in that place.
 
 **Bind** gives an on/off row a key:
 
@@ -149,7 +177,7 @@ the game's **Portal gun field of view** first, then the client's own rows. **NVI
 **AMD Anti-Lag 2** is at the end of **Display** on a graphics card that has it, and **Fullbright**
 is at the end of **Quality**. A client row on Video, Audio or Controls works as it does on the
 client's own pages: the same controls, Reset, its menu (right click or **Shift+Enter**) with
-**Only in** and **Bind**, the search and the keys.
+**By place** and **Bind**, the search and the keys.
 
 ![Video, with the Portal gun section: its field of view and the client's rows](images/settings-video-portal-gun.png)
 
@@ -258,10 +286,6 @@ The mouse (**Mouse sensitivity**, **Invert mouse**, **Raw input**), then every g
 ## Custom actions
 Your own actions, made of settings, game options and one game action, each with its own key.
 Described on its own page: [Custom actions](Custom-actions).
-
-## Load rules
-Rules that set a setting when certain maps or kinds of game load, and put it back when you leave
-them. Described on its own page: [Load rules](Load-rules).
 
 ## HUD & crosshair
 
@@ -608,7 +632,7 @@ what each brings over, what it skips and why, and how to undo it.
 
 | Row | What it does |
 |---|---|
-| **Import SAR setup** | **Import…** opens a review of your SourceAutoRecord setup: your binds, settings and split triggers from SAR or srconfigs. Nothing changes until you press **Apply**. **Undo** puts your binds, settings, custom actions, load rules and trigger sets back as they were before the import |
+| **Import SAR setup** | **Import…** opens a review of your SourceAutoRecord setup: your binds, settings and split triggers from SAR or srconfigs. Nothing changes until you press **Apply**. **Undo** puts your binds, settings, values by place, custom actions and trigger sets back as they were before the import |
 | **Import LiveSplit splits** | **Import…** picks a LiveSplit `.lss` file and shows how it matches before importing its PB, best segments, finished runs and attempts; **Undo** takes every LiveSplit import out again ([Fullgame](Fullgame#importing-your-livesplit-splits)) |
 
 **Undo** shows only while there is an import to undo, and the note under the row says when it was
@@ -621,10 +645,11 @@ one more you run yourself. Your cfg files are only read, never changed.
 - **Key binds** become the client's own: a toggle alias switches its Settings row, a +/- pair
   holds it, a value flip switches between two values, and scroll redirects or binds that do
   several things become [custom actions](Custom-actions). A bind only for challenge mode gets
-  that row's **Only in**. Plain game binds stay as they are.
+  that row's value in challenge mode. Plain game binds stay as they are.
 - **Settings**: SAR settings the client has a row for (Prevent EHM, no weapon sway, ...).
 - **Trigger sets**: your `sar_speedrun_cc` splits, on the [Triggers page](Settings#triggers-page).
-- **Load rules**: settings you only use on some maps or categories become [load rules](Load-rules).
+- **Changed by place**: settings you only change on some maps or in some places become the
+  setting's [values by place](Settings#a-rows-menu-values-by-place-and-its-keys).
 - **Skipped**: anything the client has nothing like, each with the reason.
 
 The review has a search over every section, sections and file trees that fold, the file and line

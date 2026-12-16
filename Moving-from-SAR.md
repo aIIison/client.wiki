@@ -35,7 +35,7 @@ The review lists every change before you press **Apply**:
 **Going through a big setup**
 
 - **Search** (the field at the top, or **Ctrl+F**) filters every section at once: files, key
-  binds, settings, custom actions, trigger sets, load rules and skipped lines. It finds a key, its
+  binds, settings, custom actions, trigger sets, values by place and skipped lines. It finds a key, its
   old or new bind, a setting's name or a file name. Matches are marked and each section's heading
   counts them ("3 of 12"). **Esc** empties the search, a second **Esc** closes the review.
 - **Sections fold**: click a heading (or its arrow) to fold or open it; the review remembers it
@@ -45,7 +45,7 @@ The review lists every change before you press **Apply**:
   start folded; while you search, the ones holding a match open by themselves.
 - **Where each line comes from**: every bind, setting, action, rule and skipped line names its
   file and line (`binds.cfg:12`); point at it to see that line of your cfg.
-- **Leave single lines out**: each bind, setting, custom action, trigger set and load rule has
+- **Leave single lines out**: each bind, setting, custom action, trigger set and value by place has
   its own switch. The counts at the bottom follow. A key that starts a custom action you leave
   out is left out with it.
 - **Keyboard**: **Up** and **Down** move, **Space** switches the line or folds the heading,
@@ -59,7 +59,7 @@ The review lists every change before you press **Apply**:
 - **Key binds** become the client's own: a toggle alias switches the matching Settings row, a
   +/- pair holds it, a value flip switches between two values, and scroll redirects or binds that
   do several things become [custom actions](Custom-actions). A bind that only works in challenge
-  mode gets that row's **Only in**. Plain game binds stay as they are.
+  mode gets that row's value in challenge mode. Plain game binds stay as they are.
 - **Settings**: every SAR setting the client has a row for, with its value:
 
   | SAR | Client |
@@ -77,9 +77,14 @@ The review lists every change before you press **Apply**:
   Velocity, Inputs, Timer, Strafe sync and so on). SAR's crosshair and portal indicator settings
   don't come over either: set up your own in *HUD & crosshair > Crosshair*.
 - **Trigger sets**: your `sar_speedrun_cc` splits, on the [Triggers page](Settings#triggers-page).
-- **Load rules**: settings your `sar_on_load` lines change only on some maps or in some
-  categories become [load rules](Load-rules), which set them at those loads and put them back
-  after.
+- **Changed by place**: settings your `sar_on_load` lines change only on some maps or in some
+  places (coop, challenge mode, ...) become that setting's
+  [values by place](Settings#a-rows-menu-values-by-place-and-its-keys): it has that value there and
+  its own value elsewhere. A switch your setup turns on only there is off elsewhere. The FPS cap
+  and the fields of view come over the same way, on their Video page rows. An srconfigs category
+  becomes its place: `sp_cm` and `coop_cm` are challenge mode, `fullgame` and `anypc` are single
+  player's full game, and `amc`, `ac` and `solocoop` are coop's full game. A rule for another
+  game option, or one that runs game commands, is skipped with the reason.
 
 **What is skipped, and why**
 
@@ -98,7 +103,7 @@ client puts your imported binds back, so you don't need to edit them. A key you 
 afterwards stays as you set it.
 
 **Undo** on the **Import SAR setup** row puts your binds, settings, custom actions and
-trigger sets back as they were before the import, and takes its load rules out.
+trigger sets back as they were before the import, and the values by place it added with them.
 
 ## LiveSplit splits
 

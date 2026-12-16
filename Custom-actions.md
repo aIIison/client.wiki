@@ -24,7 +24,7 @@ A row's buttons are small icons; hold the mouse over one to see its name.
 |---|---|
 | **Name** | The action's name. Renaming it keeps its keys |
 | **When its key is pressed** | **Each press** sets the steps every time you press the key. **Toggle** sets them, and the next press puts back the values from before. **While held** sets them while the key is down and puts the values back when you let go |
-| **Only in** | Where a press of the key does anything: single player or coop, blue or orange, challenge mode, fullgame or Practice mode. The same choices as a setting's **Only in** ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)). A held action you let go of somewhere else still puts its values back |
+| **Only in** | Where a press of the key does anything: single player or coop, blue or orange, challenge mode, fullgame or Practice mode. The same choices as a setting's places ([Settings](Settings#a-rows-menu-values-by-place-and-its-keys)). A held action you let go of somewhere else still puts its values back |
 | **Key** | The keys the action is on. **Set key** opens [Controls](Controls) at the action's row, waiting for a key |
 
 **Steps** lists what the action does. Each step sets one setting or game option to the value you
@@ -67,8 +67,8 @@ How it behaves:
 
 - A step sets its setting exactly as if you set it yourself. A number stays in its range.
 - A setting that only works in Practice mode does nothing in Run mode.
-- A setting's own **Only in** still applies: the step changes your value, and the setting uses it
-  only where its **Only in** says.
+- A setting's own values by place still apply: the step changes its own value, and where a
+  place of the setting holds, that place's value counts.
 - An action holds **one game action at most**, because the rules allow one action command per key
   press. The search greys out the others once an action has one, and picking one says why.
 - An action only ever runs when you press its key. Nothing runs on its own when a map loads.

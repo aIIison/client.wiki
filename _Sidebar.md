@@ -10,7 +10,6 @@
 - [Controls](Controls)
 - [Settings](Settings)
 - [Custom actions](Custom-actions)
-- [Load rules](Load-rules)
 - [Fullgame](Fullgame)
 - [Coop](Coop)
 - [Demos and the demo viewer](Demos-and-the-demo-viewer)

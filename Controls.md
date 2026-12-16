@@ -9,7 +9,7 @@ key you have bound in one place.
 Section **Mouse**: **Mouse sensitivity** (how far the view turns for each count of the mouse, 0.01
 to 20), **Invert mouse** (moving the mouse forward looks down) and **Raw input** (reads the mouse
 directly, without the system's acceleration). Each has **Reset**, and **Mouse sensitivity** has
-**Key & conditions** on a right click or **Shift+Enter**, like the other numbers ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)).
+**Key & conditions** on a right click or **Shift+Enter**, like the other numbers ([Settings](Settings#a-rows-menu-values-by-place-and-its-keys)).
 
 ## How the keys are saved
 
@@ -70,7 +70,7 @@ defaults.
 ![Your keys, with a key that does two things and a custom action's keys](images/controls-your-keys.png)
 
 A key can get its job in three places: an action on this page, a setting's key
-([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)) and a [custom action](Custom-actions).
+([Settings](Settings#a-rows-menu-values-by-place-and-its-keys)) and a [custom action](Custom-actions).
 **Your keys**, the last section, lists every bound key once, wherever it was set up: letters and
 digits first, then the named keys (Space, Shift, the F-keys...), then the mouse and its wheel.
 Each line names the key, what it does ("Jump", "Split per chapter: toggle", "Crouch toggle") and
@@ -109,7 +109,7 @@ The game's **Movement** section ends with the client's movement rows.
 | Row | What it does |
 |---|---|
 | **Slow walk** | A key like **Jump** or **Duck**: while you hold it you walk at the speed below, forward, back and sideways, slower than the game's, never faster. Unbound by default. Allowed in runs, challenge mode included |
-| **Slow walk speed** | The speed, 0 to 175, 84 by default; 175 is the game's normal speed. Like any client row it has **Reset**, a menu (right click or **Shift+Enter**) with **Only in** and **Bind**, and the search |
+| **Slow walk speed** | The speed, 0 to 175, 84 by default; 175 is the game's normal speed. Like any client row it has **Reset**, a menu (right click or **Shift+Enter**) with **By place** and **Bind**, and the search |
 
 Holding **Slow walk** changes the game's speeds only while the key is down; letting go puts your own
 values back, and so does quitting the game.
