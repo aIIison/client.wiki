@@ -599,6 +599,31 @@ game's physics penetration error boxes off. Neither is a setting, and neither ch
 |---|---|
 | **Seconds a chat line stays** | How long a chat line stays in the feed before it fades (1 to 60 seconds, 12 by default) |
 
+### Import
+| Row | What it does |
+|---|---|
+| **Import SAR setup** | **Import…** opens a review of your SourceAutoRecord setup: your binds, settings and split triggers from SAR or srconfigs. Nothing changes until you press **Apply** |
+| **Undo import** | Shown after an import, with when it was imported. **Undo** puts your binds, settings, custom actions and trigger sets back as they were before it |
+
+The review reads Portal 2's `cfg` folder: `autoexec.cfg` with the files it runs listed under it,
+other files that use SAR, and srconfigs if you use it. Each file has a switch; **Add file…** takes
+one more you run yourself. Your cfg files are only read, never changed.
+
+- **Key binds** become the client's own: a toggle alias switches its Settings row, a +/- pair
+  holds it, a value flip switches between two values, and scroll redirects or binds that do
+  several things become [custom actions](Custom-actions). A bind only for challenge mode gets
+  that row's **Only in**. Plain game binds stay as they are.
+- **Settings**: SAR settings the client has a row for (Prevent EHM, no weapon sway, ...).
+- **Trigger sets**: your `sar_speedrun_cc` splits, on the [Triggers page](Settings#triggers-page).
+- **Needs Load rules**: settings you only use on some maps are listed but not applied.
+- **Skipped**: anything the client has nothing like, each with the reason.
+
+When your cfg files bind those keys again (at every start, or when you run one), the client puts
+your imported binds back, so you don't need to edit them. A key you change yourself afterwards
+stays as you set it.
+
+![The SAR setup import's review](images/settings-sar-import.png)
+
 ### Updates
 | Row | What it does |
 |---|---|
