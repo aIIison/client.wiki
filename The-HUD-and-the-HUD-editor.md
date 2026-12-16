@@ -7,12 +7,12 @@ is *Settings > HUD & crosshair > HUD > HUD*.
 
 | Element | What it shows |
 |---|---|
-| **Timer** | The chamber's name, the time, your gap to the comparison, the splits under a row of column names (Split, Time, Delta, Save, and Partner in coop) with their possible time save and golds, and the sum of best (challenge mode only) |
+| **Timer** | The chamber's name, the time, your gap to the comparison, the splits under a row of column names (Split, Time, Delta, and Partner in coop) with their golds, and the sum of best (challenge mode only) |
 | **Status chips** | The run badge ("Run · legal" and so on, or "Demo" while a demo plays) and a "Recording demo" chip while a demo records |
 | **Inputs** | The keys and buttons you hold: W, A, S, D, Space, Duck, M1 and M2 |
 | **Speed** | Your speed in u/s, with a meter, and the horizontal and vertical parts |
 | **Attempt** | The attempt number, session best, finished attempts, and resets by segment (challenge mode only) |
-| **Fullgame timer** | In a fullgame run: the category, the time, the last split against your PB with its possible time save, and the sum of best |
+| **Fullgame timer** | In a fullgame run: the category, the time, the last split against your PB, and the sum of best |
 | **Position** | Where you are: X, Y and Z in world units |
 | **Angles** | Where you look: pitch and yaw (roll too, if you turn it on) in degrees |
 | **Velocity** | Your velocity along X, Y and Z in u/s; the Speed element shows its length |
@@ -172,12 +172,12 @@ And each one has its own:
 
 | Element | Options |
 |---|---|
-| **Timer** | **Chamber name**, **Pace** (your gap to the comparison), **Comparison** (the "vs PB 25.45" line), **Splits shown** (0 to 16; the next split always stays in view), **Decimal places** (1 or 2), **Sum of best**, **Possible time save**, **Gold highlight** |
+| **Timer** | **Chamber name**, **Pace** (your gap to the comparison), **Comparison** (the "vs PB 25.45" line), **Splits shown** (0 to 16; the next split always stays in view), **Decimal places** (1 or 2), **Sum of best**, **Gold highlight** |
 | **Status chips** | **Run status**, **Recording demo** |
 | **Inputs** | **Movement keys** (W, A, S, D), **Jump**, **Duck**, **Mouse buttons** |
 | **Speed** | **Meter**, **Horizontal speed**, **Vertical speed**, **Meter full at** (the speed that fills the meter, 500 u/s by default) |
 | **Attempt** | **Attempt number**, **Session best**, **Finished**, **Resets**, **Reset segments** |
-| **Fullgame timer** | **Sum of best**, **Possible time save**, **Gold highlight** |
+| **Fullgame timer** | **Sum of best**, **Gold highlight** |
 | **Position**, **Velocity** | **X**, **Y**, **Z**, **Decimal places** (0 to 3, 2 by default; Run mode shows at most 2, as the speedrun rules allow), **Title**, **Axis labels**, **Layout** (**Column** or **Row**, all on one line) |
 | **Angles** | **Pitch**, **Yaw**, **Roll** (off by default), and the same **Decimal places**, **Title**, **Axis labels** and **Layout** |
 | **Performance** | **FPS** (on by default), **Frame time**, **1% low**, **Min / max**, **Input delay** (**Off**, **Average** or **With 1% high**; off by default), **Render time**, **Frame time graph**, **FPS graph**, **Input delay graph**, **Graph length** (2 to 10 s, 5 by default), **Frame time graph top** (20 ms by default), **FPS graph top** (300 by default), **Input delay graph top** (40 ms by default), **Title**, **Labels**, **Layout** |

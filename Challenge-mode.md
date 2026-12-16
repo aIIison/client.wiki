@@ -123,13 +123,14 @@ See [What counts as a legal run](What-counts-as-a-legal-run).
   their own demo, video and **Practice with this partner**, which leaves the chamber and starts it
   in Solo Co-op with that player as your recorded partner.
 - **Review the run.** **Splits** always shows the chamber you finished. Check your split
-  times, golds, possible time save, sum of best and PB history here. **Compare against** next to
+  times, golds, sum of best and PB history here. The table has four columns: **Split**,
+  **Time**, **Compare** and **Delta**. **Compare against** next to
   the tabs picks what each split is measured against: **Personal best**, **Best segments**,
   **World record** or **Board run**. Each split then shows that comparison's time and your delta to
   it, in the timer's colours, and the line under the splits gives your gap to it. It starts at the
   comparison your timer uses; a pick here only changes this screen, not your setting. A split the
-  comparison has no time for shows a dash. After a practice attempt it shows no golds, time saves
-  or sum of best.
+  comparison has no time for shows a dash. Compare against **Best segments** to see each split
+  against your golds added up. After a practice attempt it shows no golds or sum of best.
 
 The board opens around your PB by default, or at the top if you have no PB. Choose a different
 **Leaderboard starting position** in [Settings > Demos & boards > Leaderboards](Settings#leaderboards).

@@ -8,7 +8,7 @@ The **Timer** HUD element ([The HUD](The-HUD-and-the-HUD-editor)) shows the cham
 running time, your gap to the comparison (for example "vs PB 9.20"), and the chamber's splits.
 
 In a fullgame run the **Fullgame timer** element shows the category, the time and the last split
-against your PB, with its possible time save and the category's sum of best. How a fullgame run
+against your PB, and the category's sum of best. How a fullgame run
 is started and ended is in [Fullgame](Fullgame).
 
 ## Splits
@@ -25,20 +25,18 @@ sets*). The switch for splitting at all is *Split triggers* in the same section.
 
 Like in LiveSplit, the splits also show:
 
-- **Possible time save**: how much faster the segment could have been, its time minus your best
-  segment (your gold). A split you haven't reached yet shows your PB's possible time save there.
-  It shows a dash until you have a best segment for it.
-- **Golds**: a segment faster than your best one is a gold. Its numbers turn gold and the row
-  lights up for a moment. Golds are saved only from runs that count (see
+- **Golds**: a segment faster than your best one is a gold. Its delta turns gold and the row
+  lights up for a moment. To race your golds, compare against **Best segments**: each split's
+  time there is your best segments up to it added up. Golds are saved only from runs that count (see
   [What counts as a legal run](What-counts-as-a-legal-run)).
 - **Sum of best**: your best segments added up, with this run's golds in it and the time from the
   last split to the finish. It shows a dash until every one of them has a best segment. The route is the chamber's split
   triggers, or your PB's splits when they have some the triggers don't.
 
-Each of the three has its own switch in the HUD editor ([The HUD](The-HUD-and-the-HUD-editor)).
+The sum of best and the gold highlight each have their own switch in the HUD editor ([The HUD](The-HUD-and-the-HUD-editor)).
 
-None of the three shows in Practice mode: savestates, noclip and the other practice tools make a
-segment's time meaningless, so a practice attempt never shows a gold, a possible time save or a
+Neither shows in Practice mode: savestates, noclip and the other practice tools make a
+segment's time meaningless, so a practice attempt never shows a gold or a
 sum of best, and never saves a gold. The golds you already have stay. The mode an attempt starts
 in decides for the whole attempt: switching mid-attempt changes it from the next one.
 
