@@ -88,26 +88,27 @@ Practice keys that are not bound do nothing. They are unbound until you pick the
 
 ## Movement options
 
-The game's **Movement** section ends with the client's movement rows. They work like any client row: **Reset**, a menu
-(right click or **Shift+Enter**) with **Only in** and **Bind**, and the search.
+The game's **Movement** section ends with the client's movement rows.
 
 ![Controls, with the movement rows at the end of Movement](images/controls-movement-options.png)
 
 | Row | What it does |
 |---|---|
-| **Slow walk** | Walks at the speed below instead of the game's: you move forward, back and sideways slower, never faster. Off by default. Allowed in runs |
-| **Slow walk speed** | The speed, 0 to 175, 84 by default; 175 is the game's normal speed. It acts only while **Slow walk** is on |
+| **Slow walk** | A key like **Jump** or **Duck**: while you hold it you walk at the speed below, forward, back and sideways, slower than the game's, never faster. Unbound by default. Allowed in runs, challenge mode included |
+| **Slow walk speed** | The speed, 0 to 175, 84 by default; 175 is the game's normal speed. Like any client row it has **Reset**, a menu (right click or **Shift+Enter**) with **Only in** and **Bind**, and the search |
 
-Bind **Slow walk** to a key as a toggle, or as **On while held** for the usual hold-to-walk-slowly key.
-A row changes the game's value only while it differs from the default. Switching it off, or quitting
-the game, puts your own value back. In a run an **Only in** condition on **Slow walk** doesn't switch
-it by itself when a map loads, except in challenge mode before the attempt starts; a key press always works.
+Holding **Slow walk** changes the game's speeds only while the key is down; letting go puts your own
+values back, and so does quitting the game.
 
 ## If you used an older build
 
 Keys that earlier builds kept in the client's own settings (the restart key, the practice keys and
 the trigger editor keys) are moved to the matching game bind once, the first time a level starts,
 and the old setting is cleared. The key then works as it did before.
+
+**Slow walk** used to be a switch. A key you had bound to switch it, or to hold it on, is now on
+the **Slow walk** key row, and holding it walks slowly. If you had left the switch on, it is off now:
+bind a key on **Slow walk** to walk slowly.
 
 Earlier builds bound **Quick save** and **Quick load** to commands the game doesn't have. Those keys
 get the right command the first time a level starts; whatever else they do stays.
