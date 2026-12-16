@@ -7,7 +7,7 @@ button at the top right leaves; **Esc** does the same.
 
 The left side lists the pages, in this order: the game's own settings first, **Video**, **Audio**
 and **Controls**, then the client's own, **HUD & crosshair**, **Timer & splits**, **Demos & boards**,
-**Practice**, **Triggers**, **Custom actions** and **Performance**, then **Mods** and **Modpacks**,
+**Practice**, **Triggers**, **Custom actions**, **Load rules** and **Performance**, then **Mods** and **Modpacks**,
 **General** and **About**. **Page Up** and **Page Down** turn through
 them in the same order, and so do the search results.
 Every page with sections (the client's own pages, **Video**, **Audio**, **Controls**, **Modpacks**
@@ -258,6 +258,10 @@ The mouse (**Mouse sensitivity**, **Invert mouse**, **Raw input**), then every g
 ## Custom actions
 Your own actions, made of settings, game options and one game action, each with its own key.
 Described on its own page: [Custom actions](Custom-actions).
+
+## Load rules
+Rules that set a setting when certain maps or kinds of game load, and put it back when you leave
+them. Described on its own page: [Load rules](Load-rules).
 
 ## HUD & crosshair
 
@@ -603,7 +607,7 @@ game's physics penetration error boxes off. Neither is a setting, and neither ch
 | Row | What it does |
 |---|---|
 | **Import SAR setup** | **Import…** opens a review of your SourceAutoRecord setup: your binds, settings and split triggers from SAR or srconfigs. Nothing changes until you press **Apply** |
-| **Undo import** | Shown after an import, with when it was imported. **Undo** puts your binds, settings, custom actions and trigger sets back as they were before it |
+| **Undo import** | Shown after an import, with when it was imported. **Undo** puts your binds, settings, custom actions, load rules and trigger sets back as they were before it |
 
 The review reads Portal 2's `cfg` folder: `autoexec.cfg` with the files it runs listed under it,
 other files that use SAR, and srconfigs if you use it. Each file has a switch; **Add file…** takes
@@ -615,7 +619,7 @@ one more you run yourself. Your cfg files are only read, never changed.
   that row's **Only in**. Plain game binds stay as they are.
 - **Settings**: SAR settings the client has a row for (Prevent EHM, no weapon sway, ...).
 - **Trigger sets**: your `sar_speedrun_cc` splits, on the [Triggers page](Settings#triggers-page).
-- **Needs Load rules**: settings you only use on some maps are listed but not applied.
+- **Load rules**: settings you only use on some maps or categories become [load rules](Load-rules).
 - **Skipped**: anything the client has nothing like, each with the reason.
 
 When your cfg files bind those keys again (at every start, or when you run one), the client puts
