@@ -104,6 +104,13 @@ partner stays with you.
 Every load is covered by the client's own loading screen: the map's name, its chapter and a
 progress bar, with the run badge. It replaces the game's loading screen.
 
+The game starts the same way: from its first frame until the main menu is ready, the window shows
+the P2SR mark and one progress bar that follows the game's real start-up steps. The game's own
+start-up picture is swapped for the same mark at run time (the game's files are never changed), so
+nothing jumps when the client takes over.
+
+![The boot screen](images/boot-screen.png)
+
 ## Console
 
 The client has its own console in place of the game's. It drops down from the top of the screen.
