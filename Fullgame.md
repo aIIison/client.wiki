@@ -92,23 +92,41 @@ One. See [Mods and modpacks](Mods-and-modpacks).
 
 ### Importing your LiveSplit splits
 
-Coming from LiveSplit? Bring your fullgame and chapter history along: in *Settings > General >
-Import*, the **Import LiveSplit splits** row's **Import…** button opens your system's file
-dialog (the main menu offers it once on the first start too, see [Moving from SAR](Moving-from-SAR)). Pick your `.lss` splits file and a review shows how it fits:
+Coming from LiveSplit? Bring your fullgame, chapter and course history along: in *Settings >
+General > Import*, the **Import LiveSplit splits** row's **Import…** button opens the review (the
+main menu offers it once on the first start too, see [Moving from SAR](Moving-from-SAR)). Bring
+your files in one of two ways:
+
+- **Choose files…** opens your system's file dialog; pick one or more `.lss` splits files.
+- **Find LiveSplit's files** reads the list of splits LiveSplit opened lately and brings in its
+  Portal 2 ones. The first time, show it LiveSplit's `settings.cfg` in LiveSplit's folder; the
+  client remembers the folder. LiveSplit's files are only read, never changed.
+
+Each file gets its own page, with a tab per file when there are several:
 
 ![The LiveSplit import's review](images/guide-livesplit-import.png)
 
-- The **category** is guessed from the file's category name and its segments; change it if it's
-  wrong. **Splits per chapter** switches between one split per map and one per chapter.
+- The **category** is guessed from the file's category name, its speedrun.com variables and its
+  segments, chapter and course categories included (a file that says Betsrighter or Fly goes to
+  that chapter setup); change it if it's wrong. **Splits per chapter** switches between one
+  split per map and one per chapter. **Leave this file out** takes a file off the review.
 - Each segment shows its PB split and best segment, and the split it lands on. Segments are
   matched by name (map and chapter names, common short names); LiveSplit's subsplit marks are left out and each section's name shows above its first segment, and a skipped segment's time counts in the next split and by order when
   the counts are the same. Change any segment's split, or set it to **Skip**.
+- **History** says what the file's attempts bring: how many, how many were reset and finished,
+  in how many sessions and over which dates. Attempts LiveSplit only counted, without a date,
+  add to the attempt count only. LiveSplit's other comparisons (such as Best Split Times) are
+  named as not imported: the client compares with your PB and golds.
 - When your splits start at a different time than the client's start (for example a Vault save
   start against a new game), a warning says so. Times are imported as they are.
-- **Import** brings in your PB and its splits, your best segments, your finished runs as PB
-  history and your attempt count. Game Time is used when the file has it, Real Time otherwise.
+- **Import** (**Import all** with several files) brings in each file's PB and its splits, your
+  best segments, your finished runs as PB history and every attempt with where it was reset, so
+  the stats card's reset map, median and attempt counts include them. A long history is built
+  in the background with a progress bar. Game Time is used when the file has it, Real Time
+  otherwise.
 
 Your own times are never replaced by slower ones: the faster PB and the faster best segment of
-each split count. Importing the same category again replaces the earlier import. The row's
-**Undo** button removes every LiveSplit import and leaves your own runs as they were. Individual
+each split count. An attempt you also played with the client running is counted once. Importing
+the same category again replaces the earlier import. The row's **Undo** button removes every
+LiveSplit import, its attempts included, and leaves your own runs as they were. Individual
 level categories aren't imported.

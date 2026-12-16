@@ -1,6 +1,6 @@
 Coming from SourceAutoRecord (SAR) and LiveSplit? The client can bring your setup and your times
 over, so you don't start from nothing: your binds, settings and split triggers from SAR or
-srconfigs, and your fullgame PBs and golds from a LiveSplit splits file. Both imports show every
+srconfigs, and your fullgame PBs, golds and every attempt from your LiveSplit splits files. Both imports show every
 change before anything happens, and both can be undone.
 
 ## Where to find the imports
@@ -19,7 +19,7 @@ row says when it was imported, in your local time.
 | Row | What it does |
 |---|---|
 | **Import SAR setup** | **Import…** opens the review of your SAR setup; **Undo** puts everything the import changed back |
-| **Import LiveSplit splits** | **Import…** picks a LiveSplit `.lss` file and shows how it matches; **Undo** takes every LiveSplit import out again |
+| **Import LiveSplit splits** | **Import…** opens the review, where you choose `.lss` files or find the ones LiveSplit opened lately; **Undo** takes every LiveSplit import out again |
 
 ![The Import section under Settings > General](images/settings-import.png)
 
@@ -102,10 +102,13 @@ trigger sets back as they were before the import, and takes its load rules out.
 
 ## LiveSplit splits
 
-Pick your `.lss` file and the review shows which category it is and how each segment lands on
-the client's splits; change the category or any segment if the guess is wrong. **Import** brings
-in your PB and its splits, your best segments, your finished runs as PB history and your attempt
-count. [Fullgame](Fullgame#importing-your-livesplit-splits) has the details.
+Choose one or more `.lss` files, or press **Find LiveSplit's files** to bring in the Portal 2
+splits LiveSplit opened lately (show it LiveSplit's `settings.cfg` once). Each file gets a page
+that shows which category it is and how each segment lands on the client's splits; change the
+category or any segment if the guess is wrong. **Import** brings in your PB and its splits, your
+best segments, your finished runs as PB history and every attempt with where it was reset, in
+sessions, so your reset statistics start with your whole history.
+[Fullgame](Fullgame#importing-your-livesplit-splits) has the details.
 
 - Your own times are never replaced by slower ones: the faster PB and the faster best segment
   count.
