@@ -108,8 +108,12 @@ then each mod's under its name, with how many of them are on. Type in the search
 element by its name or its mod's; scroll the list with the mouse wheel. The switch beside an
 element shows or hides it in the layout you are editing: one you turn on appears where it was
 last placed (its default place the first time) and is selected, ready to drag. With **Edit all
-layouts** on, each switch applies to all three layouts instead, and the picker says so. **Escape**
-closes the picker.
+layouts** on, each switch applies to all three layouts instead, and the picker says so.
+
+The rest of the editor keeps working while the picker is open: click an element to select it, drag
+it, resize it and change its options in its panel beside the picker, or nudge it with the arrow
+keys. While you type in the search box the keys go to the search. **Close** in the picker's corner,
+or **Escape**, closes the picker before anything else (a search with text in it is emptied first).
 
 ### Sharing a layout
 
