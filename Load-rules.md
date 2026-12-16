@@ -1,5 +1,5 @@
 Have a setting change on its own when certain maps or kinds of game load, and go back when you
-leave them. An example is a lower FPS cap on one chamber, or the centre dot only in coop. Open
+leave them. An example is a lower FPS cap on one chamber, or the dot crosshair only in coop. Open
 **Settings**, then **Load rules** in the list on the left.
 
 ![The Load rules page](images/load-rules-list.png)
@@ -21,10 +21,10 @@ Each rule shows what it sets ("FPS cap: 30") and where ("On Tube Ride and Long F
 | Row | What it does |
 |---|---|
 | **Setting** | What the rule sets. **Change** picks another |
-| **Value** | The value it sets, in the setting's own range |
+| **Value** | The value it sets, shown as its Settings row shows it: a switch, a number in the row's range, or a list to pick from |
 | **Maps** | The maps it acts on. **Choose maps** opens the official map list; search it by name or chapter ("chapter 5") and tick maps. **Any map** clears the list, so it acts on every map |
 | **Only in** | Single player or coop, blue or orange, challenge mode, fullgame or Practice mode. The same choices as a setting's **Only in** ([Settings](Settings#a-rows-menu-where-it-acts-and-its-keys)) |
-| **Fullgame category** | Act only in fullgame runs of one category, or in any |
+| **Fullgame category** | A list: **Any category**, or only fullgame runs of one category |
 
 ## How they work
 
