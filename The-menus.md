@@ -126,6 +126,11 @@ Shift Tab goes back. After a command and a space it offers what the game itself 
 command, such as map names after `map` or demos after `playdemo`. The game's developer messages
 are on.
 
-*Settings > General > Console > Console height* sets how far down the screen it reaches;
+To make it taller or shorter, drag its bottom edge (the bar in the middle of that edge lights up
+under the mouse). It keeps room for the input line and a few lines of output, and always leaves a
+strip of the game below it. The height is kept for the next start, and a double click on the edge
+puts the default back. *Settings > General > Console > Console height* sets the same height;
 **Lines at the top left** and **Seconds at the top left** set how many recent lines show at the
 top left of the screen during play, and for how long (see [Settings](Settings#console)).
+
+![The console with the mouse on its bottom edge](images/console-edge.png)

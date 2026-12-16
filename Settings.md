@@ -584,7 +584,7 @@ navigation, or its **Settings** button, to open them
 | Row | What it does |
 |---|---|
 | **Show client details** | Also shows the client's own status lines and traces in the console: what a feature did, loads, the recorded partner's waits and the like. Off by default, so the console holds only what you need: errors, a feature that turned off and why, and the answers to the commands you run |
-| **Console height** | How far down the screen the client's console reaches, in percent (20 to 90, 40 by default) |
+| **Console height** | How far down the screen the client's console reaches, in percent (5 to 100, 40 by default). It always keeps room for its input line and a few lines of output, and a strip of the game below it. Dragging the console's bottom edge sets it too, and a double click there puts it back |
 | **Lines at the top left** | How many recent console lines show at the top left of the screen (0 to 32, 0 by default, which shows none) |
 | **Seconds at the top left** | How long a console line stays at the top left of the screen (1 to 60 seconds, 8 by default) |
 | **Filter** | The console shows only the lines that contain this text, ignoring case; empty (the default) shows every line. It is the same text as the console's **Filter** box: typing in the box changes it, and it is still there the next time you start the game |
