@@ -40,11 +40,9 @@ The review lists every change before you press **Apply**:
   mode gets that row's **Only in**. Plain game binds stay as they are.
 - **Settings**: SAR settings the client has a row for (Prevent EHM, no weapon sway, and so on).
 - **Trigger sets**: your `sar_speedrun_cc` splits, on the [Triggers page](Settings#triggers-page).
-
-**What is listed but not applied**
-
-- **Needs Load rules**: settings you only use on some maps. The review lists them so you can
-  set them up per map yourself.
+- **Load rules**: settings your `sar_on_load` lines change only on some maps or in some
+  categories become [load rules](Load-rules), which set them at those loads and put them back
+  after.
 
 **What is skipped, and why**
 
@@ -63,7 +61,7 @@ client puts your imported binds back, so you don't need to edit them. A key you 
 afterwards stays as you set it.
 
 **Undo** on the **Import SAR setup** row puts your binds, settings, custom actions and
-trigger sets back as they were before the import.
+trigger sets back as they were before the import, and takes its load rules out.
 
 ## LiveSplit splits
 
