@@ -123,8 +123,13 @@ See [What counts as a legal run](What-counts-as-a-legal-run).
   their own demo, video and **Practice with this partner**, which leaves the chamber and starts it
   in Solo Co-op with that player as your recorded partner.
 - **Review the run.** **Splits** always shows the chamber you finished. Check your split
-  times, golds, possible time save, sum of best, gap to WR and PB history here. After a practice
-  attempt it shows the split times only, without golds, time saves or sum of best.
+  times, golds, possible time save, sum of best and PB history here. **Compare against** next to
+  the tabs picks what each split is measured against: **Personal best**, **Best segments**,
+  **World record** or **Board run**. Each split then shows that comparison's time and your delta to
+  it, in the timer's colours, and the line under the splits gives your gap to it. It starts at the
+  comparison your timer uses; a pick here only changes this screen, not your setting. A split the
+  comparison has no time for shows a dash. After a practice attempt it shows no golds, time saves
+  or sum of best.
 
 The board opens around your PB by default, or at the top if you have no PB. Choose a different
 **Leaderboard starting position** in [Settings > Demos & boards > Leaderboards](Settings#leaderboards).
@@ -132,7 +137,8 @@ The buttons on the finish screen only affect the current visit.
 
 **R** restarts, **N** loads the next chamber, **W** plays your demo and **M** goes to the
 main menu. **Esc** returns to the chamber. Use the arrow keys to move between and within
-lists, **Space** to open the chapter picker, **Page Up** or **Page Down** to change chapters
+lists, **Space** to open the chapter picker (or **Compare against** while the Splits list is
+selected), **Page Up** or **Page Down** to change chapters
 and **Tab** to switch between Leaderboard and Splits. **Enter** restarts when the screen
 opens, loads a selected chamber or plays the selected leaderboard demo.
 
