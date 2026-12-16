@@ -538,7 +538,6 @@ and why. Each row's description in the game says what it does in plain words.
 | Row | What it does |
 |---|---|
 | **Faster loads** | Skips the loading screen's fade-in and minimum time, and lifts the frame cap while a level loads, so map changes and restarts are quicker. Your cap comes back after |
-| **Loading screen repaint rate** | How many times a second the loading screen redraws during a load (0 to 1000, 0 by default, which is the game's own rate) |
 
 ![The Input, Loading and Fixes sections](images/settings-performance-fixes.png)
 

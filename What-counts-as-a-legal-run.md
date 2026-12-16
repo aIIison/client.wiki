@@ -203,7 +203,7 @@ Every row on *Settings > Performance* is allowed too, on or off:
 - **Rendering**: **Faster rendering**, **Shadow depth refresh rate**, **Partner view rate** and
   **Newer DXVK**.
 - **Input**: **Mouse on its own thread** (on by default) and **Fewer controller probes**.
-- **Loading**: **Faster loads** and **Loading screen repaint rate**.
+- **Loading**: **Faster loads**.
 - **Fixes**: the three rows above.
 
 **NVIDIA Reflex** and **AMD Anti-Lag 2** (*Settings > Video > Display*) are allowed at any value.
