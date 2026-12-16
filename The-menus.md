@@ -102,7 +102,12 @@ partner stays with you.
 ## Loading screen
 
 Every load is covered by the client's own loading screen: the map's name, its chapter and a
-progress bar, with the run badge. It replaces the game's loading screen.
+progress bar, with the run badge. It replaces the game's loading screen. Each load is one
+continuous screen: it fades in over the last picture of the game when the load starts, stays
+through the whole load, and fades out into the first frame you can play, with no black frames
+in between. Its bar fills once per load; a load that starts while it is still up carries on the
+same bar. In a fullgame run it also shows the run time, which stands still while loads are
+removed.
 
 The game starts the same way: from its first frame until the main menu is ready, the window shows
 the P2SR mark and one progress bar that follows the game's real start-up steps. The game's own
