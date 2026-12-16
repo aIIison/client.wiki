@@ -380,8 +380,9 @@ A bound key still works.
 The panel only shows what applies where you are. **Run** is always there; the practice sections show
 in Practice mode, **Recorded partner** in a coop chamber, **Coop** in coop, and **Guest bookmarks**
 while you host online coop. **In Run mode the practice sections are hidden**, and one line at the top
-says the practice tools are in Practice mode, with a **Switch to Practice** button. Sections fade in
-and out as you switch.
+says the practice tools are in Practice mode, with a **Switch to Practice** button. That button
+switches at once, never asks, and keeps the panel open: **Run** stays where it is and the practice
+sections fade in under it. Sections fade in and out as you switch.
 
 **Most rows here last until the game restarts.** A section whose tools start at their default every
 time you start the game says so under its heading. The rows that are also in Settings (Compare
@@ -572,6 +573,7 @@ navigation, or its **Settings** button, to open them
 | Row | What it does |
 |---|---|
 | **Interface scale** | How big the menus and screens are. **Auto** sizes them to your screen: normal size at 1080p, a little bigger on larger screens, a little smaller below 1080p. Pick 80% to 150% to set the size yourself. Your HUD keeps its own sizes (HUD layout) |
+| **Confirm mode switches** | While a run is going, the pause menu's switch to Practice asks first (on by default). Off switches at once. Restart, Exit to menu and Quit to desktop always ask during a run, since they end it |
 
 ### Menu
 | Row | What it does |
