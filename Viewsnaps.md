@@ -4,7 +4,8 @@
 A viewsnap turns one small mouse movement into an exact view change, for the precise portal shots
 in about fifteen maps. From a view you can reach the same way every time (looking straight up or
 down, or along a known direction), one count up and one count right lands the view exactly on the
-shot. The client has srconfigs' routes built in, so you don't need SAR or its `viewsnap.cfg`.
+shot. The client comes with the community's routes, converted from srconfigs (thanks to its
+authors), so you don't need SAR or srconfigs: they work on every map that has one.
 
 The client never moves your view. It only changes your mouse settings for the snap; your own mouse
 does the turning.
@@ -38,6 +39,14 @@ With **Arm the first snap at a load** on, a map's first snap is armed as the map
 mode and in challenge mode. A fullgame run never arms on its own (the rules allow automatic changes
 of your mouse settings only there): press **Arm next snap**, which works in every run.
 
+## Mini-snaps
+
+Some snaps are **mini-snaps** (Repulsion Intro's seamshot, Secret Panel's Pancake and Waffle, Funnel
+Maze). A mini-snap doesn't jump: it turns your view in small steps (at most sensitivity 20) while
+your mouse moves at your own speed, so you can keep moving and bunnyhopping. The hint says roughly
+where to aim, for example "Mini-snap · about 20° up 95° right · keep moving": turn there by eye and
+the view lands exactly on the angle for the next snap.
+
 ## Auto count divider
 
 With **Auto count divider** on, each snap picks its own divider, separately for left-right and
@@ -59,12 +68,17 @@ chamber in Practice, or the **Route editor** key on [Controls](Controls) (the **
 section). It works in Run mode as well as Practice mode. **Hide** or Escape closes it; **Move
 left** and **Collapse** keep it out of the way.
 
-The panel lists the routes for the map you're on first, then every other route. srconfigs' routes
+The panel lists the routes for the map you're on first, then every other route. The built-in routes
 can't change: **Copy to edit** makes your own copy, which arms in their place. **New route** starts
 an empty route for the map you're on. Open one of your routes with its edit button to rename it and
-change its snaps: where each starts and lands (pitch and yaw), its kind (full, pitch only or yaw
-only), its own count divider (empty uses the **Count divider** row's) and the hint the HUD shows.
-Your routes arm before srconfigs' on the same map.
+change its snaps: where each starts and lands (pitch and yaw), its kind (full, pitch only, yaw
+only or mini-snap), its own count divider (empty uses the **Count divider** row's) and the hint the HUD shows.
+Your routes arm before the built-in ones on the same map.
+
+Your routes are saved as you edit them, one file per map in the **viewsnaps/user** folder of your
+P2SR Client data folder (for example `sp_a3_crazy_box.viewsnaps.json`), the same way your own split
+triggers are kept. To share a route, send that file; whoever gets it drops it into their own
+**viewsnaps/user** folder. Routes you made in an earlier version move there on their own.
 
 ![The route editor with your own route open](images/viewsnaps-editor.png)
 
