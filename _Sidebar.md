@@ -7,6 +7,7 @@
 - [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost)
 - [The HUD and the HUD editor](The-HUD-and-the-HUD-editor)
 - [Practice mode](Practice-mode)
+- [Viewsnaps](Viewsnaps)
 - [Controls](Controls)
 - [Settings](Settings)
 - [Custom actions](Custom-actions)

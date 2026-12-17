@@ -86,6 +86,10 @@ The review lists every change before you press **Apply**:
   player's full game, and `amc`, `ac` and `solocoop` are coop's full game. A rule for another
   game option, or one that runs game commands, is skipped with the reason.
 
+**Viewsnaps.** srconfigs' viewsnap routes are built into the client: turn on
+[Viewsnaps](Viewsnaps) and bind **Arm next snap**, **Previous snap** and **Reset mouse**. Your
+`viewsnap` binds and `sar_dpi_scale` are not imported yet.
+
 **What is skipped, and why**
 
 Each skipped line says why. The common reasons:
