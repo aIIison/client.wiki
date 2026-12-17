@@ -32,19 +32,19 @@ The times of a chapter show together once the boards have answered, and stay as 
 look at them. Until then a dash stands in for each time and the panel says "Loading the board…". A
 newer answer shows the next time you open the chapter.
 
-**The panel on the right** shows the selected chamber. Its four tabs are:
+**The panel on the right** shows the selected chamber. Its two tabs are:
 
-- **Your runs**: your personal best, the world record, your gap to it and your board rank, a chart
-  of your last 16 finished attempts with their median, this session's attempts and the segments
-  you reset in most.
-- **PB history**: your personal bests, newest first, from the boards and from this client.
-- **Stats**: every attempt this client has kept of the chamber. **Attempts**, **Finished** and
-  **Finish rate** count run and practice attempts alike. **Median** is the median of your last
-  64 finished runs (at most) and **Best time** your best finished run, both from Run mode only.
-  **Where attempts end** shows each reset attempt by the split it was heading for, with a bar,
-  the count and its share; the segment you reset in most is highlighted. A chamber without splits
-  has no such list.
-- **Board**: the chamber's leaderboard. On this tab and on **Stats** your PB, the world record,
+- **Your runs**: everything about your own runs on one page, which scrolls when it doesn't fit.
+  At the top are your personal best, the world record, your gap to it and your board rank. Under
+  them come a chart of your last 16 finished attempts with their median, this session's attempts
+  and the segments you reset in most. Then **All attempts**, every attempt this client has kept of
+  the chamber: **Attempts**, **Finished** and **Finish rate** count run and practice attempts
+  alike. **Median** is the median of your last 64 finished runs (at most) and **Best time** your
+  best finished run, both from Run mode only. **Where attempts end** shows each reset attempt by
+  the split it was heading for, with a bar, the count and its share; the segment you reset in most
+  is highlighted. A chamber without splits has no such list. Last comes your PB history: your
+  personal bests, newest first, from the boards and from this client.
+- **Board**: the chamber's leaderboard. On this tab your PB, the world record,
   your gap and your rank sit on one line at the top, so more of the board fits. The list scrolls
   through the whole board and opens on your place; **My PB** and **WR** jump to your run and to the
   top. Each row has **Compare** (make this run
