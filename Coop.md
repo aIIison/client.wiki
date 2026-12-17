@@ -25,13 +25,17 @@ pills), or from **Play** on an online coop category on the [Full game screen](Fu
 - **Invite a friend** lists your online Steam friends ("In Portal 2" or "Online") with an
   **Invite** button each. **Steam overlay** (I) opens Steam's friends list instead, and **Refresh**
   (R) reloads the list. With nobody online it says "No friend online: invite through the Steam
-  overlay".
+  overlay". **Star** a friend you often play with (the star beside **Invite**, or **S**) and they
+  move to the top of the list, and stay starred next time. Starred friends playing Portal 2 come
+  first, then the rest by name; everyone else keeps Steam's order. Press the star again to unstar.
 - **Create lobby** (Enter) makes the lobby. **Start** (Enter) is available once both players are
   ready. A guest sees "Waiting for the host" instead.
 - **Leave lobby** closes it.
 
 Keys: the up and down arrows pick the chamber, left and right the course, **Enter** creates the
-lobby or starts, **Tab** the mode, **I** invites, **Esc** goes back (and leaves the lobby). The
+lobby or starts, **Tab** the mode, **I** invites, **F** moves to the friends list (there the arrows
+pick a friend, **Enter** invites them, **S** stars them and **Esc** goes back to the chambers),
+**Esc** goes back (and leaves the lobby). The
 footer shows only the keys you can use: a guest sees **Esc** alone.
 
 ## Accepting an invite
