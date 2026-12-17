@@ -51,6 +51,25 @@ never changed. With it off, every snap uses the **Count divider**.
 Two maps have several routes. **Crazy Box route** (Easy, Hard, Challenge mode) and **Secret Panel
 route** (Waffle, Pancake, Syrup) pick the one the map arms.
 
+## Your own routes
+
+The **Viewsnaps** page in Settings lists the routes for the map you're on first, then every other
+route. srconfigs' routes can't change: **Copy to edit** makes your own copy, which arms in their
+place. **New route** starts an empty route for the map you're on. Open one of your routes with its
+edit button to rename it and change its snaps: where each starts and lands (pitch and yaw), its
+kind (full, pitch only or yaw only), its own count divider (empty uses the **Count divider** row's)
+and the hint the HUD shows. Your routes arm before srconfigs' on the same map.
+
+![The Viewsnaps page with your own route open](images/viewsnaps-page.png)
+
+### Record snap from this view
+
+In Practice mode you can record a snap instead of typing it. Look where the snap starts (for
+example straight down) and press **Record snap** on the page, or the **Record snap from this view**
+key on [Controls](Controls). Then turn to where the snap should land and press it again: the snap is
+added to the route you have open, else to your route for this map (one is made if you have none),
+with a hint saying which way to move ("1 up 1 left"). In Run mode it does nothing and says so.
+
 ## Runs
 
 Viewsnaps wait for the verifiers' approval. While the row is on, the run badge says a fix isn't
