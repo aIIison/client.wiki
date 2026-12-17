@@ -13,25 +13,30 @@ does the turning.
 ## Using them
 
 1. Turn on **Viewsnaps** in Session settings (pause menu, Run section). The hint, the count divider and the route picks are there too.
-2. Bind **Arm next snap**, **Previous snap** and **Reset mouse** on the [Controls](Controls) page
-   (the **Viewsnaps** section).
+2. Bind **Arm next snap**, **Previous snap** and **Reset mouse**: with Viewsnaps on, their rows
+   sit right under it in Session settings (**Set key**), and they are on the [Controls](Controls)
+   page too (the **Viewsnaps** section).
 3. On a map with a route, press **Arm next snap**. The hint on the HUD says which snap is armed
-   ("Snap 1 of 2") and how to move, for example "1 up 1 right".
+   and how to move, for example "Snap 1 of 2 · 1 up 1 right".
 4. Look where the hint says (for example all the way up), then move the mouse slowly in that
-   direction until the view jumps onto the shot. The mouse has to travel the **Count divider**'s
-   counts before the game sees one, so you have time to stop.
-5. Press **Arm next snap** for the next snap of the route. After the last one it puts your mouse
-   back. **Reset mouse** puts it back at any time.
+   direction until the view jumps onto the shot. A thin bar for each direction fills as your mouse
+   gets there, so you can see how far is left; the mouse has to travel the snap's count divider
+   before the game sees one count, so you have time to stop.
+5. When the snap lands, the hint says so for a moment and the next snap of the route is armed on
+   its own. After the last one your mouse comes back. **Arm next snap** skips ahead, and **Reset
+   mouse** puts your mouse back at any time.
 
 ![The viewsnap hint on the HUD](images/viewsnap-hint.png)
+
+![Session settings with Viewsnaps on: the keys' rows under it](images/session-settings-viewsnaps.png)
 
 While a snap is armed the client keeps your sensitivity, mouse yaw and mouse acceleration, and puts
 them back when you press **Reset mouse**, turn Viewsnaps off or quit. If the game closes while a
 snap is armed, they come back at the next start.
 
-Viewsnaps need **Raw input** on (Controls, Mouse); with it off, **Arm next snap** says so and does
-nothing. Mouse smoothing and zoom make a snap land a little off: arming warns you about them but
-changes nothing.
+Viewsnaps need **Raw input** (Controls, Mouse): turning Viewsnaps on with it off turns it on and
+says so. Mouse smoothing and zoom make a snap land a little off: the hint names them in a short
+line while a snap is armed, but nothing changes them.
 
 ## At a load
 
@@ -49,11 +54,11 @@ the view lands exactly on the angle for the next snap.
 
 ## Auto count divider
 
-With **Auto count divider** on, each snap picks its own divider, separately for left-right and
+With **Auto count divider** on (the default), each snap picks its own divider, separately for left-right and
 up-down, so the snap lands after the same hand movement you would make to turn that far with your
 own sensitivity. A 90 degree turn takes as much mouse travel as it always does; a direction the
 snap doesn't turn moves as usual. Aiming between snaps is never divided and your sensitivity is
-never changed. With it off, every snap uses the **Count divider**.
+never changed. With it off, every snap uses the **Count divider** row, which shows only then.
 
 ## Routes with a choice
 
