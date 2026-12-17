@@ -53,8 +53,8 @@ route** (Waffle, Pancake, Syrup) pick the one the map arms.
 
 ## Your own routes
 
-The route editor is a panel over the game, like the trigger editor's. Open it with **Edit routes**
-on the **Viewsnaps** heading in Session settings, **Edit viewsnaps** next to **Edit triggers** on a
+The route editor is a panel over the game, like the trigger editor's. Open it with **Edit viewsnaps**
+on the **Run** heading of Session settings, by the viewsnap rows, next to **Edit triggers** on a
 chamber in Practice, or the **Route editor** key on [Controls](Controls) (the **Viewsnaps**
 section). It works in Run mode as well as Practice mode. **Hide** or Escape closes it; **Move
 left** and **Collapse** keep it out of the way.
