@@ -57,8 +57,10 @@ never changed. With it off, every snap uses the **Count divider**.
 
 ## Routes with a choice
 
-Two maps have several routes. **Crazy Box route** (Easy, Hard, Challenge mode) and **Secret Panel
-route** (Waffle, Pancake, Syrup) pick the one the map arms.
+Some maps have several routes: Crazy Box (Easy, Hard, Challenge mode), Secret Panel (Waffle, Pancake,
+Syrup) and any map with a route of your own. On such a map the route editor shows them as a choice
+under **This map**; the one you pick arms there from then on, and the client remembers it for each
+map.
 
 ## Your own routes
 
@@ -73,7 +75,11 @@ can't change: **Copy to edit** makes your own copy, which arms in their place. *
 an empty route for the map you're on. Open one of your routes with its edit button to rename it and
 change its snaps: where each starts and lands (pitch and yaw), its kind (full, pitch only, yaw
 only or mini-snap), its own count divider (empty uses the **Count divider** row's) and the hint the HUD shows.
-Your routes arm before the built-in ones on the same map.
+Your routes arm before the built-in ones on the same map, unless you pick another in the choice.
+
+Each snap has **Try snap**: it arms that snap at once and hides the panel, so you can test it
+without starting the route again. On a map with no route, the panel only offers **New route** and
+**Record snap from this view**.
 
 Your routes are saved as you edit them, one file per map in the **viewsnaps/user** folder of your
 P2SR Client data folder (for example `sp_a3_crazy_box.viewsnaps.json`), the same way your own split
@@ -89,7 +95,8 @@ You can record a snap instead of typing it, in Run mode or Practice mode. Look w
 [Controls](Controls), or **Record snap from this view** in the route editor. Then turn to where the
 snap should land and press it again: the snap is added to the route you have open, else to your
 route for this map (one is made if you have none), with a hint saying which way to move ("1 up 1
-left"). Recording only reads your view; it changes nothing in the game.
+left"). The toast names the route, and the new snap is marked in the route editor. Recording only
+reads your view; it changes nothing in the game.
 
 ## Runs
 
