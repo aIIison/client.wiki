@@ -40,10 +40,11 @@ of your mouse settings only there): press **Arm next snap**, which works in ever
 
 ## Auto count divider
 
-With **Auto count divider** on, the count divider stays on all the time and your sensitivity is
-raised by the same factor, so aiming turns as far per hand movement as before on average. Snaps
-then never change the divider. It applies when you turn the row on or change your sensitivity on
-the Controls page, never at a map load. Turning it off puts your own sensitivity back.
+With **Auto count divider** on, each snap picks its own divider, separately for left-right and
+up-down, so the snap lands after the same hand movement you would make to turn that far with your
+own sensitivity. A 90 degree turn takes as much mouse travel as it always does; a direction the
+snap doesn't turn moves as usual. Aiming between snaps is never divided and your sensitivity is
+never changed. With it off, every snap uses the **Count divider**.
 
 ## Routes with a choice
 

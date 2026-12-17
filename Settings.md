@@ -405,7 +405,7 @@ The map's viewsnaps, armed with the keys in Controls; see [Viewsnaps](Viewsnaps)
 | **Viewsnaps** | Arms a map's viewsnaps with the **Arm next snap** key (off by default). Waits for the verifiers' approval |
 | **Arm the first snap at a load** | Arms a map's first snap as it loads, in Practice mode and challenge mode (on by default). A fullgame run never arms on its own |
 | **Count divider** | How far the mouse moves, in its own counts, before the game sees one while a snap is armed (1 to 10000, 500 by default) |
-| **Auto count divider** | Keeps the divider on all the time and raises your sensitivity to match (off by default). Off puts your sensitivity back |
+| **Auto count divider** | Picks the divider for each snap, so it lands after the same mouse movement your own sensitivity needs to turn that far (off by default). Aiming between snaps is never divided. Off uses the Count divider |
 | **Show the snap hint** | The armed snap and which way to move, on the HUD (on by default) |
 | **Crazy Box route**, **Secret Panel route** | Which of the map's routes is armed |
 
