@@ -584,14 +584,17 @@ and why. Each row's description in the game says what it does in plain words.
 ![The Input, Loading and Fixes sections](images/settings-performance-fixes.png)
 
 ### Fixes
-Every row here is allowed in runs. **Don't sleep when unfocused** is off by default, the other
-rows on.
+Every row here is allowed in runs except the two angle decay rows, which verifiers haven't approved
+yet: with either on, the run check before a run lists it. **Don't sleep when unfocused** and the
+angle decay rows are off by default, the other rows on.
 
 | Row | What it does |
 |---|---|
 | **Don't sleep when unfocused** | When the game window isn't the one you're using, the game normally pauses a little every frame to save power, which slows it down. With this on it keeps running at full speed in the background, which costs power. Windows only for now |
 | **Keep partners when Steam logon fails** | A coop partner stays connected when the host's connection to Steam fails or Steam answers too late, instead of being dropped with "No Steam logon". A partner Steam says isn't logged on is still dropped, as in the game |
 | **Real frame time above 1000 fps** | Above 1000 fps the stock game counts every frame as at least a millisecond, so game time and physics run ahead of real time. With this on each frame counts as the time that really passed; below 1000 fps nothing changes |
+| **No minor angle decay** | The game rebuilds your view every frame, and the rebuild loses a tiny bit each time, so a view you hold still slowly drifts. This computes the pitch part of the rebuild more precisely, as SourceAutoRecord's minor angle decay patch does. Windows only for now |
+| **No small angle decay** | While the mouse doesn't move on an axis, that axis keeps its angle exactly, as SourceAutoRecord's small angle decay patch does: the yaw always, the pitch when you're upright or looking less than 45 degrees up or down (on Windows only past 15 degrees). Windows only for now |
 
 One more server fix from SourceAutoRecord is always on, allowed in runs, and has no row: when you
 host coop (you play blue, Atlas), dynamic props, their bone followers and portal bumpers are sent
