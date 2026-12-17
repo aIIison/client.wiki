@@ -11,7 +11,7 @@ does the turning.
 
 ## Using them
 
-1. Turn on **Viewsnaps** in [Settings](Settings#viewsnaps) (Practice, Viewsnaps).
+1. Turn on **Viewsnaps** in Session settings (pause menu, Run section). The hint, the count divider and the route picks are there too.
 2. Bind **Arm next snap**, **Previous snap** and **Reset mouse** on the [Controls](Controls) page
    (the **Viewsnaps** section).
 3. On a map with a route, press **Arm next snap**. The hint on the HUD says which snap is armed
@@ -72,6 +72,6 @@ with a hint saying which way to move ("1 up 1 left"). In Run mode it does nothin
 
 ## Runs
 
-Viewsnaps wait for the verifiers' approval. While the row is on, the run badge says a fix isn't
-verified yet; times still count. See [What counts as a legal run](What-counts-as-a-legal-run).
+Viewsnaps are allowed in runs. Arming automatically at a map load only happens in challenge mode
+when you play in Run mode. See [What counts as a legal run](What-counts-as-a-legal-run).
 Viewsnaps work on Windows for now.

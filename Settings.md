@@ -397,20 +397,6 @@ bookmark slots, guest bookmarks, EHM, the trigger view) are on the
 [Session settings panel](Settings#session-settings-panel), where each tool has a row or button that
 does what its key does. See [Practice mode](Practice-mode).
 
-### Viewsnaps
-The map's viewsnaps, armed with the keys in Controls; see [Viewsnaps](Viewsnaps).
-
-| Row | What it does |
-|---|---|
-| **Viewsnaps** | Arms a map's viewsnaps with the **Arm next snap** key (off by default). Waits for the verifiers' approval |
-| **Arm the first snap at a load** | Arms a map's first snap as it loads, in Practice mode and challenge mode (on by default). A fullgame run never arms on its own |
-| **Count divider** | How far the mouse moves, in its own counts, before the game sees one while a snap is armed (1 to 10000, 500 by default) |
-| **Auto count divider** | Picks the divider for each snap, so it lands after the same mouse movement your own sensitivity needs to turn that far (off by default). Aiming between snaps is never divided. Off uses the Count divider |
-| **Show the snap hint** | The armed snap and which way to move, on the HUD (on by default) |
-| **Crazy Box route**, **Secret Panel route** | Which of the map's routes is armed |
-
-![Settings, Practice, Viewsnaps](images/settings-viewsnaps.png)
-
 ### Session settings panel
 What you change while playing is not in Settings. Open **Session settings** in the pause menu (Esc
 in a level). The rows work as they do everywhere else: Enter switches a row, the arrows change a
@@ -435,6 +421,13 @@ partner's options, Guest bookmarks) are saved and keep their value.
 The tools that act when you use them have rows too, so you can use them with no key bound. A tool's
 row shows what the tool is doing now and does exactly what its key does: press the key and the row
 follows.
+
+The Run section also has the viewsnap rows, saved like the others (see [Viewsnaps](Viewsnaps)):
+**Viewsnaps** (arms a map's viewsnaps with the **Arm next snap** key, off by default),
+**Arm the first snap at a load** (in Practice mode and challenge mode, on by default; a fullgame run
+never arms on its own), **Count divider** (1 to 10000, 500 by default), **Auto count divider** (off by
+default), **Show the snap hint** (on by default) and the **Crazy Box route** and **Secret Panel
+route** picks.
 
 ![Session settings in Practice mode: the Run and Practice tools sections, and Save and Load beside the slots](images/session-settings-tools.png)
 
@@ -584,9 +577,8 @@ and why. Each row's description in the game says what it does in plain words.
 ![The Input, Loading and Fixes sections](images/settings-performance-fixes.png)
 
 ### Fixes
-Every row here is allowed in runs except the two angle decay rows, which verifiers haven't approved
-yet: with either on, the run check before a run lists it. **Don't sleep when unfocused** and the
-angle decay rows are off by default, the other rows on.
+Every row here is allowed in runs. **Don't sleep when unfocused** and the angle decay rows are off
+by default, the other rows on.
 
 | Row | What it does |
 |---|---|
