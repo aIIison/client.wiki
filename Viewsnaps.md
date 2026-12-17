@@ -53,22 +53,29 @@ route** (Waffle, Pancake, Syrup) pick the one the map arms.
 
 ## Your own routes
 
-The **Viewsnaps** page in Settings lists the routes for the map you're on first, then every other
-route. srconfigs' routes can't change: **Copy to edit** makes your own copy, which arms in their
-place. **New route** starts an empty route for the map you're on. Open one of your routes with its
-edit button to rename it and change its snaps: where each starts and lands (pitch and yaw), its
-kind (full, pitch only or yaw only), its own count divider (empty uses the **Count divider** row's)
-and the hint the HUD shows. Your routes arm before srconfigs' on the same map.
+The route editor is a panel over the game, like the trigger editor's. Open it with **Edit routes**
+on the **Viewsnaps** heading in Session settings, **Edit viewsnaps** next to **Edit triggers** on a
+chamber in Practice, or the **Route editor** key on [Controls](Controls) (the **Viewsnaps**
+section). It works in Run mode as well as Practice mode. **Hide** or Escape closes it; **Move
+left** and **Collapse** keep it out of the way.
 
-![The Viewsnaps page with your own route open](images/viewsnaps-page.png)
+The panel lists the routes for the map you're on first, then every other route. srconfigs' routes
+can't change: **Copy to edit** makes your own copy, which arms in their place. **New route** starts
+an empty route for the map you're on. Open one of your routes with its edit button to rename it and
+change its snaps: where each starts and lands (pitch and yaw), its kind (full, pitch only or yaw
+only), its own count divider (empty uses the **Count divider** row's) and the hint the HUD shows.
+Your routes arm before srconfigs' on the same map.
+
+![The route editor with your own route open](images/viewsnaps-editor.png)
 
 ### Record snap from this view
 
-In Practice mode you can record a snap instead of typing it. Look where the snap starts (for
-example straight down) and press **Record snap** on the page, or the **Record snap from this view**
-key on [Controls](Controls). Then turn to where the snap should land and press it again: the snap is
-added to the route you have open, else to your route for this map (one is made if you have none),
-with a hint saying which way to move ("1 up 1 left"). In Run mode it does nothing and says so.
+You can record a snap instead of typing it, in Run mode or Practice mode. Look where the snap starts
+(for example straight down) and press the **Record snap from this view** key on
+[Controls](Controls), or **Record snap from this view** in the route editor. Then turn to where the
+snap should land and press it again: the snap is added to the route you have open, else to your
+route for this map (one is made if you have none), with a hint saying which way to move ("1 up 1
+left"). Recording only reads your view; it changes nothing in the game.
 
 ## Runs
 
