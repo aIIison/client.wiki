@@ -32,7 +32,8 @@ The times of a chapter show together once the boards have answered, and stay as 
 look at them. Until then a dash stands in for each time and the panel says "Loading the board…". A
 newer answer shows the next time you open the chapter.
 
-**The panel on the right** shows the selected chamber. Its two tabs are:
+**The panel on the right** shows the selected chamber. Its two tabs are below; it reopens on
+the one you had open, and the browser on the chamber you were last on:
 
 - **Your runs**: everything about your own runs on one page, which scrolls when it doesn't fit.
   At the top are your personal best, the world record, your gap to it and your board rank. Under

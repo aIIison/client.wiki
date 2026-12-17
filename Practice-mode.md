@@ -11,7 +11,7 @@ run](What-counts-as-a-legal-run).
 - open **Practice** on the main menu. It lists every map under the same chapter pills as
   challenge mode (with **Coop** pills for the courses), a table with **#**, **Chamber** and
   **File**, and **Start in practice** (Enter). Its badge says **Practice**, since everything it
-  starts is in Practice mode. It reopens on the chamber you started last. A coop chamber starts
+  starts is in Practice mode. It reopens on the chamber you were last on. A coop chamber starts
   as Solo Co-op (both robots on your screen) unless you're hosting a coop game, where it starts
   with your partner. The **Challenge mode** switch beside the chamber starts it in challenge
   mode, with the challenge mode timer; it stays as you leave it. Off, the chamber starts as in
@@ -24,7 +24,8 @@ run](What-counts-as-a-legal-run).
 ## A recorded partner
 
 A coop chamber on the **Practice** screen also has a **Start** choice: **Alone** or **With
-recorded partner** (**Tab** switches it), and **Start in practice** (Enter) starts the one picked.
+recorded partner** (**Tab** switches it), and **Start in practice** (Enter) starts the one picked. The
+choice stays as you leave it.
 With a recorded partner, the chamber starts as Solo Co-op in challenge mode, whatever the switch
 says, and the other robot replays the partner of a board run: the world record, or the run you
 picked with **Practice with this partner** (below). Its demo downloads from the boards, so you
