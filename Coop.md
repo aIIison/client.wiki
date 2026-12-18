@@ -149,9 +149,13 @@ Once both of you pressed it:
 4. The new host presses **Start**. From then on they really host: their game runs the server, they
    own the session and play Atlas, as if they had started from the main menu and invited you.
 
-The entry only shows when it can work: both players on the client (a version with the host swap),
-an online session from the game's lobby in campaign or challenge mode, and the coop link on. It
-never shows with a stock partner or in splitscreen.
+The swap works when both players are on the client (a version with the host swap), in an online
+session from the coop lobby or **Play with a friend**, in campaign or challenge mode, with **Coop
+link** on (Settings, Challenge mode). While something is missing the entry is greyed with an
+**Unavailable** tag, and pressing it says why: your partner's client is still being checked or is
+too old, your partner isn't in the map yet, Coop link is off, or the session didn't come from the
+lobby. It doesn't show at all with a partner on the stock game or in splitscreen, where a swap
+can't happen.
 
 If something goes wrong halfway, nobody is left without a host. A press taken back, one that
 lapses, or the connection dropping before anyone left just calls the swap off. If the new session can't be
