@@ -38,6 +38,17 @@ pick a friend, **Enter** invites them, **S** stars them and **Esc** goes back to
 **Esc** goes back (and leaves the lobby). The
 footer shows only the keys you can use: a guest sees **Esc** alone.
 
+## When your partner leaves
+
+If your partner leaves the game, or the connection to them is lost, you come back to the coop
+lobby instead of the main menu. The lobby fades in, and a notice says who left. As the host you
+still host the same chamber (or campaign run), so you can invite someone straight away. As a
+guest who lost the host, you see the lobby without a session, ready to create one or accept an
+invite.
+
+You still go to the main menu when you leave yourself, when the host quits, and during a host
+swap.
+
 ## Accepting an invite
 
 You don't need the Steam overlay or the coop lobby to take a friend's invite. When one comes in, a
