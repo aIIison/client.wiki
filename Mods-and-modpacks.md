@@ -96,11 +96,14 @@ shows the `modpacks` folder in your file manager, and the page names it if you h
 - **Reload** reads the folders again and reloads what changed in the running game: the materials
   and textures that changed, and every model when a model changed. Sounds change when the game
   loads them again.
-- **Collision changes only in practice.** A modpack that contains a collision file (`.phy`),
-  anywhere in it, loose or inside a VPK, loads in Practice mode but not in Run mode, unless the
-  moderators approved it. Its row then says "Not loaded in Run mode" and names the file it
-  found. Take the `.phy` out of the modpack (or out of its VPK) and Reload to use it in runs. A
-  modpack that gains one while it is on comes out of Run mode at the next reload.
+- **Only allowed textures in runs.** A modpack the moderators haven't approved loads in Run mode
+  only if every file it holds, loose or inside a VPK, is a texture on the speedrun rules'
+  [allowed texture list](https://rules.portal2.sr/textures/): a `.vtf` at exactly the path the
+  list gives. Any other file (a `.vmt`, a model, a sound, a collision file `.phy`, a texture not
+  on the list) keeps the whole modpack out of Run mode. Its row then says "Not loaded in Run
+  mode" and names the first such file. Take those files out and Reload to use it in runs. A
+  modpack that gains one while it is on comes out of Run mode at the next reload. A readme next
+  to the modpack's folders doesn't count.
 - **The level restarts by itself.** When a change applies while you are in a map (Reload, a change
   **Apply changes on their own** finds, or switching a modpack on or off), the level loads again
   once, so what the game reads only when a map loads shows too. A challenge mode chamber restarts
@@ -120,14 +123,12 @@ shows the `modpacks` folder in your file manager, and the page names it if you h
 - A modpack that has a problem shows its error under its name. The page's notice says why modpacks
   are off, or what the last change did.
 
-Any modpack loads in Practice mode, and in Run mode too. The speedrun moderators approve
-modpacks by their exact files: change, add or remove a file and it is no longer the approved
-one. None is approved yet. A modpack that isn't approved marks the run *pending approval*: the
-run badge reads "Run · modpack not approved", the pre-run check names it, and your times still
-count. The one exception is a modpack that changes collision (`.phy`): it stays out of Run mode
-until it is approved, and its row says "Not loaded in Run mode" with the reason. Switching to Run
-mode takes it out and loads the level again; its sounds come out when you leave the map. Back in
-Practice it loads again. See [What counts as a legal run](What-counts-as-a-legal-run#modpacks-pending-approval-in-run-mode).
+Any modpack loads in Practice mode. In Run mode a modpack loads only if the speedrun moderators
+approved it or it holds nothing but allowed textures (above). The moderators approve modpacks by
+their exact files: change, add or remove a file and it is no longer the approved one. None is
+approved yet. Switching to Run mode takes every other modpack out and loads the level again; its
+sounds come out when you leave the map, and until then the run badge reads "Run · not legal" and
+no attempt counts. Back in Practice it loads again. See [What counts as a legal run](What-counts-as-a-legal-run#modpacks-in-run-mode).
 
 ## Safe mode
 
