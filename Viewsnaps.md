@@ -12,11 +12,11 @@ does the turning.
 
 ## Using them
 
-1. Turn on **Viewsnaps** in Session settings (pause menu, Run section) or on the Settings page **Viewsnaps**: the same rows are in both places. The hint and the count divider are there too.
+1. Turn on **Viewsnaps** in Session settings (pause menu, Run section) or on the Settings page **Viewsnaps**: the same rows are in both places. The count divider is there too, and **Show the snap hint**, which is off until you turn it on.
 2. Bind **Arm next snap**, **Previous snap** and **Reset mouse** on the [Controls](Controls) page
    (the **Viewsnaps** section).
-3. On a map with a route, press **Arm next snap**. The hint on the HUD says which snap is armed
-   and how to move, for example "Snap 1 of 2 · 1 up 1 right".
+3. On a map with a route, press **Arm next snap**. With **Show the snap hint** on, the hint on the
+   HUD says which snap is armed and how to move, for example "Snap 1 of 2 · 1 up 1 right".
 4. Look where the hint says (for example all the way up), then move the mouse slowly in that
    direction until the view jumps onto the shot. The mouse has to travel the snap's count divider
    before the game sees one count, so you have time to stop. The client doesn't watch your mouse:
@@ -29,7 +29,9 @@ does the turning.
 ![Session settings with Viewsnaps on](images/session-settings-viewsnaps.png)
 
 While a snap is armed the client keeps your sensitivity, mouse yaw and mouse acceleration, and puts
-them back when you press **Reset mouse**, turn Viewsnaps off or quit. If the game closes while a
+them back when you press **Reset mouse**, turn Viewsnaps off or quit. Restarting the map or
+resetting the run (a restart, an auto restart, loading the run's start) does the same at once: the
+snap is disarmed and your own mouse values are back. If the game closes while a
 snap is armed, they come back at the next start.
 
 Viewsnaps need **Raw input** (Controls, Mouse): turning Viewsnaps on with it off turns it on and

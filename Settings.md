@@ -355,7 +355,7 @@ The viewsnap rows, then every map's routes, laid out like the [Triggers page](#t
 | **Viewsnaps** | Arms a map's viewsnaps with the **Arm next snap** key. Off by default |
 | **Auto count divider** | Each snap picks its own count divider from your sensitivity. On by default |
 | **Count divider** | How far the mouse moves before the game sees one count, 1 to 10000, 500 by default. Right under Auto count divider, shown only while that is off |
-| **Show the snap hint** | Shows the armed snap and which way to move on the HUD. On by default |
+| **Show the snap hint** | Shows the armed snap and which way to move on the HUD. Off by default |
 
 Under the rows, **Your routes** and **Base routes** list every route with its map. **Use** picks the
 route a map arms, **Edit** opens the route editor on the map you are playing, and **Revert to base**
@@ -442,7 +442,7 @@ The Run section also has the viewsnap rows, saved like the others and also on th
 page **Viewsnaps**: the same settings in both places (see [Viewsnaps](Viewsnaps)):
 **Viewsnaps** (arms a map's viewsnaps with the **Arm next snap** key, off by default), **Auto count
 divider** (on by default), **Count divider** (1 to 10000, 500 by default, shown while Auto count
-divider is off) and **Show the snap hint** (on by default), then one row for each map with more
+divider is off) and **Show the snap hint** (off by default), then one row for each map with more
 than one route (Crazy Box, Secret Panel, any map where you made your own route) to choose the route
 it arms: Session settings shows only the row of the map you're on. The keys are on
 [Controls](Controls), and the route editor opens from **Edit viewsnaps** on the Practice tools heading.
