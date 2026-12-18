@@ -63,9 +63,8 @@ never changed. With it off, every snap uses the **Count divider** row, which sho
 ## Routes with a choice
 
 Some maps have several routes: Crazy Box (Easy, Hard, Challenge mode), Secret Panel (Waffle, Pancake,
-Syrup) and any map with a route of your own. On such a map the route editor shows them as a choice
-under **This map**; the one you pick arms there from then on, and the client remembers it for each
-map.
+Syrup) and any map where you added a route. Pick the one that arms there in Session settings, by the
+viewsnap rows; the client remembers it for each map. The route editor is only for changing routes.
 
 ## Your own routes
 
@@ -75,23 +74,32 @@ chamber in Practice, or the **Route editor** key on [Controls](Controls) (the **
 section). It works in Run mode as well as Practice mode. **Hide** or Escape closes it; **Move
 left** and **Collapse** keep it out of the way.
 
-The panel lists the routes for the map you're on first, then every other route. The built-in routes
-can't change: **Copy to edit** makes your own copy, which arms in their place. **New route** starts
-an empty route for the map you're on. Open one of your routes with its edit button to rename it and
-change its snaps: where each starts and lands (pitch and yaw), its kind (full, pitch only, yaw
-only or mini-snap), its own count divider (empty uses the **Count divider** row's) and the hint the HUD shows.
-Your routes arm before the built-in ones on the same map, unless you pick another in the choice.
+The panel shows the routes of the map you're on, and nothing else. It works like the trigger
+editor: a map uses the routes that come with the client until you change them. The line under the
+title says which you see: **The base routes: an edit makes them your own**, or **Your own routes for
+this map**. Change anything (or record a snap) and the map's routes become yours, all of them, saved
+at once; from then on they replace the base routes for that map. **Reset to base** (a second press
+confirms) throws your routes for the map away and the base routes come back. On a map without base
+routes the button says **Delete all**.
+
+Open a route with its edit button to rename it and change its snaps: where each starts and lands
+(pitch and yaw), its kind (full, pitch only, yaw only or mini-snap), its own count divider (empty
+uses the **Count divider** row's) and the hint the HUD shows. **New route** adds an empty route for
+the map, and the bin button deletes one (press it again to confirm).
 
 Each snap has **Try snap**: it arms that snap at once and hides the panel, so you can test it
 without starting the route again. On a map with no route, the panel only offers **New route** and
 **Record snap from this view**.
 
-Your routes are saved as you edit them, one file per map in the **viewsnaps/user** folder of your
-P2SR Client data folder (for example `sp_a3_crazy_box.viewsnaps.json`), the same way your own split
-triggers are kept. To share a route, send that file; whoever gets it drops it into their own
-**viewsnaps/user** folder. Routes you made in an earlier version move there on their own.
+Your routes are kept one file per map in the **viewsnaps/user** folder of your P2SR Client data
+folder (for example `sp_a3_crazy_box.viewsnaps.json`), the same way your own split triggers are
+kept. A client update brings new base routes but never touches yours. To share a map's routes,
+press **Share**: copy them as a code to paste in a chat, or save them as a file. To use routes
+someone sent you, load their map, press **Share**, then **Import**: the panel shows them until you
+import them as your own routes for that map, or cancel. Routes you made in an earlier version are
+kept, together with the base routes they sat beside.
 
-![The route editor with your own route open](images/viewsnaps-editor.png)
+![The route editor on Crazy Box with the base routes](images/viewsnaps-editor.png)
 
 ### Record snap from this view
 
@@ -99,7 +107,7 @@ You can record a snap instead of typing it, in Run mode or Practice mode. Look w
 (for example straight down) and press the **Record snap from this view** key on
 [Controls](Controls), or **Record snap from this view** in the route editor. Then turn to where the
 snap should land and press it again: the snap is added to the route you have open, else to your
-route for this map (one is made if you have none), with a hint saying which way to move ("1 up 1
+own route for this map (a new one is made on the base routes), with a hint saying which way to move ("1 up 1
 left"). The toast names the route, and the new snap is marked in the route editor. Recording only
 reads your view; it changes nothing in the game.
 
