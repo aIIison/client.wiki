@@ -12,7 +12,7 @@ does the turning.
 
 ## Using them
 
-1. Turn on **Viewsnaps** in Session settings (pause menu, Run section) or on the Settings page **Viewsnaps**: the same rows are in both places. The count divider is there too, and **Show the snap hint**, which is off until you turn it on.
+1. **Viewsnaps** and **Show the snap hint** are on by default; both are in Session settings (pause menu, Run section) and on the Settings page **Viewsnaps**: the same rows are in both places, with the count divider.
 2. Bind **Arm next snap**, **Previous snap** and **Reset mouse** on the [Controls](Controls) page
    (the **Viewsnaps** section).
 3. On a map with a route, press **Arm next snap**. With **Show the snap hint** on, the hint on the
@@ -30,27 +30,30 @@ does the turning.
 
 ![Session settings with Viewsnaps on](images/session-settings-viewsnaps.png)
 
-While a snap is armed the client keeps your sensitivity, mouse yaw and mouse acceleration, and puts
-them back when you press **Reset mouse**, turn Viewsnaps off or quit. Restarting the map or
+While a snap is armed the client keeps your sensitivity, mouse yaw, mouse acceleration and **Raw
+input** exactly as you had them (0.76 comes back as 0.76), and puts them back when you press **Reset mouse**, turn
+Viewsnaps off or quit. Restarting the map or
 resetting the run (a restart, an auto restart, loading the run's start) does the same at once: the
 snap is disarmed and your own mouse values are back. If the game closes while a
 snap is armed, they come back at the next start.
 
-Viewsnaps need **Raw input** (Controls, Mouse): turning Viewsnaps on with it off turns it on and
-says so. Mouse smoothing and zoom make a snap land a little off: the hint names them in a short
+A snap turns **Raw input** (Controls, Mouse) on while it is armed, because the count divider works
+on the raw mouse; **Reset mouse** puts your own setting back. Mouse smoothing and zoom make a snap land a little off: the hint names them in a short
 line while a snap is armed, but nothing changes them.
 
 ## At a load
 
-With Viewsnaps on, a challenge mode map's first snap is armed as the map loads (the rules allow
-automatic changes of your mouse settings at a load only there). Nothing else arms at a load, in
-Practice mode or a fullgame run: press **Arm next snap**, which works in every run.
+With Viewsnaps and **Arm at a challenge mode load** on (both on by default), a challenge mode map's
+first snap is armed as the map loads (the rules allow automatic changes of your mouse settings at a
+load only there). Turn that row off to arm it yourself. Nothing else arms at a load, in Practice
+mode or a fullgame run: press **Arm next snap**, which works in every run.
 
 ## Mini-snaps
 
 Some snaps are **mini-snaps** (Repulsion Intro's seamshot, Secret Panel's Pancake and Waffle, Funnel
-Maze). A mini-snap doesn't jump: it turns your view in small steps (at most sensitivity 20) while
-your mouse moves at your own speed, so you can keep moving and bunnyhopping. The hint says roughly
+Maze). A mini-snap doesn't jump: it turns your view in small steps, as srconfigs' minisnap does (at
+most 2 degrees up or down a step, the left-right steps in proportion), while your mouse moves at
+your own speed, so you can keep moving and bunnyhopping. The hint says roughly
 where to aim, for example "Mini-snap · about 20° up 95° right · keep moving": turn there by eye and
 the view lands exactly on the angle for the next snap.
 
@@ -58,9 +61,10 @@ the view lands exactly on the angle for the next snap.
 
 A snap or mini-snap can lock an axis, as srconfigs' horizontal-only sensitivity does: **Yaw only**
 turns only left and right and holds your pitch still, **Pitch only** turns only up and down and holds
-your yaw. While such a snap is armed, the hint's **Lock** row says **Pitch locked** or **Yaw locked**, so a
-stray movement on the other axis can't throw the angle off. The routes that come with the client
-lock the axis a snap doesn't turn (Secret Panel's Waffle mini-snap holds pitch, for example).
+your yaw. While such a snap is armed, the hint's **Lock** row says **Pitch locked** or **Yaw locked**.
+A locked pitch turns only a ten-thousandth of the usual amount per step, with the count divider
+slowing it further, so a stray movement up or down can't throw the angle off. The routes that come
+with the client lock the axis a snap doesn't turn, as srconfigs does (a mini-snap leaves pitch free).
 
 ## Auto count divider
 
@@ -68,7 +72,12 @@ With **Auto count divider** on (the default), each snap picks its own divider, s
 up-down, so the snap lands after the same hand movement you would make to turn that far with your
 own sensitivity. A 90 degree turn takes as much mouse travel as it always does; a direction the
 snap doesn't turn moves as usual. Aiming between snaps is never divided and your sensitivity is
-never changed. With it off, every snap uses the **Count divider** row, which shows only then.
+never changed. The divider works like setting your mouse to a lower DPI (left-right and up-down
+apart, as some mice allow): what counts is where your hand is, not how fast it got there, so the
+same mouse movement always gives the same angle, and moving back to where you started turns you
+back to exactly where you were (Crazy Box's 2 degree turns out and back land on 90 again). With it
+off, every snap uses srconfigs' one divider for both directions: the **Count divider** row, which
+shows only then, for a snap.
 
 ## Routes with a choice
 

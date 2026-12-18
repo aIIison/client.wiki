@@ -359,10 +359,11 @@ which is only here.
 
 | Row | What it does |
 |---|---|
-| **Viewsnaps** | Arms a map's viewsnaps with the **Arm next snap** key. Off by default |
+| **Viewsnaps** | Arms a map's viewsnaps with the **Arm next snap** key. On by default |
 | **Auto count divider** | Each snap picks its own count divider from your sensitivity. On by default |
 | **Count divider** | How far the mouse moves before the game sees one count, 1 to 10000, 500 by default. Right under Auto count divider, shown only while that is off |
-| **Show the snap hint** | Shows the armed snap and which way to move on the HUD. Off by default |
+| **Arm at a challenge mode load** | Arms the map's first snap as a challenge mode map loads. On by default |
+| **Show the snap hint** | Shows the armed snap and which way to move on the HUD. On by default |
 | **Update the community viewsnap routes** | Once a day, downloads newer viewsnap routes from p2sr/srconfigs. Your own routes are never changed. On by default |
 
 Under the rows, **Your routes** and **Base routes** list every route with its map. **Use** picks the
@@ -448,9 +449,10 @@ follows.
 
 The Run section also has the viewsnap rows, saved like the others and also on the **Timer & splits**
 page **Viewsnaps**: the same settings in both places (see [Viewsnaps](Viewsnaps)):
-**Viewsnaps** (arms a map's viewsnaps with the **Arm next snap** key, off by default), **Auto count
+**Viewsnaps** (arms a map's viewsnaps with the **Arm next snap** key, on by default), **Auto count
 divider** (on by default), **Count divider** (1 to 10000, 500 by default, shown while Auto count
-divider is off) and **Show the snap hint** (off by default), then one row for each map with more
+divider is off), **Arm at a challenge mode load** (on by default) and **Show the snap hint** (on by
+default), then one row for each map with more
 than one route (Crazy Box, Secret Panel, any map where you made your own route) to choose the route
 it arms: Session settings shows only the row of the map you're on. The keys are on
 [Controls](Controls), and the route editor opens from **Edit viewsnaps** on the Practice tools heading.
@@ -603,8 +605,8 @@ and why. Each row's description in the game says what it does in plain words.
 ![The Input, Loading and Fixes sections](images/settings-performance-fixes.png)
 
 ### Fixes
-Every row here is allowed in runs. **Don't sleep when unfocused** and the angle decay rows are off
-by default, the other rows on.
+Every row here is allowed in runs, the angle decay rows too, as SourceAutoRecord's patches are.
+**Don't sleep when unfocused** is off by default, the other rows on.
 
 | Row | What it does |
 |---|---|
