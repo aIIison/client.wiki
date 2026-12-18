@@ -345,17 +345,21 @@ Split triggers split chambers at custom points, from the trigger sets on the
 | **Split triggers** | Splits chambers with the community's custom split triggers |
 | **Update the community trigger sets** | Once a day, downloads newer split triggers from p2sr/portal2-mtriggers. Your own sets are never changed |
 
-### Viewsnaps
-The same rows as the Run section of [Session settings](Settings#session-settings-panel) (see
-[Viewsnaps](Viewsnaps)).
+## Viewsnaps page
+The viewsnap rows, then every map's routes, laid out like the [Triggers page](#triggers-page) (see
+[Viewsnaps](Viewsnaps)). The rows are the same as in the Run section of
+[Session settings](Settings#session-settings-panel).
 
 | Row | What it does |
 |---|---|
 | **Viewsnaps** | Arms a map's viewsnaps with the **Arm next snap** key. Off by default |
 | **Auto count divider** | Each snap picks its own count divider from your sensitivity. On by default |
-| **Count divider** | How far the mouse moves before the game sees one count, 1 to 10000, 500 by default. Shown while Auto count divider is off |
+| **Count divider** | How far the mouse moves before the game sees one count, 1 to 10000, 500 by default. Right under Auto count divider, shown only while that is off |
 | **Show the snap hint** | Shows the armed snap and which way to move on the HUD. On by default |
-| One row for each map with several routes | Which route the map arms: for Crazy Box, Easy, Hard or Challenge mode. The map's name is the row's label |
+
+Under the rows, **Your routes** and **Base routes** list every route with its map. **Use** picks the
+route a map arms, **Edit** opens the route editor on the map you are playing, and **Revert to base**
+deletes your file for the map (a second press confirms).
 
 ### Challenge mode
 | Row | What it does |
@@ -435,13 +439,13 @@ row shows what the tool is doing now and does exactly what its key does: press t
 follows.
 
 The Run section also has the viewsnap rows, saved like the others and also on the **Timer & splits**
-page, under **Viewsnaps**: the same settings in both places (see [Viewsnaps](Viewsnaps)):
+page **Viewsnaps**: the same settings in both places (see [Viewsnaps](Viewsnaps)):
 **Viewsnaps** (arms a map's viewsnaps with the **Arm next snap** key, off by default), **Auto count
 divider** (on by default), **Count divider** (1 to 10000, 500 by default, shown while Auto count
 divider is off) and **Show the snap hint** (on by default), then one row for each map with more
 than one route (Crazy Box, Secret Panel, any map where you made your own route) to choose the route
-it arms. Session settings shows only the row of the map you're on. The keys are on
-[Controls](Controls), and the route editor opens from **Edit viewsnaps** on the Run heading.
+it arms: Session settings shows only the row of the map you're on. The keys are on
+[Controls](Controls), and the route editor opens from **Edit viewsnaps** on the Practice tools heading.
 
 ![Session settings in Practice mode: the Run and Practice tools sections, and Save and Load beside the slots](images/session-settings-tools.png)
 

@@ -12,7 +12,7 @@ does the turning.
 
 ## Using them
 
-1. Turn on **Viewsnaps** in Session settings (pause menu, Run section) or on the Settings page **Timer & splits**, under **Viewsnaps**: the same rows are in both places. The hint, the count divider and the route choices are there too.
+1. Turn on **Viewsnaps** in Session settings (pause menu, Run section) or on the Settings page **Viewsnaps**: the same rows are in both places. The hint and the count divider are there too.
 2. Bind **Arm next snap**, **Previous snap** and **Reset mouse** on the [Controls](Controls) page
    (the **Viewsnaps** section).
 3. On a map with a route, press **Arm next snap**. The hint on the HUD says which snap is armed
@@ -70,18 +70,28 @@ never changed. With it off, every snap uses the **Count divider** row, which sho
 
 Some maps have several routes: Crazy Box (Easy, Hard, Challenge mode), Secret Panel (Pancake, Syrup,
 Waffle) and any map where you added a route. The choices are the map's routes themselves, so a route
-you add shows up there too. Pick the one that arms there with the map's row, in Settings (**Timer &
-splits**, under **Viewsnaps**) or, for the map you're on, in Session settings; the client remembers
-it for each map, and until you pick one the first route of the map arms. A route choice from SAR
+you add shows up there too. Pick the one that arms there with **Use** on its row on the Settings page **Viewsnaps** or, for
+the map you're on, with the map's row in Session settings; the client remembers it for each map, and until you pick one the first route of the map arms. A route choice from SAR
 (srconfigs' Crazy Box or Secret Panel setting) comes over with [the SAR import](Moving-from-SAR). The route editor
 is only for changing routes.
+
+## The Viewsnaps page
+
+The Settings page **Viewsnaps** is laid out like the [Triggers page](Settings#triggers-page): the
+viewsnap rows first, then the routes of every map in two sub-sections, **Your routes** and **Base
+routes**. A map uses your own routes when you have a file for it, else the base routes; the base
+routes of a map you have your own for show as replaced. **Use** picks the route a map arms, **Edit**
+opens the route editor on the map you are playing, and the reset button (**Revert to base**) deletes
+only your file for the map, after a second press.
+
+![The Viewsnaps page in Settings](images/viewsnaps-page.png)
 
 ## Your own routes
 
 The route editor is a panel over the game, like the trigger editor's. Open it with **Edit viewsnaps**
-on the **Run** heading of Session settings, by the viewsnap rows, next to **Edit triggers** on a
-chamber in Practice, or the **Route editor** key on [Controls](Controls) (the **Viewsnaps**
-section). It works in Run mode as well as Practice mode. **Hide** or Escape closes it; **Move
+on the **Practice tools** heading of Session settings (Practice mode, like **Edit triggers** on the
+Trigger tools heading), with **Edit routes for this map** on the Settings page **Viewsnaps**, or
+with the **Route editor** key on [Controls](Controls) (the **Viewsnaps** section). It works in Run mode as well as Practice mode. **Hide** or Escape closes it; **Move
 left** and **Collapse** keep it out of the way.
 
 The panel shows the routes of the map you're on, and nothing else. It works like the trigger
