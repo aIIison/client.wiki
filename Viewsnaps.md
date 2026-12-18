@@ -12,23 +12,21 @@ does the turning.
 
 ## Using them
 
-1. Turn on **Viewsnaps** in Session settings (pause menu, Run section). The hint, the count divider and the route picks are there too.
-2. Bind **Arm next snap**, **Previous snap** and **Reset mouse**: with Viewsnaps on, their rows
-   sit right under it in Session settings (**Set key**), and they are on the [Controls](Controls)
-   page too (the **Viewsnaps** section).
+1. Turn on **Viewsnaps** in Session settings (pause menu, Run section) or on the Settings page **Timer & splits**, under **Viewsnaps**: the same rows are in both places. The hint, the count divider and the route choices are there too.
+2. Bind **Arm next snap**, **Previous snap** and **Reset mouse** on the [Controls](Controls) page
+   (the **Viewsnaps** section).
 3. On a map with a route, press **Arm next snap**. The hint on the HUD says which snap is armed
    and how to move, for example "Snap 1 of 2 · 1 up 1 right".
 4. Look where the hint says (for example all the way up), then move the mouse slowly in that
-   direction until the view jumps onto the shot. A thin bar for each direction fills as your mouse
-   gets there, so you can see how far is left; the mouse has to travel the snap's count divider
-   before the game sees one count, so you have time to stop.
-5. When the snap lands, the hint says so for a moment and the next snap of the route is armed on
-   its own. After the last one your mouse comes back. **Arm next snap** skips ahead, and **Reset
-   mouse** puts your mouse back at any time.
+   direction until the view jumps onto the shot. The mouse has to travel the snap's count divider
+   before the game sees one count, so you have time to stop. The client doesn't watch your mouse:
+   it never says that a snap landed, the same as srconfigs.
+5. Press **Arm next snap** for the next snap of the route yourself. After the last one it puts your
+   mouse back. **Previous snap** goes back one, and **Reset mouse** puts your mouse back at any time.
 
 ![The viewsnap hint on the HUD](images/viewsnap-hint.png)
 
-![Session settings with Viewsnaps on: the keys' rows under it](images/session-settings-viewsnaps.png)
+![Session settings with Viewsnaps on](images/session-settings-viewsnaps.png)
 
 While a snap is armed the client keeps your sensitivity, mouse yaw and mouse acceleration, and puts
 them back when you press **Reset mouse**, turn Viewsnaps off or quit. If the game closes while a
@@ -40,9 +38,9 @@ line while a snap is armed, but nothing changes them.
 
 ## At a load
 
-With **Arm the first snap at a load** on, a map's first snap is armed as the map loads, in Practice
-mode and in challenge mode. A fullgame run never arms on its own (the rules allow automatic changes
-of your mouse settings only there): press **Arm next snap**, which works in every run.
+With Viewsnaps on, a challenge mode map's first snap is armed as the map loads (the rules allow
+automatic changes of your mouse settings at a load only there). Nothing else arms at a load, in
+Practice mode or a fullgame run: press **Arm next snap**, which works in every run.
 
 ## Mini-snaps
 
@@ -63,8 +61,9 @@ never changed. With it off, every snap uses the **Count divider** row, which sho
 ## Routes with a choice
 
 Some maps have several routes: Crazy Box (Easy, Hard, Challenge mode), Secret Panel (Waffle, Pancake,
-Syrup) and any map where you added a route. Pick the one that arms there in Session settings, by the
-viewsnap rows; the client remembers it for each map. The route editor is only for changing routes.
+Syrup) and any map where you added a route. Pick the one that arms there with the map's row, in
+Settings (**Timer & splits**, under **Viewsnaps**) or, for the map you're on, in Session settings;
+the client remembers it for each map. The route editor is only for changing routes.
 
 ## Your own routes
 
@@ -113,6 +112,5 @@ reads your view; it changes nothing in the game.
 
 ## Runs
 
-Viewsnaps are allowed in runs. Arming automatically at a map load only happens in challenge mode
-when you play in Run mode. See [What counts as a legal run](What-counts-as-a-legal-run).
+Viewsnaps are allowed in runs. Arming automatically at a map load only happens in challenge mode. See [What counts as a legal run](What-counts-as-a-legal-run).
 Viewsnaps work on Windows for now.
