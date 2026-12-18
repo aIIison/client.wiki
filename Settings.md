@@ -310,6 +310,12 @@ key bound to one of them does nothing there. Set your crosshair from the main me
 when a map loads stays until you leave it. A picture you add to the folder shows in the lists at
 the main menu.
 
+In a Run mode attempt the lock lasts for the whole attempt, through every map change and on the
+main menu in between: the heading says *Locked for the Run mode attempt: change it once the
+attempt ends*, and a By place value for another map doesn't come in, nor does one from the
+first map go away, until the attempt is over. Once the run is reset or finished you can change
+the rows from the main menu again.
+
 | Row | What it does |
 |---|---|
 | **Custom crosshair** | Draws your crosshair in place of the game's four dots |
