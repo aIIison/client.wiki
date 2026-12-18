@@ -87,7 +87,9 @@ map for both of you.
 - **A chamber** restarts through the host's game, whether or not the host plays with P2SR: the
   game itself lets either player restart a coop chamber.
 - **A fullgame run** (Run mode, outside challenge mode) is reset by the host's client, so as a
-  guest your Restart asks the host's game to do it. That needs a host who plays with P2SR. With a
+  guest your Restart asks the host's game to do it. It resets both players' coop progress the
+  same way the lobby's **Reset progress** does (below), then the run starts again from its first
+  map. That needs a host who plays with P2SR. With a
   host who doesn't, you see "Only the host can restart this run". A host who is in a menu or
   loading doesn't restart, and you see that too.
 - If nothing happens within about a second, you see "The host didn't answer" (or "didn't restart
@@ -113,6 +115,11 @@ How it goes:
 2. With a partner in the lobby, the run's first map loads for both of you, the reset runs, and a
    partner on the client confirms it. Alone, it resets in a splitscreen game of its own.
 3. The menu comes back, the lobby hosts the run again and invites your partner again.
+
+The reset is complete: every course is locked again, every taunt too, and the game also forgets
+which lines GLaDOS has already said and that you've seen the DLC course's reveal, so her dialogue
+plays from the start. On a system where the client can't clear the dialogue yet, the lobby says
+"Coop progress reset, except GLaDOS's dialogue".
 
 The card shows the state ("Progress reset" per player). A stock partner is reset by your game
 too, but can't confirm it, and the lobby says so. Your own progress isn't restored afterwards.
