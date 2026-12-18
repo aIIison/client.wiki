@@ -69,7 +69,7 @@ The card's **Verification** block reads it from the selected file. While it does
 | Line | What it shows |
 |---|---|
 | **Signature** | "Valid (release build)" (in green), "Development build" for a demo from a build of your own, "Missing" for a demo recorded before this format or by something else, or "Invalid (edited after signing)" (in red) |
-| **Plugins** | How many libraries the demo lists ("3 recorded"), "Not signed" or "Breaks the demo data format" (in red), "SourceAutoRecord's older data" for a demo in the old layout, or "No plugin data" for a demo from elsewhere |
+| **Plugins** | How many libraries the demo lists ("3 recorded"), with how many the client couldn't hash ("3 recorded · 1 without a hash": the verifier checks those by hand), "Not signed" or "Breaks the demo data format" (in red), "SourceAutoRecord's older data" for a demo in the old layout, or "No plugin data" for a demo from elsewhere |
 | **Client** | The client's version, the mode, and the run badge's status for the demo |
 | **Settings** | How many settings differ from the defaults at the start, and how many changed during the demo |
 | **Game files** | How many game files were checked |
