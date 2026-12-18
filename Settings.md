@@ -348,7 +348,8 @@ Split triggers split chambers at custom points, from the trigger sets on the
 ## Viewsnaps page
 The viewsnap rows, then every map's routes, laid out like the [Triggers page](#triggers-page) (see
 [Viewsnaps](Viewsnaps)). The rows are the same as in the Run section of
-[Session settings](Settings#session-settings-panel).
+[Session settings](Settings#session-settings-panel), plus **Update the community viewsnap routes**,
+which is only here.
 
 | Row | What it does |
 |---|---|
@@ -356,6 +357,7 @@ The viewsnap rows, then every map's routes, laid out like the [Triggers page](#t
 | **Auto count divider** | Each snap picks its own count divider from your sensitivity. On by default |
 | **Count divider** | How far the mouse moves before the game sees one count, 1 to 10000, 500 by default. Right under Auto count divider, shown only while that is off |
 | **Show the snap hint** | Shows the armed snap and which way to move on the HUD. Off by default |
+| **Update the community viewsnap routes** | Once a day, downloads newer viewsnap routes from p2sr/srconfigs. Your own routes are never changed. On by default |
 
 Under the rows, **Your routes** and **Base routes** list every route with its map. **Use** picks the
 route a map arms, **Edit** opens the route editor on the map you are playing, and **Revert to base**

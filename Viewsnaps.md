@@ -91,6 +91,11 @@ the map arms, or every route of one choice that arms in its own place (Blue and 
 opens the route editor on the map you are playing, and the reset button (**Revert to base**) deletes
 only your file for the map, after a second press.
 
+The base routes stay current on their own, as the community trigger sets do: once a day the client
+checks [srconfigs](https://github.com/p2sr/srconfigs) for newer routes and, when there are some,
+converts them and uses them from the next start. Your own routes are never changed. To keep the
+routes that came with the client, turn off **Update the community viewsnap routes** on this page.
+
 ![The Viewsnaps page in Settings](images/viewsnaps-page.png)
 
 ## Your own routes
