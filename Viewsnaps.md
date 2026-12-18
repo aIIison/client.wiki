@@ -50,6 +50,14 @@ your mouse moves at your own speed, so you can keep moving and bunnyhopping. The
 where to aim, for example "Mini-snap · about 20° up 95° right · keep moving": turn there by eye and
 the view lands exactly on the angle for the next snap.
 
+## Axis lock
+
+A snap or mini-snap can lock an axis, as srconfigs' horizontal-only sensitivity does: **Yaw only**
+turns only left and right and holds your pitch still, **Pitch only** turns only up and down and holds
+your yaw. While such a snap is armed, the hint ends with **Pitch locked** or **Yaw locked**, so a
+stray movement on the other axis can't throw the angle off. The routes that come with the client
+lock the axis a snap doesn't turn (Secret Panel's Waffle mini-snap holds pitch, for example).
+
 ## Auto count divider
 
 With **Auto count divider** on (the default), each snap picks its own divider, separately for left-right and
@@ -60,10 +68,13 @@ never changed. With it off, every snap uses the **Count divider** row, which sho
 
 ## Routes with a choice
 
-Some maps have several routes: Crazy Box (Easy, Hard, Challenge mode), Secret Panel (Waffle, Pancake,
-Syrup) and any map where you added a route. Pick the one that arms there with the map's row, in
-Settings (**Timer & splits**, under **Viewsnaps**) or, for the map you're on, in Session settings;
-the client remembers it for each map. The route editor is only for changing routes.
+Some maps have several routes: Crazy Box (Easy, Hard, Challenge mode), Secret Panel (Pancake, Syrup,
+Waffle) and any map where you added a route. The choices are the map's routes themselves, so a route
+you add shows up there too. Pick the one that arms there with the map's row, in Settings (**Timer &
+splits**, under **Viewsnaps**) or, for the map you're on, in Session settings; the client remembers
+it for each map, and until you pick one the first route of the map arms. A route choice from SAR
+(srconfigs' Crazy Box or Secret Panel setting) comes over with [the SAR import](Moving-from-SAR). The route editor
+is only for changing routes.
 
 ## Your own routes
 
@@ -82,8 +93,9 @@ confirms) throws your routes for the map away and the base routes come back. On 
 routes the button says **Delete all**.
 
 Open a route with its edit button to rename it and change its snaps: where each starts and lands
-(pitch and yaw), its kind (full, pitch only, yaw only or mini-snap), its own count divider (empty
-uses the **Count divider** row's) and the hint the HUD shows. **New route** adds an empty route for
+(pitch and yaw), its kind (**Snap** or **Mini-snap**), its axis lock (**Both axes**, **Yaw only** or
+**Pitch only**) and the hint the HUD shows. Every snap uses the **Auto count divider**, or the
+**Count divider** row when that is off. **New route** adds an empty route for
 the map, and the bin button deletes one (press it again to confirm).
 
 Each snap has **Try snap**: it arms that snap at once and hides the panel, so you can test it
