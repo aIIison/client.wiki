@@ -16,7 +16,9 @@ does the turning.
 2. Bind **Arm next snap**, **Previous snap** and **Reset mouse** on the [Controls](Controls) page
    (the **Viewsnaps** section).
 3. On a map with a route, press **Arm next snap**. With **Show the snap hint** on, the hint on the
-   HUD says which snap is armed and how to move, for example "Snap 1 of 2 · 1 up 1 right".
+   HUD, a card in the bottom left corner, says which snap is armed ("Snap" and "1 / 2") and, a row
+   each, which way to move ("1 up 1 right"), the axis it locks and any warning. You can move it in
+   the [HUD editor](The-HUD-and-the-HUD-editor).
 4. Look where the hint says (for example all the way up), then move the mouse slowly in that
    direction until the view jumps onto the shot. The mouse has to travel the snap's count divider
    before the game sees one count, so you have time to stop. The client doesn't watch your mouse:
@@ -56,7 +58,7 @@ the view lands exactly on the angle for the next snap.
 
 A snap or mini-snap can lock an axis, as srconfigs' horizontal-only sensitivity does: **Yaw only**
 turns only left and right and holds your pitch still, **Pitch only** turns only up and down and holds
-your yaw. While such a snap is armed, the hint ends with **Pitch locked** or **Yaw locked**, so a
+your yaw. While such a snap is armed, the hint's **Lock** row says **Pitch locked** or **Yaw locked**, so a
 stray movement on the other axis can't throw the angle off. The routes that come with the client
 lock the axis a snap doesn't turn (Secret Panel's Waffle mini-snap holds pitch, for example).
 
@@ -82,7 +84,10 @@ is only for changing routes.
 The Settings page **Viewsnaps** is laid out like the [Triggers page](Settings#triggers-page): the
 viewsnap rows first, then the routes of every map in two sub-sections, **Your routes** and **Base
 routes**. A map uses your own routes when you have a file for it, else the base routes; the base
-routes of a map you have your own for show as replaced. **Use** picks the route a map arms, **Edit**
+routes of a map you have your own for show as replaced. Each route shows under its map's name by its
+own name (Pancake, Syrup) and where it is for (Orange, Challenge mode); **In use** marks the route
+the map arms, or every route of one choice that arms in its own place (Blue and Orange, for example).
+**Use** picks the route a map arms, **Edit**
 opens the route editor on the map you are playing, and the reset button (**Revert to base**) deletes
 only your file for the map, after a second press.
 
