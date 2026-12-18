@@ -7,11 +7,11 @@ button at the top right leaves; **Esc** does the same.
 
 The left side lists the pages, in this order: the game's own settings first, **Video**, **Audio**
 and **Controls**, then the client's own, **HUD & crosshair**, **Timer & splits**, **Demos & boards**,
-**Practice**, **Triggers**, **Custom actions** and **Performance**, then **Mods** and **Modpacks**,
+**Practice**, **Triggers**, **Viewsnaps**, **Custom actions** and **Performance**, then **Mods** and **Modpacks**,
 **General** and **About**. **Page Up** and **Page Down** turn through
 them in the same order, and so do the search results.
-Every page with sections (the client's own pages, **Video**, **Audio**, **Controls**, **Modpacks**
-and **Triggers**) is one list of all its
+Every page with sections (the client's own pages, **Video**, **Audio**, **Controls**,
+**Modpacks**, **Triggers** and **Viewsnaps**) is one list of all its
 sections, with a heading over each, and its sections are listed under the open page. Click a
 section to scroll the list to it. As you scroll, the section you are reading stays highlighted.
 
