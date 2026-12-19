@@ -69,7 +69,6 @@ The review lists every change before you press **Apply**:
   | `sar_prevent_ehm`, `sar_frametime_uncap`, `sar_disable_no_focus_sleep`, `sar_prevent_steam_logon_disconnect` | Performance > Fixes: Prevent EHM, Real frame time above 1000 fps, Don't sleep when unfocused, Keep partners when Steam logon fails |
   | `sar_disable_weapon_sway`, `sar_disable_viewmodel_shadows` | Video > Portal gun: No weapon sway, No shadows on the portal gun |
   | `sar_fast_load_preset`, `sar_loads_uncap` | Performance > Loading: Faster loads |
-  | `sar_load_delay` | Performance > Loading: Load delay (the milliseconds, kept from 0 to 5000) |
   | `sar_autorecord` | Demos & boards > Demos: Auto demos |
   | `sar_demo_blacklist_all` | Demos & boards > Demos: Block demo commands (All commands) |
 
@@ -102,6 +101,8 @@ Each skipped line says why. The common reasons:
 - srconfigs' own setup (category detection, toasts, ghost servers, demo names): the client does
   what runs need of these itself.
 - A condition or an exec the client can't follow, or a file that isn't there.
+- `sar_load_delay`: the client's Load delay is set for each coop session, in *Session settings >
+  Coop*, and never saved, so the import leaves it.
 
 When your cfg files bind those keys again (at every start, or when you run one by hand), the
 client puts your imported binds back, so you don't need to edit them. A key you change yourself

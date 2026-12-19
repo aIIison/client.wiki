@@ -527,9 +527,13 @@ In a coop chamber. See [Practice mode](Practice-mode#a-recorded-partner).
 | **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
 
 #### Coop
+In coop: online coop and Solo Co-op. Load delay goes back to 0 when the game restarts or a single
+player map loads.
+
 | Row | What it does |
 |---|---|
 | **Always show partner's view** | The same setting as in Settings: keeps your partner's view on screen in coop |
+| **Load delay** | Waits this many milliseconds (0 to 5000) at the end of every coop load, as SourceAutoRecord's `sar_load_delay` does. Coop runners use it to choose where Bridge Testing's ball cycle is when they start. 0, the default, adds no wait; single player never waits. It is this session's only: the client never saves it, so it has no values by place or keys. It is allowed in runs |
 
 #### Trigger tools
 Drawing and editing split triggers in the world, in Practice mode. The trigger sets themselves are
@@ -615,7 +619,6 @@ and why. Each row's description in the game says what it does in plain words.
 | Row | What it does |
 |---|---|
 | **Faster loads** | Skips the loading screen's fade-in and minimum time, and lifts the frame cap while a level loads, so map changes and restarts are quicker. Your cap comes back after |
-| **Load delay** | Waits this many milliseconds (0 to 5000) at the end of every load, as SourceAutoRecord's `sar_load_delay` does. Coop runners use it to choose where Bridge Testing's ball cycle is when they start. 0, the default, adds no wait. It is allowed in runs. To use it on Bridge Testing only, give it a [value by place](Settings#a-rows-menu-values-by-place-and-its-keys) |
 
 ![The Input, Loading and Fixes sections](images/settings-performance-fixes.png)
 
