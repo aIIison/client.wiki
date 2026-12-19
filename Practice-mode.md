@@ -36,7 +36,7 @@ need to be online the first time.
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
 
 **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the same choice as in
-*Session settings*), **Wait for me** and **Skip ahead to me** (on or off, the same as in *Session
+*Session settings*), **Partner timing** (Meeting points or Strict, the same as in *Session
 settings > Recorded partner*), the
 **Run** the partner replays
 (its runners, and whether it's the world record or its place on the board), its **Time**, and how
@@ -66,31 +66,19 @@ to the other robot.
   carrying that gets left behind, for example when it's moved through a portal ahead of it, is
   put back in its hands. On Fling Crushers it opens the first door with its own two quick presses,
   as its runner did, and you don't need to press anything.
-- It waits for you at doors, airlock doors, fizzlers and moving parts such as stairs, the exit
-  door too. If its run went through one before you open it, the partner stands in front of it
-  until it opens, then goes on. It waits for your portals too: before going through a pair of your
-  portals that its run went through, and before shooting its own portal where, in the run, your
-  robot had just placed a portal or picked something up (on Lasers, it shoots the portal that
-  raises the stairs only once you've taken the turret out of the laser). While it waits, it turns to look at
-  you when you come near. If it has waited 10 seconds, a short notice says what for, such as
-  "Partner waiting for airlock door 1". If a door it waits for still hasn't opened a minute
-  after the run's own wait there, it gives up and goes on with its run. Something its runner
-  caught in flight, such as the ball Bridge Testing flings across the room every few seconds, it
-  waits for, standing, until one comes its way ("Partner waiting for something to catch"); it
-  gives up after 10 seconds. If you're going into its portals just as it shoots one of them, it
-  holds the shot for a moment until you're through, as its runner's partner was. When the chamber is done,
-  a short notice says how long it
-  waited for you, and the run-finished panel shows
-  the time it waited (see [Challenge mode](Challenge-mode)). All this waiting happens only with
-  **Wait for me** on; it's off at first, and the partner keeps to its run's time, as if you were
-  as fast as its runner's partner.
-- If you're faster than its run, it doesn't hurry: you wait for it, as you would for a real
-  partner. With **Skip ahead to me** on (it's off at first), once you've waited 3 seconds at a
-  door, fizzler or moving part it hasn't got to yet, it skips ahead along its run to where it
-  waits there, with a short notice: "Partner skipped ahead to you". It never skips past a door or
-  portal of yours that isn't open yet, nor so far that something it picks up later (a cube still
-  falling from its dropper) isn't there yet, and it stops short of anything it does itself on the
-  way, such as shooting a portal, which it then does as in the run. It works with **Wait for me**.
+- It meets you where a real partner would: in each airlock, at the team door and at the exit.
+  If you're late, it waits for you there, and when you're both in, it plays on from the run's
+  meeting, so the rest of the chamber stays in step with you. Between meeting points it waits only
+  for what its run needed from you: your portals it went through, a door or fizzler your button
+  opens, your half of a two-lever press, or an object you carried to it. After 10 seconds a short
+  notice says what for, such as "Partner waiting for your portal". If you're faster, it doesn't
+  hurry: when you're in a meeting point first, a notice says when it gets there ("Partner in
+  1.20"). If you took another way and are waiting at the next meeting point while it still waits
+  for something you skipped, after a second it fades out and back in there ("Partner caught
+  up"). When the chamber is done, a short notice says how long it waited for you, and the
+  run-finished panel shows the time it waited (see [Challenge mode](Challenge-mode)).
+- **Partner timing** sets this: **Meeting points** (the default) as above, or **Strict**, where
+  the partner ignores you and plays its run on its own time, for timing drills.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
 - It follows you from chamber to chamber: **Next chamber** on the run-finished panel, a chamber

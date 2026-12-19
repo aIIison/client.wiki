@@ -523,8 +523,7 @@ In a coop chamber. See [Practice mode](Practice-mode#a-recorded-partner).
 |---|---|
 | **Recorded partner** | Starts the chamber again with a board run's partner as the other robot; off stops the partner |
 | **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
-| **Wait for me** | The recorded partner waits for you where its run needed you: at doors, airlocks, fizzlers and moving parts, for your portals and for what you pick up (off by default); off, it keeps to its run's time. Also on the Practice screen |
-| **Skip ahead to me** | When you wait at a door, fizzler or moving part the recorded partner hasn't got to, it skips ahead along its run to wait there, never past a closed gate (off by default). Works with Wait for me. Also on the Practice screen |
+| **Partner timing** | Where the recorded partner waits for you: **Meeting points** (the default) meets you in airlocks and at the exit and waits only for what its run needed from you; **Strict** plays its run on its own time, for timing drills. Also on the Practice screen |
 | **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
 
 #### Coop
