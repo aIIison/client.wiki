@@ -164,9 +164,17 @@ seek bar you can click. The buttons:
 | **Blue: name** / **Orange: name** | B | A coop run from a board: switches to that player's side |
 | **Hide bar** | C | Fades out only the bar; the HUD stays, and its bottom elements move back down. **C** brings it back |
 | **Hide UI** | H | Fades out the bar, the HUD and notices; **H** brings them back |
-| **Stop** | Esc | Ends the demo |
+| **Stop** | Esc | Asks before ending the demo (see below) |
 
 Going back keeps the bar up and shows where the demo now is.
+
+**Stop** and **Esc** ask **Leave the demo?** first, so a stray press doesn't lose your place. The
+demo pauses while it asks. **Leave** (Enter) ends the demo; **Keep watching** (Esc) closes the
+question and the demo goes on from the same moment, or stays paused if you had paused it. The
+question shows even with the bar or the whole demo UI hidden, and the other playback keys wait
+until you answer.
+
+![The Leave the demo? question over a demo](images/demo-leave.png)
 
 In a single-player demo every jump (the seek bar, **-5 s**, **+5 s**, **Start** and **Frame**) lands
 on a tick that keeps the demo smooth, so it may land a tick away from where you clicked, and plays
