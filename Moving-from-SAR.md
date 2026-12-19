@@ -69,6 +69,7 @@ The review lists every change before you press **Apply**:
   | `sar_prevent_ehm`, `sar_frametime_uncap`, `sar_disable_no_focus_sleep`, `sar_prevent_steam_logon_disconnect` | Performance > Fixes: Prevent EHM, Real frame time above 1000 fps, Don't sleep when unfocused, Keep partners when Steam logon fails |
   | `sar_disable_weapon_sway`, `sar_disable_viewmodel_shadows` | Video > Portal gun: No weapon sway, No shadows on the portal gun |
   | `sar_fast_load_preset`, `sar_loads_uncap` | Performance > Loading: Faster loads |
+  | `sar_load_delay` | Performance > Loading: Load delay (the milliseconds, kept from 0 to 5000) |
   | `sar_autorecord` | Demos & boards > Demos: Auto demos |
   | `sar_demo_blacklist_all` | Demos & boards > Demos: Block demo commands (All commands) |
 
