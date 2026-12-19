@@ -29,9 +29,10 @@ It reads:
 | **Run · legal** | Nothing the client knows about is in the way |
 | **Run · fixes not verified** | Something the client does that verifiers haven't approved yet is on (see below) |
 | **Run · unverified mods** | A native mod other than the client's own is loaded |
+| **Run · unverified modpack** | A modpack that isn't approved and holds more than allowed textures is loaded (see [Modpacks](#modpacks-in-run-mode)) |
 | **Run · unverified plugins** | A server plugin such as SourceAutoRecord runs in the game (see [Server plugins](#server-plugins)) |
 | **Run · unverified** | More than one of the reasons above, or the client can't read the game's `sv_cheats` or timescale and so can't vouch for the run |
-| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on; a game setting is outside the rules (see [Settings the rules limit](#settings-the-rules-limit)); a development command was used in Run mode; the game was started with instant savestates; the game was started for a scripted test; the client is a development build; or a modpack Run mode doesn't allow is still loaded (see [Modpacks](#modpacks-in-run-mode)) |
+| **Run · not legal** | `sv_cheats` is on or the game's timescale isn't 1, or was at some point of the attempt or run going on; a game setting is outside the rules (see [Settings the rules limit](#settings-the-rules-limit)); a development command was used in Run mode; the game was started with instant savestates; the game was started for a scripted test; or the client is a development build |
 | **Practice** | You are in Practice mode |
 
 A run that had cheats on stays **Run · not legal** after you turn them off again. Turning `sv_cheats`
@@ -218,7 +219,7 @@ first four sections off or on at once.
 ### Modpacks in Run mode
 
 **Modpacks** are files mounted over the game's (see [Mods and modpacks](Mods-and-modpacks#modpacks)).
-Any modpack loads in Practice mode. In Run mode a modpack loads only if:
+Any modpack loads in Practice and in Run mode. A modpack leaves the run verified only if:
 
 - the speedrun moderators approved it, by its exact files (changing, adding or removing any file
   means it is no longer the approved modpack; none is approved yet), or
@@ -227,12 +228,11 @@ Any modpack loads in Practice mode. In Run mode a modpack loads only if:
   the cubes' or the buttons'.
 
 Anything else, even one texture that isn't on the list or one `.vmt`, model, sound or collision
-file, needs the moderators' approval for the whole modpack. Switching to Run mode takes every
-modpack that doesn't qualify out at once and loads the level again, so nothing of it stays on
-screen; its sounds come out when you leave the map. While one is still loaded the badge reads
-**Run · not legal**, the pre-run check names it under "Keeps attempts from counting" with a
-**Turn it off** button, and challenge mode runs aren't submitted to the boards. Allowed modpacks
-leave the badge as it is, and your demos record every modpack that was loaded.
+file, needs the moderators' approval for the whole modpack. Such a modpack stays loaded in Run
+mode, and while it is the badge reads **Run · unverified modpack**. The pre-run check names it
+with a **Turn it off** button. The run can still be finished and submitted, and the boards show it
+as unverified. Allowed modpacks leave the badge as it is, and your demos record every modpack that
+was loaded.
 
 A stock setup's badge reads **Run · legal**.
 The badge is about your setup: the client itself isn't approved for submissions to the boards yet.
