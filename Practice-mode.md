@@ -70,17 +70,27 @@ to the other robot.
   If you're late, it waits for you there, and when you're both in, it plays on from the run's
   meeting, so the rest of the chamber stays in step with you. Between meeting points it waits only
   for what its run needed from you: your portals it went through, a door or fizzler your button
-  opens, your half of a two-lever press, or an object you carried to it. After 10 seconds a short
-  notice says what for, such as "Partner waiting for your portal". If you're faster, it doesn't
-  hurry: when you're in a meeting point first, a notice says when it gets there ("Partner in
-  1.20"). If you took another way and are waiting at the next meeting point while it still waits
-  for something you skipped, after a second it fades out and back in there ("Partner caught
-  up"). When the chamber is done, a short notice says how long it waited for you, and the
-  run-finished panel shows the time it waited (see [Challenge mode](Challenge-mode)).
+  opens, your half of a two-lever press, or an object you carried to it. If you're faster, it
+  doesn't hurry: when you're in a meeting point first, you wait for it. If you took another way
+  and are waiting at the next meeting point while it still waits for something you skipped, after
+  a second it fades out and back in there. The **Recorded partner** element at the top of the HUD
+  shows all of this as you play: how early or late you were at each meeting point, when the
+  partner gets there, what it waits for and when it caught up (see
+  [Coop](Coop#with-a-recorded-partner)). When the chamber is done, the run-finished panel shows
+  the time it waited (see [Challenge mode](Challenge-mode)).
 - **Partner timing** sets this: **Meeting points** (the default) as above, or **Strict**, where
   the partner ignores you and plays its run on its own time, for timing drills.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
+- **Retry from meeting point** takes you both back to where you last met: the chamber's start, or
+  the last airlock or team door you got through together. Press its key (*Controls > Practice*)
+  or pick it in the [pause menu](The-menus#pause-menu), right under **Restart chamber**, where it
+  shows in Practice mode with a recorded partner. It needs a game started with instant savestates
+  (see [The tools](#the-tools)); the client keeps that spot by itself each time you meet, in a
+  savestate of its own, so your nine savestate slots stay yours.
+- **Loop between meeting points** (its key is under *Controls > Practice* too) drills one stretch:
+  it goes back to the last meeting point, and each time you both reach the next one, it shows the
+  stretch's time and takes you back again. Press the key again to stop.
 - It follows you from chamber to chamber: **Next chamber** on the run-finished panel, a chamber
   picked from the pause menu's chamber list or the game's own move to the next map each bring a
   partner for the new chamber, from that chamber's own run. A chamber whose run has no demo of the
@@ -114,6 +124,7 @@ hides their sections and offers **Switch to Practice**.
 | Noclip | **Noclip** | Fly through walls, or stop |
 | Timescale | **Timescale** | Switches between normal speed and the **Practice timescale** setting (0.5 by default, from 0.1 to 10) |
 | Segment loops | **Restart segment**, **Loop between bookmarks**, **Loop between splits** | Go back to the start of the looping segment; loop from bookmark 1 to bookmark 2; or loop between two split zones |
+| Recorded partner | **Retry from meeting point**, **Loop between meeting points** | Back to where you and a recorded partner last met; or loop from there to the next meeting point (see [A recorded partner](#a-recorded-partner)) |
 | Custom EHM | **Set slot serial** | The next time the entity in the **EHM entity slot** setting is removed, its slot gets the **EHM serial** setting's serial (16384 by default, the one that causes entity handle misinterpretation). The game says which slot changed |
 
 ### Instant savestates
