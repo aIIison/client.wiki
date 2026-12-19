@@ -70,6 +70,26 @@ campaign run, with a **Reset progress** step, since the rules ask for a full coo
 before an online run. **Solo Co-op** runs are listed, but can't be started from the client yet: the
 screen says "Solo Co-op runs can't start from the client yet."
 
+## The Board tab
+
+![The Board tab on Cooperative: All Main Courses](images/guide-fullgame-board.png)
+
+A category speedrun.com has a full game board for (**Single Player: No SLA** and **SLA**, the
+three **Cooperative** categories and **Solo Co-op**) has a **Board** tab beside its card (B). It
+shows the board's top 100 runs: place, runners, time, date, and on the right each run's buttons.
+
+| Button | What it does |
+|---|---|
+| **Watch the run's demos** | Downloads the demos the run links (Google Drive, Dropbox or MediaFire) and plays them in order. The screen comes back on the board when they end or you leave them |
+| **Video** | Opens the run's video in your browser |
+| **The run on speedrun.com** | Opens the run's page |
+
+A run whose demos can't be watched says why on its row: "No demos linked", or "Demos on a site
+the client can't fetch" when they're on another host. While demos download, a bar shows how far
+along they are; **Cancel** (Esc) stops it. The board comes from speedrun.com, and the client keeps
+the last one it loaded, so without a connection the tab shows that one and says how old it is.
+Watching a run is allowed in Run and Practice mode, like the challenge mode boards.
+
 ## Timing
 
 - The fullgame timer counts the game's ticks from the start rule, on map changes, and **Load
