@@ -169,7 +169,7 @@ Every element has these, the fullgame timer and mods' elements included:
 
 | Option | What it does |
 |---|---|
-| **Size** | Makes the element smaller or larger (50% to 200%). It grows from the corner or edge it is attached to. **-** and **+** go in steps of 10%; the corner square sets any whole percent |
+| **Size** | Makes the element smaller or larger (50% to 200%). It grows from the corner or edge it is attached to. **−** and **+** go in steps of 10%; the corner square sets any whole percent |
 | **Opacity** | Makes the whole element see-through (20% to 100%) |
 | **Background** | Turns the dark panel behind the element on or off. Without it the text gets a soft shadow |
 
