@@ -13,7 +13,7 @@ is *Settings > HUD & crosshair > HUD > HUD*.
 | **Speed** | Your speed in u/s, with a meter, and the horizontal and vertical parts |
 | **Attempt** | The attempt number, session best, finished attempts, and resets by segment (challenge mode only) |
 | **Fullgame timer** | In a fullgame run: the category, the time, the last split against your PB, and the sum of best |
-| **Position** | Where you are: X, Y and Z in world units |
+| **Position** | Where you are: X, Y and Z in world units, at your feet or (if you pick it) at your eyes |
 | **Angles** | Where you look: pitch and yaw (roll too, if you turn it on) in degrees |
 | **Velocity** | Your velocity along X, Y and Z in u/s; the Speed element shows its length |
 | **Performance** | Your frame rate; turn on more to see the frame time, the 1% low, the slowest and fastest frames, your input delay and render time, and graphs of the frame time, frame rate and input delay |
@@ -183,11 +183,14 @@ And each one has its own:
 | **Speed** | **Meter**, **Horizontal speed**, **Vertical speed**, **Meter full at** (the speed that fills the meter, 500 u/s by default) |
 | **Attempt** | **Attempt number**, **Session best**, **Finished**, **Resets**, **Reset segments** |
 | **Fullgame timer** | **Sum of best**, **Gold highlight** |
-| **Position**, **Velocity** | **X**, **Y**, **Z**, **Decimal places** (0 to 3, 2 by default; Run mode shows at most 2, as the speedrun rules allow), **Title**, **Axis labels**, **Layout** (**Column** or **Row**, all on one line) |
+| **Position** | **X**, **Y**, **Z**, **Decimal places** (0 to 3, 2 by default; Run mode shows at most 2, as the speedrun rules allow), **Point** (**Origin (feet)**, the default, or **Eye**: your view's height above your feet added, 64 units standing and 28 crouched), **Title**, **Axis labels**, **Layout** (**Column** or **Row**, all on one line) |
+| **Velocity** | **X**, **Y**, **Z**, and the same **Decimal places**, **Title**, **Axis labels** and **Layout** |
 | **Angles** | **Pitch**, **Yaw**, **Roll** (off by default), and the same **Decimal places**, **Title**, **Axis labels** and **Layout** |
 | **Performance** | **FPS** (on by default), **Frame time**, **1% low**, **Min / max**, **Input delay** (**Off**, **Average** or **With 1% high**; off by default), **Render time**, **Frame time graph**, **FPS graph**, **Input delay graph**, **Graph length** (2 to 10 s, 5 by default), **Frame time graph top** (20 ms by default), **FPS graph top** (300 by default), **Input delay graph top** (40 ms by default), **Title**, **Labels**, **Layout** |
 | **Jump stats** | **Speed gain**, **Takeoff speed**, **Distance**, **Height**, **Title**, **Labels**, **Layout** |
 | **Strafe sync** | **Title** |
+
+![The Position element's options, pointed at the eye](images/guide-hud-position-options.png)
 
 The Performance element's FPS and frame time average the last half second, and its 1% low (the
 rate of your slowest 1% of frames) and min / max cover the last five seconds. The numbers change
