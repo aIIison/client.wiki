@@ -36,6 +36,17 @@ section to scroll the list to it. As you scroll, the section you are reading sta
   on **Video**, **Audio** and **Controls** is the same one.
 - A switch toggles with a click. A number has **-** and **+** buttons and can also be typed:
   press Enter or leave the field to apply it. A choice opens a dropdown.
+- A **colour** shows a swatch beside its hex code. Type a code (`#RRGGBB`, the short `#RGB`, or
+  with two more digits for the opacity where the colour has one; the `#` and the case don't
+  matter), or click the swatch, or press Enter on the row, to open the picker: drag in the square
+  for how light and how strong the colour is, and along the strip under it for its hue. A colour
+  with an opacity has a second strip for it. The hex code and the **R**, **G** and **B** (and
+  **A**) numbers, 0 to 255, can be typed and follow every drag; **Up** and **Down** step a number.
+  Text that isn't a colour turns its field's outline red and changes nothing. The small swatches
+  at the bottom are ready-made colours. Every change applies at once; **Esc**, Enter or a click
+  outside closes the picker.
+
+  ![The colour picker open on the crosshair's Colour row](images/settings-colour-picker.png)
 - A grey row is locked. Its note, which stays readable, says why: "Practice mode only: switch with Run / Practice in the
   pause menu", or "Unavailable: ..." with the reason the feature couldn't start in this game
   session. A row marked "Not approved for runs yet: while it's on, the run badge says so" works,
@@ -54,7 +65,7 @@ The whole list works without the mouse. The keys are listed under the list:
 |---|---|
 | **Up**, **Down** (**Home**, **End**) | Move between rows. The row you are on has a blue outline and scrolls into view. The first press shows where you are |
 | **Left**, **Right** | Change the value: a switch goes off or on, a number steps down or up (hold **Shift** for ten steps), a choice moves to the previous or next entry |
-| **Enter** or **Space** | Switch a toggle, open a choice's list, or wait for a key on a key row |
+| **Enter** or **Space** | Switch a toggle, open a choice's list or a colour's picker, or wait for a key on a key row |
 | **Delete** | Reset the row |
 | **Shift+Enter** | Open the row's **Key & conditions** menu, as a right click on the row does |
 | **Page Up**, **Page Down** | Scroll to the previous or next section; past the last one the next page, and before the first one the previous page at its last section |
@@ -332,10 +343,10 @@ looks the same.
 | **Thickness** | In pixels: 2 by default, 0.25 to 16 in steps of 0.25 |
 | **Outline** | A black border this many pixels wide (0 to 4, 1 by default, in steps of 0.25), so the crosshair shows on any wall. A picture gets it too; set 0 for a picture that has its own |
 | **Scaling** | **Smooth** (the default): a fraction of a pixel is drawn soft, the part of the pixel it covers, and pictures scale smoothly. **Point**: every edge on a whole pixel, crisp, and pictures and picture sets scale pixel by pixel |
-| **Colour** | As `#RRGGBB`, white by default; `#00FF00` is green. Add two digits for the opacity, `#RRGGBBAA`: `#00FF0080` is half-seen green, `00` unseen, `FF` solid. Anything else keeps the default. It tints a crosshair picture too; white keeps the picture's own colours |
+| **Colour** | Picked from the swatch, or typed as `#RRGGBB`, white by default; `#00FF00` is green. Add two digits for the opacity, `#RRGGBBAA`: `#00FF0080` is half-seen green, `00` unseen, `FF` solid. Anything else keeps the default. It tints a crosshair picture too; white keeps the picture's own colours |
 | **Custom portal indicator** | Draws your portal indicator in place of the game's brackets: blue on the left, orange on the right, a side only for a portal your gun can fire. A side is solid while its portal is placed |
 | **Portal indicator style** | Brackets like the game's (dim while the portal isn't placed), bars or squares (an outline while it isn't); a picture set, a folder in `crosshairs` holding four PNG files, `blue_placed`, `blue_empty`, `orange_placed` and `orange_empty`, drawn in place of the shapes, each side as far from the centre as the shapes' sides (a set missing a file isn't listed); or **Hidden**: no portal indicator at all, neither the game's brackets nor your own, whether **Custom portal indicator** is on or not |
-| **Blue portal colour**, **Orange portal colour** | Each side's colour as `#RRGGBB`, or `#RRGGBBAA` with its opacity |
+| **Blue portal colour**, **Orange portal colour** | Each side's colour, picked from the swatch or typed as `#RRGGBB`, or `#RRGGBBAA` with its opacity |
 
 ## Timer & splits
 
