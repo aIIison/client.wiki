@@ -134,7 +134,8 @@ A full game or chapter run's demos, played with **Watch** on the [Fullgame](Full
 **Board** tab, show the **Fullgame timer** instead. Its time carries on from one demo to the
 next: each demo already played counts its whole length, and the one playing adds its own time.
 Loading between demos adds nothing. A new map's demo splits against your PB for the category, as
-a live run would. The time starts as a new game's, since a demo doesn't say if the run started
+a live run would, and the run's end (the moon shot, a coop outro, a chapter's last map) shows its
+final split and time. The time starts as a new game's, since a demo doesn't say if the run started
 from a save. Coop levels count their whole demo, transition included. A demo you play on its own
 that isn't a challenge mode run shows no run timer.
 
