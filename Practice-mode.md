@@ -78,8 +78,8 @@ to the other robot.
   partner gets there, what it waits for and when it caught up (see
   [Coop](Coop#with-a-recorded-partner)). When the chamber is done, the run-finished panel shows
   the time it waited (see [Challenge mode](Challenge-mode)).
-- **Partner timing** sets this: **Meeting points** (the default) as above, or **Strict**, where
-  the partner ignores you and plays its run on its own time, for timing drills.
+- **Partner timing** sets this: **Strict** (the default), where the partner ignores you and
+  plays its run on its own time, for timing drills, or **Meeting points** as above.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
 - **Retry from meeting point** takes you both back to where you last met: the chamber's start, or
