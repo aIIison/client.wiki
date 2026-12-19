@@ -96,12 +96,17 @@ shows the `modpacks` folder in your file manager, and the page names it if you h
 - **Reload** reads the folders again and reloads what changed in the running game: the materials
   and textures that changed, and every model when a model changed. Sounds change when the game
   loads them again.
+- **A warning under the modpack.** A switched-on modpack that isn't approved and holds more than
+  allowed textures shows "Not approved for runs. Runs using this pack may be banned." under its
+  name, in every mode. It still loads.
+
+  ![A modpack row with the warning](images/modpacks-not-approved.png)
 - **Only allowed textures keep a run verified.** A modpack the moderators haven't approved is
   fine in Run mode only if every file it holds, loose or inside a VPK, is a texture on the
   speedrun rules' [allowed texture list](https://rules.portal2.sr/textures/): a `.vtf` at exactly
   the path the list gives. Any other file (a `.vmt`, a model, a sound, a collision file `.phy`, a
   texture not on the list) makes the run unverified while the modpack is loaded. Its row then
-  says "Unverified in Run mode" and names the first such file. Take those files out and Reload to
+  shows the warning above. Take those files out and Reload to
   keep the run verified. A readme next to the modpack's folders doesn't count.
 - **The level restarts by itself.** When a change applies while you are in a map (Reload, a change
   **Apply changes on their own** finds, or switching a modpack on or off), the level loads again
