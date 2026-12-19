@@ -316,22 +316,26 @@ attempt ends*, and a By place value for another map doesn't come in, nor does on
 first map go away, until the attempt is over. Once the run is reset or finished you can change
 the rows from the main menu again.
 
+The rows come in four groups: **Shape**, **Size**, **Colour** and **Portal indicator**. Sizes are
+in pixels and take fractions, such as a thickness of 0.5. Settings from before this layout
+(Opacity, Centre dot, Crosshair picture, Hide the portal indicator, Portal indicator pictures)
+are moved into the rows below the first time the client starts, places included, so your setup
+looks the same.
+
 | Row | What it does |
 |---|---|
 | **Custom crosshair** | Draws your crosshair in place of the game's four dots. In Solo Co-op, with both views on the screen, each robot's view draws its own crosshair and portal indicator, shapes or pictures, centred in that view and from that robot's own gun; both use the same settings |
+| **Crosshair style** | Classic (four arms round a gap), Classic with a centre dot, T (no top arm), T with a centre dot, or Dot; or a PNG file from the `crosshairs` folder, listed by name, drawn in place of the shapes, centred, at its own pixel size (up to 256 a side). A picture takes the **Colour** and **Outline**: a white or grey picture comes out in the colour, and with the colour left white a coloured picture keeps its own colours. A file you add shows in the list within a second while Settings is open from the main menu. A file that isn't a usable PNG gives a message, and the shapes are drawn instead |
+| **Size mode** | **Pixels** (the default): the sizes are exact pixels on any window. **Scale with resolution**: the sizes are pixels on a window as high as **Window height** (1080 while it is 0), and grow and shrink with your window, so the crosshair looks the same at any resolution |
+| **Window height** | The game draws its crosshair at the same pixel size on every window, so it looks smaller on a taller one. Set a window height (0 to 4320, 0 by default: the stock size) and the game's crosshair is drawn as big, next to your window, as it is on a window that high: 1080 on a 1440p screen gives the 1080p look. With **Scale with resolution** your own crosshair and indicator follow it too. The - and + buttons step through common window heights (480, 720, 768, 900, 1080, 1200, 1440, 1600, 2160, 2880 and 4320); any height can be typed. The game's dots move apart with it but stay one pixel each |
+| **Arm length**, **Gap** | In pixels: 6 and 3 by default, in steps of 0.5 |
+| **Thickness** | In pixels: 2 by default, 0.25 to 16 in steps of 0.25 |
+| **Outline** | A black border this many pixels wide (0 to 4, 1 by default, in steps of 0.25), so the crosshair shows on any wall. A picture gets it too; set 0 for a picture that has its own |
+| **Scaling** | **Smooth** (the default): a fraction of a pixel is drawn soft, the part of the pixel it covers, and pictures scale smoothly. **Point**: every edge on a whole pixel, crisp, and pictures and picture sets scale pixel by pixel |
+| **Colour** | As `#RRGGBB`, white by default; `#00FF00` is green. Add two digits for the opacity, `#RRGGBBAA`: `#00FF0080` is half-seen green, `00` unseen, `FF` solid. Anything else keeps the default. It tints a crosshair picture too; white keeps the picture's own colours |
 | **Custom portal indicator** | Draws your portal indicator in place of the game's brackets: blue on the left, orange on the right, a side only for a portal your gun can fire. A side is solid while its portal is placed |
-| **Crosshair size as on a window this high** | The game draws its crosshair at the same pixel size on every window, so it looks smaller on a taller one. Set a window height (0 to 4320, 0 by default: the stock size) and the crosshair is drawn as big, next to your window, as it is on a window that high: 1080 on a 1440p screen gives the 1080p look. The - and + buttons step through common window heights (480, 720, 768, 900, 1080, 1200, 1440, 1600, 2160, 2880 and 4320); any height can be typed. The game's dots move apart with it but stay one pixel each; a custom crosshair and indicator grow whole |
-| **Crosshair picture** | A PNG file from the `crosshairs` folder drawn in place of the shapes, centred, at its own pixel size (up to 256 a side) and scaled by the size row above. It takes the **Colour**, **Opacity** and **Outline** below: a white or grey picture comes out in the colour, and with the colour left white a coloured picture keeps its own colours. **Shapes** by default. A file you add shows in the list within a second while Settings is open from the main menu. A file that isn't a usable PNG gives a message, and the shapes are drawn instead |
-| **Crosshair style** | Classic (four arms round a gap), T (no top arm) or Dot |
-| **Arm length**, **Gap**, **Thickness** | In pixels: 6, 3 and 2 by default |
-| **Outline** | A black border this many pixels wide (0 to 4, 1 by default), so the crosshair shows on any wall. A picture gets it too; set 0 for a picture that has its own |
-| **Colour** | As `#RRGGBB`, white by default; `#00FF00` is green. Anything else keeps the default. It tints a crosshair picture too; white keeps the picture's own colours |
-| **Opacity** | 0 (unseen) to 255 (solid) |
-| **Centre dot** | A dot on the centre as well as the arms |
-| **Hide the portal indicator** | Off by default. On, no portal indicator is drawn at all: neither the game's brackets nor your own, whether **Custom portal indicator** is on or not. Like any on/off row it can be given a key on the Controls page |
-| **Portal indicator pictures** | A folder in `crosshairs` holding four PNG files, `blue_placed`, `blue_empty`, `orange_placed` and `orange_empty`, drawn in place of the shapes: each side as far from the centre as the shapes' sides. **Shapes** by default; a set missing a file isn't listed |
-| **Portal indicator style** | Brackets like the game's (dim while the portal isn't placed), bars or squares (an outline while it isn't) |
-| **Blue portal colour**, **Orange portal colour** | Each side's colour as `#RRGGBB` |
+| **Portal indicator style** | Brackets like the game's (dim while the portal isn't placed), bars or squares (an outline while it isn't); a picture set, a folder in `crosshairs` holding four PNG files, `blue_placed`, `blue_empty`, `orange_placed` and `orange_empty`, drawn in place of the shapes, each side as far from the centre as the shapes' sides (a set missing a file isn't listed); or **Hidden**: no portal indicator at all, neither the game's brackets nor your own, whether **Custom portal indicator** is on or not |
+| **Blue portal colour**, **Orange portal colour** | Each side's colour as `#RRGGBB`, or `#RRGGBBAA` with its opacity |
 
 ## Timer & splits
 
