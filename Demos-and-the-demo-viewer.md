@@ -131,13 +131,16 @@ back. Going back clears the splits the demo hasn't reached yet.
 - A watched run is never saved: it doesn't count as an attempt, a PB or a gold.
 
 A full game or chapter run's demos, played with **Watch** on the [Fullgame](Fullgame) screen's
-**Board** tab, show the **Fullgame timer** instead. Its time carries on from one demo to the
-next: each demo already played counts its whole length, and the one playing adds its own time.
-Loading between demos adds nothing. A new map's demo splits against your PB for the category, as
-a live run would, and the run's end (the moon shot, a coop outro, a chapter's last map) shows its
-final split and time. The time starts as a new game's, since a demo doesn't say if the run started
-from a save. Coop levels count their whole demo, transition included. A demo you play on its own
-that isn't a challenge mode run shows no run timer.
+**Board** tab, show the **Fullgame timer** instead. Most board runs carry their timer's own count in
+their last demo, and then the time is the board's: each demo adds what the speedrun timer counted
+for it (a Vault save's start time, the Tube Ride's and Long Fall's fixed times, coop without the
+waits for your partner included), and the run ends on the time the board lists. A run without
+that count adds up its demos instead: each demo already played counts its whole length and the
+one playing adds its own time; loading between demos adds nothing, coop levels count their whole
+demo, and the time starts as a new game's. Either way, a new map's demo splits against your PB
+for the category, as a live run would, and the run's end (the moon shot, a coop outro, a
+chapter's last map) shows its final split and time. A demo you play on its own that isn't a
+challenge mode run shows no run timer.
 
 ## The HUD while you watch
 
