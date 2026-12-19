@@ -228,7 +228,7 @@ Any modpack loads in Practice and in Run mode. A modpack leaves the run verified
   the cubes' or the buttons'.
 
 Anything else, even one texture that isn't on the list or one `.vmt`, model, sound or collision
-file, needs the moderators' approval for the whole modpack. Such a modpack stays loaded in Run
+file, needs the moderators' approval for the whole modpack. A modpack with a collision file (`.phy`) never loads in Run mode, approved or not. Any other such modpack stays loaded in Run
 mode, and while it is the badge reads **Run · unverified modpack**. The pre-run check names it
 with a **Turn it off** button. The run can still be finished and submitted, and the boards show it
 as unverified. Allowed modpacks leave the badge as it is, and your demos record every modpack that

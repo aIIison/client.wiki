@@ -101,6 +101,9 @@ shows the `modpacks` folder in your file manager, and the page names it if you h
   name, in every mode. It still loads.
 
   ![A modpack row with the warning](images/modpacks-not-approved.png)
+- **Collision files stay out of runs.** A modpack with a collision file (`.phy`) never loads in
+  Run mode, approved or not. Its row says "Not loaded in Run mode: changes physics (file). It
+  loads in Practice mode." It loads normally in Practice.
 - **Only allowed textures keep a run verified.** A modpack the moderators haven't approved is
   fine in Run mode only if every file it holds, loose or inside a VPK, is a texture on the
   speedrun rules' [allowed texture list](https://rules.portal2.sr/textures/): a `.vtf` at exactly
