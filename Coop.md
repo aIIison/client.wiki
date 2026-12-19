@@ -258,6 +258,36 @@ The run-finished panel's **Splits** tab shows the same pills.
 
 ![Coop splits with a pill per player](images/coop-split-pills.png)
 
+## With a recorded partner
+
+When you practise a coop chamber with a [recorded partner](Practice-mode#a-recorded-partner), the
+**Recorded partner** HUD element at the top of the screen says how you and the partner line up. It
+shows only in Practice mode, and only while it has something to say. Each line fades out on its
+own. The dot before a line is the colour of the robot it's about.
+
+- **At a meeting point** (an airlock or the exit), the point's name and how much earlier or later
+  you got there than the recording's runner did, like a split's delta: blue for earlier, orange
+  for later.
+- **Partner in 1.20**: you got there first. It counts down until the partner arrives. If the
+  partner is stuck waiting on something you skipped, it counts down to the moment the partner
+  catches up.
+- **Partner waits for your portal** (or your press, the way open, the object): the partner has
+  waited 10 seconds for something its run needed from you.
+- **Waited for your portal 0.40**: that wait is over, and this is how long it took. Waits under
+  0.10 aren't shown.
+- **Partner caught up**: you went on to the next meeting point, so the partner faded out and
+  back in there.
+
+The meeting point, the finished wait and the catch-up lines go after 3 seconds. Like every HUD
+element, you can move it or hide it in the [HUD editor](The-HUD-and-the-HUD-editor).
+
+![The Recorded partner element: early at an airlock, late after a wait, and a catch up](images/partner-sync-hud.png)
+
+When the chamber is done, the run-finished panel's **Splits** tab lists the meeting points under
+your splits. Each has your time, the recording's time and the delta. The partner's waits before
+each point show as pills in its colour, such as "Portal 0.50" (see
+[Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost#splits)).
+
 The PB, the golds and the sum of best count these checkpoints, and each player also keeps best
 segments of their own, from the last checkpoint both had passed.
 
