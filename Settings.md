@@ -527,8 +527,8 @@ In a coop chamber. See [Practice mode](Practice-mode#a-recorded-partner).
 | **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
 
 #### Coop
-In coop: online coop and Solo Co-op. Load delay goes back to 0 when the game restarts or a single
-player map loads.
+In coop: online coop and Solo Co-op. Load delay goes back to 0 when the coop session ends (leaving
+for the menu, or the partner going back to the lobby); a level change or restart keeps it.
 
 | Row | What it does |
 |---|---|
