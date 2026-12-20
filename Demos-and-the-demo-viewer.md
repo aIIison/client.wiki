@@ -172,6 +172,8 @@ seek bar you can click. The buttons:
 | **Play** / **Pause** | Space | Plays or pauses |
 | **+5 s** | Right arrow | Forward five seconds |
 | **Frame** | F | One frame forward, and pauses (two ticks in a single-player demo) |
+| **Previous** / **Next** | P / N | A full game or chapter run's demos: the run's demo before or after this one |
+| **Maps** | M | A full game or chapter run's demos: opens the map selector (see below) |
 | **Slower** / **Faster** | Down / Up arrow | Changes the speed, shown between them |
 | **Blue: name** / **Orange: name** | B | A coop run from a board: switches to that player's side |
 | **Hide bar** | C | Fades out only the bar; the HUD stays, and its bottom elements move back down. **C** brings it back |
@@ -191,6 +193,23 @@ until you answer.
 In a single-player demo every jump (the seek bar, **-5 s**, **+5 s**, **Start** and **Frame**) lands
 on a tick that keeps the demo smooth, so it may land a tick away from where you clicked, and plays
 on as smoothly as from the start.
+
+### Moving through a run's demos
+
+When a full game or chapter run's demos play from the [Fullgame](Fullgame) screen's **Board** tab,
+**Previous** and **Next** play the run's demo before or after the one you are watching, from its
+start. **Maps** (M) opens a list over the bar: the run's maps in order, each with the split the
+Fullgame timer shows for it. A map the runner played in several demos (a save reload, or a map
+split across demos) lists each of its demos under it, in the order they were recorded, with its
+length. The demo playing is marked. Click a map to play its first demo, or a demo to play that one;
+**M** or **Esc** closes the list.
+
+![The map selector over a run's demos](images/demo-maps.png)
+
+Moving to another demo isn't leaving: the run goes on from the demo you picked, on to the next one
+when it ends. The Fullgame timer starts the demo at the run's time up to there, with the splits
+before it. **Previous demo** and **Next demo** are also on the Controls page under **Demos**, for a
+key of your own.
 
 Switching sides goes on from the same moment, paused or not, at the same speed. The other player's
 demo downloads while you watch; if it isn't there yet, the run plays on until it is, and the bar
