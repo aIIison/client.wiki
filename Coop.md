@@ -271,21 +271,28 @@ own. The dot before a line is the colour of the robot it's about.
 - **Partner in 1.20**: you got there first. It counts down until the partner arrives. If the
   partner is stuck waiting on something you skipped, it counts down to the moment the partner
   catches up.
-- **Partner waits for your portal** (or your press, the way open, the object): the partner has
-  waited 10 seconds for something its run needed from you.
-- **Waited for your portal 0.40**: that wait is over, and this is how long it took. Waits under
-  0.10 aren't shown.
+- **Partner waiting for your portal**: the partner has waited 10 seconds for something its run
+  needed from you. It says what for: your portal, the door, the fizzler, your press, the cube,
+  you (at an airlock or the exit), you to get in place, you to come through (when it holds
+  something open for you), you to pass, your bridge, your funnel, or the gel.
+- **Waited 0.40 for your portal**: that wait is over, and this is how long it took ("to let you
+  through" when it was holding something open for you). Waits under 0.10 aren't shown.
+- **Partner didn't wait for your portal**: a move of its run that came in the air, after its last
+  action, so a real partner couldn't have waited for you either. It shows once, when the move
+  comes.
 - **Partner caught up**: you went on to the next meeting point, so the partner faded out and
   back in there.
 
-The meeting point, the finished wait and the catch-up lines go after 3 seconds. Like every HUD
+The meeting point, the finished wait, the missed-wait and the catch-up lines go after 3 seconds.
+In **Exact playback** (see [Practice mode](Practice-mode#a-recorded-partner)) the partner never
+waits, so only the meeting points show. Like every HUD
 element, you can move it or hide it in the [HUD editor](The-HUD-and-the-HUD-editor).
 
 ![The Recorded partner element: early at an airlock, late after a wait, and a catch up](images/partner-sync-hud.png)
 
 When the chamber is done, the run-finished panel's **Splits** tab lists the meeting points under
 your splits. Each has your time, the recording's time and the delta. The partner's waits before
-each point show as pills in its colour, such as "Portal 0.50" (see
+each point show as pills in its colour, such as "Portal 0.50" (Door, Fizzler, Press, Object, Join, Position, Hold, Pass, Bridge, Funnel and Gel are the others) (see
 [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost#splits)).
 
 The PB, the golds and the sum of best count these checkpoints, and each player also keeps best

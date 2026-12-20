@@ -36,7 +36,7 @@ need to be online the first time.
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
 
 **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the same choice as in
-*Session settings*), **Partner timing** (Meeting points or Strict, the same as in *Session
+*Session settings*), **Partner timing** (Adapts to you or Exact playback, the same as in *Session
 settings > Recorded partner*), the
 **Run** the partner replays
 (its runners, and whether it's the world record or its place on the board), its **Time**, and how
@@ -66,20 +66,23 @@ to the other robot.
   carrying that gets left behind, for example when it's moved through a portal ahead of it, is
   put back in its hands. On Fling Crushers it opens the first door with its own two quick presses,
   as its runner did, and you don't need to press anything.
-- It meets you where a real partner would: in each airlock, at the team door and at the exit.
-  If you're late, it waits for you there, and when you're both in, it plays on from the run's
-  meeting, so the rest of the chamber stays in step with you. Between meeting points it waits only
-  for what its run needed from you: your portals it went through, a door or fizzler your button
-  opens, your half of a two-lever press, or an object you carried to it. If you're faster, it
-  doesn't hurry: when you're in a meeting point first, you wait for it. If you took another way
-  and are waiting at the next meeting point while it still waits for something you skipped, after
-  a second it fades out and back in there. The **Recorded partner** element at the top of the HUD
-  shows all of this as you play: how early or late you were at each meeting point, when the
-  partner gets there, what it waits for and when it caught up (see
-  [Coop](Coop#with-a-recorded-partner)). When the chamber is done, the run-finished panel shows
-  the time it waited (see [Challenge mode](Challenge-mode)).
-- **Partner timing** sets this: **Strict** (the default), where the partner ignores you and
-  plays its run on its own time, for timing drills, or **Meeting points** as above.
+- It plays its run on its own time and waits only where its run needed you: your portals it
+  went through, a door or fizzler your button opens, your half of a two-lever press, an object
+  you carried to it, you in place for a stand or a touch, or you at an airlock, team door or the
+  exit. It never goes through something that isn't open, and it keeps what you still need: it
+  holds a door or portal open until you've come through. If you do those things when its run
+  did, it never slows. If you're late, it slows to a stop just before and goes on once you've
+  done your part, so the rest of the chamber stays in step with you. If you're faster, it doesn't
+  hurry: you wait for it. If you took another way and are waiting at the next airlock while it
+  still waits for something you skipped, after a second it fades out and back in there. The
+  **Recorded partner** element at the top of the HUD shows all of this as you play: how early or
+  late you were at each meeting point, when the partner gets there, what it waits for and when
+  it caught up (see [Coop](Coop#with-a-recorded-partner)). When the chamber is done, the
+  run-finished panel shows the time it waited (see [Challenge mode](Challenge-mode)).
+- **Partner timing** sets this, with two choices: **Adapts to you** (the default) as above, or
+  **Exact playback**, where the partner repeats its run tick for tick and never waits, for timing
+  drills. In Exact playback no wait line, cue or catch-up ever shows. A change takes effect at
+  the next level start.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
 - **Retry from meeting point** takes you both back to where you last met: the chamber's start, or
