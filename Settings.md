@@ -328,19 +328,23 @@ first map go away, until the attempt is over. Once the run is reset or finished 
 the rows from the main menu again.
 
 The rows come in four groups: **Shape**, **Size**, **Colour** and **Portal indicator**. Sizes are
-in pixels and take fractions, such as a thickness of 0.5. Settings from before this layout
-(Opacity, Centre dot, Crosshair picture, Hide the portal indicator, Portal indicator pictures)
-are moved into the rows below the first time the client starts, places included, so your setup
-looks the same.
+in pixels and take fractions, such as an arm length of 2.5. Settings from before this layout
+(Opacity, Centre dot, Crosshair picture, Hide the portal indicator, Portal indicator pictures,
+Size mode, Window height) are moved into the rows below the first time the client starts, places
+included, so your setup looks the same: a Window height becomes the **Crosshair size** that looks
+the same with **Scale with resolution** on, and a thickness between the half-pixel steps moves to
+the nearest one.
+
+![The Crosshair section: Shape, Size with Scale with resolution and Crosshair size, Colour, Portal indicator](images/settings-crosshair.png)
 
 | Row | What it does |
 |---|---|
 | **Custom crosshair** | Draws your crosshair in place of the game's four dots. In Solo Co-op, with both views on the screen, each robot's view draws its own crosshair and portal indicator, shapes or pictures, centred in that view and from that robot's own gun; both use the same settings |
-| **Crosshair style** | Classic (four arms round a gap), Classic with a centre dot, T (no top arm), T with a centre dot, or Dot; or a PNG file from the `crosshairs` folder, listed by name, drawn in place of the shapes, centred, at its own pixel size (up to 256 a side). A picture takes the **Colour** and **Outline**: a white or grey picture comes out in the colour, and with the colour left white a coloured picture keeps its own colours. A file you add shows in the list within a second while Settings is open from the main menu. A file that isn't a usable PNG gives a message, and the shapes are drawn instead |
-| **Size mode** | **Pixels** (the default): the sizes are exact pixels on any window. **Scale with resolution**: the sizes are pixels on a window as high as **Window height** (1080 while it is 0), and grow and shrink with your window, so the crosshair looks the same at any resolution |
-| **Window height** | The game draws its crosshair at the same pixel size on every window, so it looks smaller on a taller one. Set a window height (0 to 4320, 0 by default: the stock size) and the game's crosshair is drawn as big, next to your window, as it is on a window that high: 1080 on a 1440p screen gives the 1080p look. With **Scale with resolution** your own crosshair and indicator follow it too. The - and + buttons step through common window heights (480, 720, 768, 900, 1080, 1200, 1440, 1600, 2160, 2880 and 4320); any height can be typed. The game's dots move apart with it but stay one pixel each |
+| **Crosshair style** | Classic (four arms round a gap), Classic with a centre dot, T (no top arm), T with a centre dot, or Dot; or a PNG file from the `crosshairs` folder (up to 256 pixels a side), listed by name, drawn in place of the shapes, centred, **Crosshair size** pixels across. A picture takes the **Colour** and **Outline**: a white or grey picture comes out in the colour, and with the colour left white a coloured picture keeps its own colours. A file you add shows in the list within a second while Settings is open from the main menu. A file that isn't a usable PNG gives a message, and the shapes are drawn instead |
+| **Scale with resolution** | Off (the default): every size in this section is exact screen pixels, the same on any window. On: every size is in 1080p pixels and grows and shrinks with your window's height, so the crosshair looks the same at any resolution (on a 1440p screen, 3 pixels become 4). It applies to the game's crosshair, a picture, your shapes and the portal indicator alike |
+| **Crosshair size** | How many pixels across the game's crosshair, and a crosshair picture, are drawn (0 to 256, steps of 1). 21 by default, the game's own size: its four dots sit 10 pixels each way of the centre. The game's dots move apart with it but stay one pixel each, and its portal brackets grow with it. A picture is drawn this wide, its height in proportion. 0 leaves the game's crosshair as the game draws it and a picture at its own size. Your own shapes keep their **Arm length**, **Gap** and **Thickness** |
 | **Arm length**, **Gap** | In pixels: 6 and 3 by default, in steps of 0.5 |
-| **Thickness** | In pixels: 2 by default, 0.25 to 16 in steps of 0.25 |
+| **Thickness** | In pixels: 2 by default, 0.5 to 16 in steps of 0.5 |
 | **Outline** | A black border this many pixels wide (0 to 4, 1 by default, in steps of 0.25), so the crosshair shows on any wall. A picture gets it too; set 0 for a picture that has its own |
 | **Scaling** | **Smooth** (the default): a fraction of a pixel is drawn soft, the part of the pixel it covers, and pictures scale smoothly. **Point**: every edge on a whole pixel, crisp, and pictures and picture sets scale pixel by pixel |
 | **Colour** | Picked from the swatch, or typed as `#RRGGBB`, white by default; `#00FF00` is green. Add two digits for the opacity, `#RRGGBBAA`: `#00FF0080` is half-seen green, `00` unseen, `FF` solid. Anything else keeps the default. It tints a crosshair picture too; white keeps the picture's own colours |
