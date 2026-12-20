@@ -79,8 +79,14 @@ screen says "Solo Co-op runs can't start from the client yet."
 
 A category speedrun.com has a full game board for (**Single Player: No SLA** and **SLA**, the
 three **Cooperative** categories and **Solo Co-op**) has a **Board** tab on its card (B). Your PB,
-sum of best and attempts fold into one line above the board's top 100 runs: place, runners, time,
-date, and on the right each run's buttons. Esc goes back to **Your runs**.
+sum of best and attempts fold into one line above the board's runs: place, runners, time, date,
+and on the right each run's buttons. Esc goes back to **Your runs**.
+
+The board shows its first 100 runs, and the rest come in as you scroll: near the end of the list the
+next 100 load, with a "Loading more runs…" line under the last run, until the whole board is there.
+If a part can't load, that line says so with a **Retry** button.
+
+![The next runs loading under the board's first 100](images/guide-fullgame-board-more.png)
 
 | Button | What it does |
 |---|---|
