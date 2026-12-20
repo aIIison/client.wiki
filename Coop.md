@@ -290,6 +290,10 @@ element, you can move it or hide it in the [HUD editor](The-HUD-and-the-HUD-edit
 
 ![The Recorded partner element: early at an airlock, late after a wait, and a catch up](images/partner-sync-hud.png)
 
+The waiting lines, for a portal, a door, you at an airlock, you to come through, and a missed wait:
+
+![The Recorded partner element waiting for your portal, the door, you, and you to come through, and a missed wait](images/partner-sync-waits.png)
+
 When the chamber is done, the run-finished panel's **Splits** tab lists the meeting points under
 your splits. Each has your time, the recording's time and the delta. The partner's waits before
 each point show as pills in its colour, such as "Portal 0.50" (Door, Fizzler, Press, Object, Join, Position, Hold, Pass, Bridge, Funnel and Gel are the others) (see
