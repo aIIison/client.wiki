@@ -251,7 +251,9 @@ The end of Video's **Quality** section has two rows, **Fullbright** and **Fullbr
 | Row | What it does |
 |---|---|
 | **Fullbright** | Lights every surface a little, so dark rooms are easier to see. Off by default. Allowed in runs |
-| **Fullbright brightness** | How much light it adds, 0 to 1, 0.1 by default. It acts only while **Fullbright** is on |
+| **Fullbright brightness** | How much light it adds, 0 to 1, 0.05 by default. It acts only while **Fullbright** is on |
+
+Both rows are also in the pause menu's [Session settings](Settings#session-settings-panel), in the Run section: the same settings, saved the same way. The brightness shows there only while **Fullbright** is on.
 
 The row changes the game's lighting only while it is on. Switching it off, or quitting the game,
 puts your own lighting back, so the game's own config never keeps it. Like any switch it can be
@@ -458,7 +460,7 @@ sections fade in under it. Sections fade in and out as you switch.
 
 **Most rows here last until the game restarts.** A section whose tools start at their default every
 time you start the game says so under its heading. The rows that are also in Settings (Compare
-against, Ghost, Restart behind PB pace, Auto-restart margin, Auto demos, Always show partner's view)
+against, Ghost, Restart behind PB pace, Auto-restart margin, Auto demos, Fullbright, Fullbright brightness, Always show partner's view)
 and the preferences that belong to a tool (Practice timescale, the loop splits, the recorded
 partner's options, Guest bookmarks) are saved and keep their value.
 
