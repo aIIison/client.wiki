@@ -18,20 +18,23 @@ Pick a category with the up and down arrows. Each row shows your PB or "No PB ye
 **Chapter 1 SLA** to **Chapter 9 SLA** categories. SLA times menuing, and the client's own menu
 makes those times differ from the stock game's.
 
-The **Selected category** card shows your **Personal best**, **Sum of best** and **Attempts**.
+The selected category has one card, laid out like a chamber's on the
+[challenge mode screen](Challenge-mode): its name, the **Your runs** and **Board** tabs, the
+**Start** choice, and **Play**, **Practice** and **Continue** at the bottom whichever tab is open.
 
-**Stats** (S) opens the category's attempt stats in place of the cards: **Attempts**, **Finished**,
-**Finish rate**, the **Median** of your last 64 finished runs (at most), your **Best time** and
-**Where attempts end**: your reset runs by the chapter split they were heading for, with the one
-you reset in most highlighted.
-They follow the category you pick. **Close** (Esc) goes back to the cards. A chapter's stats are
-those of the setups it starts with now, like its PB.
+**Your runs** shows your **Personal best**, **Sum of best** and **Attempts**, then the category's
+attempt stats under **All attempts**: **Attempts**, **Finished**, **Finish rate**, the **Median**
+of your last 64 finished runs (at most), your **Best time** and **Where attempts end**: your reset
+runs by the chapter split they were heading for, with the one you reset in most highlighted.
+They follow the category you pick. A chapter's stats are those of the setups it starts with now,
+like its PB.
 
 ## Starting a run
 
-**Play** (Enter) starts the category in the current mode, and **Practice** (P) in Practice mode.
-**Continue** (C) loads the game's newest save in the current mode. The line under it names that
-save ("Quicksave", "Autosave" or the save's file name) and how old it is.
+**Play** (Enter) starts the category in Run mode, whichever mode you were in, and **Practice** (P)
+in Practice mode. **Continue** (C) loads the game's newest save and keeps the mode you are in. The
+line above the buttons names that save ("Quicksave", "Autosave" or the save's file name) and how
+old it is.
 
 ### The start, and the bundled saves
 
@@ -75,8 +78,9 @@ screen says "Solo Co-op runs can't start from the client yet."
 ![The Board tab on Cooperative: All Main Courses](images/guide-fullgame-board.png)
 
 A category speedrun.com has a full game board for (**Single Player: No SLA** and **SLA**, the
-three **Cooperative** categories and **Solo Co-op**) has a **Board** tab beside its card (B). It
-shows the board's top 100 runs: place, runners, time, date, and on the right each run's buttons.
+three **Cooperative** categories and **Solo Co-op**) has a **Board** tab on its card (B). Your PB,
+sum of best and attempts fold into one line above the board's top 100 runs: place, runners, time,
+date, and on the right each run's buttons. Esc goes back to **Your runs**.
 
 | Button | What it does |
 |---|---|
@@ -141,7 +145,7 @@ Each file gets its own page, with a tab per file when there are several:
   start against a new game), a warning says so. Times are imported as they are.
 - **Import** (**Import all** with several files) brings in each file's PB and its splits, your
   best segments, your finished runs as PB history and every attempt with where it was reset, so
-  the stats card's reset map, median and attempt counts include them. A long history is built
+  the stats' reset map, median and attempt counts include them. A long history is built
   in the background with a progress bar. Game Time is used when the file has it, Real Time
   otherwise.
 

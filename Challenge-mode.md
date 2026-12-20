@@ -78,7 +78,7 @@ They are the same switches as in *Settings* (*Timer & splits* and *Demos & board
 
 **Buttons.**
 
-- **Play** (Enter) starts the chamber in the current mode. For a coop chamber it opens the
+- **Play** (Enter) starts the chamber in Run mode, whichever mode you were in. For a coop chamber it opens the
   [coop lobby](Coop) to invite a partner.
 - **Practice** (P) starts the chamber in [Practice mode](Practice-mode).
 - **Watch PB demo** (W) plays your best run's demo: the one on the boards when that run is faster than
