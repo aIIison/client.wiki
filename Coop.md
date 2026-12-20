@@ -284,7 +284,7 @@ own. The dot before a line is the colour of the robot it's about.
   back in there.
 
 The meeting point, the finished wait, the missed-wait and the catch-up lines go after 3 seconds.
-In **Exact playback** (see [Practice mode](Practice-mode#a-recorded-partner)) the partner never
+In **Exact** (see [Practice mode](Practice-mode#a-recorded-partner)) the partner never
 waits, so only the meeting points show. Like every HUD
 element, you can move it or hide it in the [HUD editor](The-HUD-and-the-HUD-editor).
 

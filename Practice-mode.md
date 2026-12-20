@@ -36,7 +36,7 @@ need to be online the first time.
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
 
 **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the same choice as in
-*Session settings*), **Partner timing** (Adapts to you or Exact playback, the same as in *Session
+*Session settings*), **Partner timing** (Adaptive or Exact, the same as in *Session
 settings > Recorded partner*), the
 **Run** the partner replays
 (its runners, and whether it's the world record or its place on the board), its **Time**, and how
@@ -79,9 +79,9 @@ to the other robot.
   late you were at each meeting point, when the partner gets there, what it waits for and when
   it caught up (see [Coop](Coop#with-a-recorded-partner)). When the chamber is done, the
   run-finished panel shows the time it waited (see [Challenge mode](Challenge-mode)).
-- **Partner timing** sets this, with two choices: **Adapts to you** (the default) as above, or
-  **Exact playback**, where the partner repeats its run tick for tick and never waits, for timing
-  drills. In Exact playback no wait line, cue or catch-up ever shows. A change takes effect at
+- **Partner timing** sets this, with two choices: **Adaptive** (the default) as above, or
+  **Exact**, where the partner repeats its run tick for tick and never waits, for timing
+  drills. In Exact no wait line, cue or catch-up ever shows. A change takes effect at
   the next level start.
 - It follows the level's time: after a savestate load it is where the run was at that moment, and a
   restart starts it again. When the run ends, it stands still.
