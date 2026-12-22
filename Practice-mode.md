@@ -36,7 +36,8 @@ need to be online the first time.
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
 
 **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the same choice as in
-*Session settings*), **Partner timing** (Adaptive or Exact, the same as in *Session
+*Session settings*; changing it there while a partner is on starts the chamber again with you as
+the other robot), **Partner timing** (Adaptive or Exact, the same as in *Session
 settings > Recorded partner*), the
 **Run** the partner replays
 (its runners, and whether it's the world record or its place on the board), its **Time**, and how
