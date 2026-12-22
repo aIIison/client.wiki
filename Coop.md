@@ -283,11 +283,13 @@ its own. The dot before a line is the colour of the partner's robot.
 | **Partner keeps this for you** | You still need its portals, bridge, funnel, door, cube or the partner itself |
 | **Partner waits for your jump** | It does its part during your flight |
 | **Partner waiting for your press** | Something else its run needed: your press, the cube, the fizzler, the gel, a bridge, one portal, or you to pass. It shows after 10 seconds |
-| **Partner fell. It comes back.** | Its jump broke. It goes back to where it jumped off |
+| **Partner fell:** and why | *no portals*, *you were in its way*, *the door was shut*, *a bridge was in its way*, *nothing to stand on* or *no funnel*. It stays down until you restart or load a savestate |
 
-The partner stands until what it needs is there; nothing moves it on. When it goes on, **Waited 0.50
-for your portal** says how long that took ("to let you through" when it kept something for you),
-for 3 seconds. Waits under 0.10 aren't shown.
+![The Recorded partner element at a shut door, with you in its way, keeping something for you, waiting for your jump, and after a fall](images/partner-sync-waits.png)
+
+A waiting partner stands until what it needs is there; nothing else moves it on. When it goes on,
+**Waited 0.50 for your portal** says how long that took ("to let you through" when it kept
+something for you), for 3 seconds. Waits under 0.10 aren't shown.
 
 ![The Recorded partner element after a wait for your portal](images/partner-sync-hud.png)
 

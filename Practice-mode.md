@@ -68,15 +68,16 @@ The partner plays its run with a body, like a player beside you.
 - **It times itself to you**: what its run did while the other player was in the air, such as
   catching them with a portal, it does at the same point of your flight. It jumps, or throws you
   something, only once you are in place.
-- **It can fall.** Take away the portal or bridge it is jumping to and it falls for real. Then it
-  fades out and comes back to where it jumped off. It doesn't put back what you missed: in
-  challenge mode, restart.
+- **It can fall.** Take away the portal or bridge it is jumping to and it falls for real. It
+  stays where it lands, and the HUD says what was missing. Restart, or load a savestate, to bring
+  it back.
 - **It only plays its run's route.** You can do your part later than the run's player did, but it has
   to be the same part. On another route the partner stands and says what it needs.
 
-If you do your part when the run's player did, it never waits. If you're faster, it doesn't hurry:
-you wait for it. When the chamber is done, the run-finished panel shows how long it waited, and
-its **Splits** tab lists each wait (see
+If you do your part when the run's player did, you won't notice it wait: it goes on within a few
+hundredths of a second. Only on Catapult Catch does it stand for about two seconds. If you're faster,
+it doesn't hurry: you wait for it. When the chamber is done, the run-finished panel shows how long
+it waited, and its **Splits** tab lists each wait (see
 [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost#splits)).
 
 ### Exact
