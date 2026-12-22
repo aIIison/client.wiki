@@ -523,7 +523,8 @@ The **Restart segment** button on this section starts the segment you are loopin
 | **Loop between bookmarks** | Loops between two bookmarks while on, the same as its key |
 
 #### Recorded partner
-In a coop chamber. See [Practice mode](Practice-mode#a-recorded-partner).
+In a coop chamber. Outside challenge mode the **Recorded partner** switch is locked, since a recorded
+partner needs challenge mode. See [Practice mode](Practice-mode#a-recorded-partner).
 
 | Row | What it does |
 |---|---|

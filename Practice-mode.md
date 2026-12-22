@@ -15,7 +15,7 @@ run](What-counts-as-a-legal-run).
   as Solo Co-op (both robots on your screen) unless you're hosting a coop game, where it starts
   with your partner. The **Challenge mode** switch beside the chamber starts it in challenge
   mode, with the challenge mode timer; it stays as you leave it. Off, the chamber starts as in
-  the story. **Edit triggers** starts the chamber the same way and opens its
+  the story, without the challenge mode timer on the HUD. **Edit triggers** starts the chamber the same way and opens its
   [trigger editor](#trigger-view-and-trigger-editor) once you are in. The
   [viewsnap route editor](Viewsnaps#your-own-routes) opens from **Edit viewsnaps** on the Practice
   tools heading of Session settings. Going back to a chamber
@@ -28,14 +28,17 @@ run](What-counts-as-a-legal-run).
 A coop chamber on the **Practice** screen also has a **Start** choice: **Alone** or **With
 recorded partner** (**Tab** switches it), and **Start in practice** (Enter) starts the one picked. The
 choice stays as you leave it.
-With a recorded partner, the chamber starts as Solo Co-op in challenge mode, whatever the switch
-says, and the other robot replays the partner of a board run: the world record, or the run you
+
+A recorded partner needs the **Challenge mode** switch on: with it off, **With recorded partner**
+can't be picked and the chamber starts alone. Your choice comes back when you switch it on.
+
+With a recorded partner, the chamber starts as Solo Co-op in challenge mode, and the other robot replays the partner of a board run: the world record, or the run you
 picked with **Practice with this partner** (below). Its demo downloads from the boards, so you
 need to be online the first time.
 
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
 
-**Recorded partner** shows what you'll get: **You play** (Blue or Orange, the same choice as in
+With **Challenge mode** on, **Recorded partner** shows what you'll get: **You play** (Blue or Orange, the same choice as in
 *Session settings*; changing it there while a partner is on starts the chamber again with you as
 the other robot), **Partner timing** (Adaptive or Exact, the same as in *Session
 settings > Recorded partner*), the

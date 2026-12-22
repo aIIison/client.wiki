@@ -114,7 +114,8 @@ at the top while you look at other chambers. Select the save status under the ch
 or press **I** to see what happens to the submission and why a run didn't count.
 See [What counts as a legal run](What-counts-as-a-legal-run).
 
-- **Pick a chamber.** Choose a chapter above the list on the left. Select a chamber to see
+- **Pick a chamber.** Choose a chapter above the list on the left: the single player chapters
+  after a single player chamber, the coop courses after a coop chamber. Select a chamber to see
   its leaderboard, then choose **Play** or press **Enter** with the list focused. You can
   also double-click a chamber to start it.
 - **Compare times.** Scroll the **Leaderboard** or jump to **My PB** or **WR**. Each gap
