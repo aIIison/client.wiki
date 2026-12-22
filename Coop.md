@@ -282,7 +282,7 @@ its own. The dot before a line is the colour of the partner's robot.
 | **Partner waits for you to be in place** | It jumps or throws once you are where the run's player was |
 | **Partner keeps this for you** | You still need its portals, bridge, funnel, door, cube or the partner itself |
 | **Partner waits for your jump** | It does its part during your flight |
-| **Partner waiting for your press** | Something else its run needed: your press, the cube, the fizzler or the gel. It shows after 10 seconds |
+| **Partner waiting for your press** | Something else its run needed: your press, the cube, the fizzler, the gel, a bridge, one portal, or you to pass. It shows after 10 seconds |
 | **Partner fell. It comes back.** | Its jump broke. It goes back to where it jumped off |
 
 The partner stands until what it needs is there; nothing moves it on. When it goes on, **Waited 0.50
