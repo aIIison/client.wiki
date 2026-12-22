@@ -266,35 +266,30 @@ and says the host picks the next chamber. Its **Restart** works for you too, as 
 
 ## With a recorded partner
 
-When you practise a coop chamber with a [recorded partner](Practice-mode#a-recorded-partner), the
-**Recorded partner** HUD element at the top of the screen says what the partner waits for. It
-shows only in Practice mode, and only while it has something to say. Each line fades in and out on
-its own. The dot before a line is the colour of the partner's robot.
+When you practise a coop chamber with a [recorded partner](Practice-mode#a-recorded-partner), it
+says in the chat what it waits for and why it fell, like a player beside you. Its lines carry its
+runner's name, also when you play Orange, in the colour of its robot. Only you see them: they are
+never sent to a server or another player.
 
 | Line | What it means |
 |---|---|
-| **Partner waits for your portals** | The portals its run went through here aren't there |
-| **Partner waits at a shut door** | It goes on when the door opens. Some doors need both of you |
-| **You are in the partner's way** | Step aside and it goes on |
-| **A bridge is in the partner's way** | A light bridge blocks its path |
-| **Partner has nothing to stand on** | What its run stood on (a bridge, a lift, a cube or you) isn't there |
-| **Partner waits for the funnel** | The funnel its run rode isn't there |
-| **Partner waits for you to be in place** | It jumps or throws once you are where the run's player was |
-| **Partner keeps this for you** | You still need its portals, bridge, funnel, door, cube or the partner itself |
-| **Partner waits for your jump** | It does its part during your flight |
-| **Partner waiting for your press** | Something else its run needed: your press, the cube, the fizzler, the gel, a bridge, one portal, or you to pass. It shows after 10 seconds |
-| **Partner fell:** and why | *no portals*, *you were in its way*, *the door was shut*, *a bridge was in its way*, *nothing to stand on* or *no funnel*. It stays down until you restart or load a savestate |
+| **Waiting for your portals** | The portals its run went through here aren't there |
+| **Waiting for the door** | It goes on when the door opens. Some doors need both of you |
+| **You're in my way** | Step aside and it goes on |
+| **A bridge is in my way** | A light bridge blocks its path |
+| **I have nothing to stand on** | What its run stood on (a bridge, a lift, a cube or you) isn't there |
+| **Waiting for the funnel** | The funnel its run rode isn't there |
+| **Waiting for you to get in place** | It jumps or throws once you are where the run's player was |
+| **Keeping this for you** | You still need its portals, bridge, funnel, door, cube or the partner itself |
+| **Waiting for your jump** | It does its part during your flight |
+| **Waiting for your press**, **the cube**, **the fizzler**, **the gel**, **your bridge** or **you to pass** | Something else its run needed. It says so after 10 seconds |
+| **Fell,** and why | *no portals*, *you were in my way*, *the door was shut*, *a bridge was in my way*, *nothing to stand on* or *no funnel*. It stays down until you restart or load a savestate |
 
-![The Recorded partner element at a shut door, with you in its way, keeping something for you, waiting for your jump, and after a fall](images/partner-sync-waits.png)
+![The partner's lines in the chat](images/partner-chat.png)
 
-A waiting partner stands until what it needs is there; nothing else moves it on. When it goes on,
-**Waited 0.50 for your portal** says how long that took ("to let you through" when it kept
-something for you), for 3 seconds. Waits under 0.10 aren't shown.
-
-![The Recorded partner element after a wait for your portal](images/partner-sync-hud.png)
-
-In **Exact** the partner never waits, so the element doesn't show. Like every HUD element, you can
-move it or hide it in the [HUD editor](The-HUD-and-the-HUD-editor).
+A waiting partner stands until what it needs is there; nothing else moves it on. It says each line
+once a wait, and nothing for waits under 0.10. In **Exact** it never waits, so it says nothing. With
+the HUD turned off the game's own chat is back, and the partner's lines don't show there.
 
 When the chamber is done, the run-finished panel's **Splits** tab lists the partner's waits under
 your splits (see

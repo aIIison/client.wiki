@@ -62,8 +62,7 @@ The partner plays its run with a body, like a player beside you.
   block you too.
 - **It waits when something is missing**: your portal, an open door, a bridge, a funnel, the floor,
   gel, your press or a cube you bring. It stands until that is there, then goes on. The
-  **Recorded partner** element at the top of the HUD says what it waits for (see
-  [Coop](Coop#with-a-recorded-partner)).
+  partner says in the chat what it waits for (see [Coop](Coop#with-a-recorded-partner)).
 - **It keeps what you need**: its portals, its bridge, its funnel or a door it holds open stay
   until you have used them.
 - **It times itself to you**: what its run did while the other player was in the air, such as
