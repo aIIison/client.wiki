@@ -156,6 +156,11 @@ back after a start that had none. A restart in the middle of a chamber pauses th
 the check is up, and lets it run again when you choose. Starts in **Practice** mode, and starts
 with nothing in the way, never stop here.
 
+Something that was only on earlier in the attempt or run (cheats, a changed game speed, a setting
+outside the rules) doesn't stop a start that begins a new one, such as **Restart**, because that
+start clears it. **Continue** on the Fullgame screen in the middle of a run goes on with the same
+run, so there the check still comes up.
+
 ## Which attempts count
 
 An attempt is saved, counts as a PB and may be submitted only when the badge had none of these at
