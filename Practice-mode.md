@@ -50,13 +50,50 @@ browser](Challenge-mode) (or the board on the finish screen) and press **Practic
 partner** next to that player's name. They become your recorded partner and **You play** switches
 to the other robot.
 
-- Every tick the partner is exactly where its runner was, moving as they moved, so it never
-  drifts off its run, and its jumps, flings and trips through portals look as they did in the run.
-  It looks, shoots portals and presses use with the same keys as in the run, from the same spot,
-  so its portals land where the run's did, unless the world has changed (your own portals in the
-  way, for example).
-- It never stands in you: where its run would put it inside you, it steps just beside you (or onto
-  you, or under you, whichever is nearest) and goes back to its run as soon as you're out of the way.
+**Partner timing** sets how it plays: **Adaptive** (the default) or **Exact**. A change takes effect
+at the next level start.
+
+### Adaptive
+
+The partner plays its run with a body, like a player beside you.
+
+- **What blocks a player blocks it**: a shut door, a light bridge across its path, or you. It can
+  block you too.
+- **It waits when something is missing**: your portal, an open door, a bridge, a funnel, the floor,
+  gel, your press or a cube you bring. It stands until that is there, then goes on. The
+  **Recorded partner** element at the top of the HUD says what it waits for (see
+  [Coop](Coop#with-a-recorded-partner)).
+- **It keeps what you need**: its portals, its bridge, its funnel or a door it holds open stay
+  until you have used them.
+- **It times itself to you**: what its run did while the other player was in the air, such as
+  catching them with a portal, it does at the same point of your flight. It jumps, or throws you
+  something, only once you are in place.
+- **It can fall.** Take away the portal or bridge it is jumping to and it falls for real. Then it
+  fades out and comes back to where it jumped off. It doesn't put back what you missed: in
+  challenge mode, restart.
+- **It only plays its run's route.** You can do your part later than the run's player did, but it has
+  to be the same part. On another route the partner stands and says what it needs.
+
+If you do your part when the run's player did, it never waits. If you're faster, it doesn't hurry:
+you wait for it. When the chamber is done, the run-finished panel shows how long it waited, and
+its **Splits** tab lists each wait (see
+[Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost#splits)).
+
+### Exact
+
+The partner repeats its recording tick for tick, for timing drills. It never waits: it goes on
+whether or not the door is open or your portal is there. You can't block it: where its run would
+put it inside you, it steps just beside you (or onto you, or under you, whichever is nearest) and
+goes back to its run as soon as you're out of the way.
+
+### In both
+
+- It moves as its runner moved, so it never drifts off its run, and its jumps, flings and trips
+  through portals look as they did in the run. It looks, shoots portals and presses use with the
+  same keys as in the run, from the same spot, so its portals land where the run's did, unless the
+  world has changed (your own portals in the way, for example).
+- It can't be killed: turrets, crushers and goo don't stop it. If its runner died in the run, it
+  comes back at the respawn as they did.
 - If the game can't place it on its run, there is no recorded partner: the chamber plays without
   one and a short notice says so.
 - What it does to the chamber happens as in its run: every button it pressed (by standing on it,
@@ -66,25 +103,8 @@ to the other robot.
   carrying that gets left behind, for example when it's moved through a portal ahead of it, is
   put back in its hands. On Fling Crushers it opens the first door with its own two quick presses,
   as its runner did, and you don't need to press anything.
-- It plays its run on its own time and waits only where its run needed you: your portals it
-  went through, a door or fizzler your button opens, your half of a two-lever press, an object
-  you carried to it, you in place for a stand or a touch, or you at an airlock, team door or the
-  exit. It never goes through something that isn't open, and it keeps what you still need: it
-  holds a door or portal open until you've come through. If you do those things when its run
-  did, it never slows. If you're late, it slows to a stop just before and goes on once you've
-  done your part, so the rest of the chamber stays in step with you. If you're faster, it doesn't
-  hurry: you wait for it. If you took another way and are waiting at the next airlock while it
-  still waits for something you skipped, after a second it fades out and back in there. The
-  **Recorded partner** element at the top of the HUD shows all of this as you play: how early or
-  late you were at each meeting point, when the partner gets there, what it waits for and when
-  it caught up (see [Coop](Coop#with-a-recorded-partner)). When the chamber is done, the
-  run-finished panel shows the time it waited (see [Challenge mode](Challenge-mode)).
-- **Partner timing** sets this, with two choices: **Adaptive** (the default) as above, or
-  **Exact**, where the partner repeats its run tick for tick and never waits, for timing
-  drills. In Exact no wait line, cue or catch-up ever shows. A change takes effect at
-  the next level start.
-- It follows the level's time: after a savestate load it is where the run was at that moment, and a
-  restart starts it again. When the run ends, it stands still.
+- After a savestate load it is where it was when you saved, and a restart starts it again. When the
+  run ends, it stands still.
 - It follows you from chamber to chamber: **Next chamber** on the run-finished panel, a chamber
   picked from the pause menu's chamber list or the game's own move to the next map each bring a
   partner for the new chamber, from that chamber's own run. A chamber whose run has no demo of the

@@ -529,7 +529,7 @@ In a coop chamber. See [Practice mode](Practice-mode#a-recorded-partner).
 |---|---|
 | **Recorded partner** | Starts the chamber again with a board run's partner as the other robot; off stops the partner |
 | **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one |
-| **Partner timing** | How the recorded partner keeps time with you: **Adaptive** (the default): the partner waits where its run needed you, and keeps what you still need. **Exact**: the partner repeats its run tick for tick and never waits, for timing drills. Also on the Practice screen |
+| **Partner timing** | How the recorded partner plays. **Adaptive** (the default): it has a body. It waits for what it needs from you and keeps what you still need, and you can block it. **Exact**: its recording, tick for tick, for timing drills. A change takes effect at the next level start. Also on the Practice screen |
 | **Partner pings and taunts** | The recorded partner pings, counts down and taunts where its runner did in the run (on by default) |
 
 #### Coop

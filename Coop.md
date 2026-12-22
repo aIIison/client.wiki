@@ -258,49 +258,42 @@ The run-finished panel's **Splits** tab shows the same pills.
 
 ![Coop splits with a pill per player](images/coop-split-pills.png)
 
-## With a recorded partner
-
-When you practise a coop chamber with a [recorded partner](Practice-mode#a-recorded-partner), the
-**Recorded partner** HUD element at the top of the screen says how you and the partner line up. It
-shows only in Practice mode, and only while it has something to say. Each line fades out on its
-own. The dot before a line is the colour of the robot it's about.
-
-- **At a meeting point** (an airlock or the exit), the point's name and how much earlier or later
-  you got there than the recording's runner did, like a split's delta: blue for earlier, orange
-  for later.
-- **Partner in 1.20**: you got there first. It counts down until the partner arrives. If the
-  partner is stuck waiting on something you skipped, it counts down to the moment the partner
-  catches up.
-- **Partner waiting for your portal**: the partner has waited 10 seconds for something its run
-  needed from you. It says what for: your portal, the door, the fizzler, your press, the cube,
-  you (at an airlock or the exit), you to get in place, you to come through (when it holds
-  something open for you), you to pass, your bridge, your funnel, or the gel.
-- **Waited 0.40 for your portal**: that wait is over, and this is how long it took ("to let you
-  through" when it was holding something open for you). Waits under 0.10 aren't shown.
-- **Partner didn't wait for your portal**: a move of its run that came in the air, after its last
-  action, so a real partner couldn't have waited for you either. It shows once, when the move
-  comes.
-- **Partner caught up**: you went on to the next meeting point, so the partner faded out and
-  back in there.
-
-The meeting point, the finished wait, the missed-wait and the catch-up lines go after 3 seconds.
-In **Exact** (see [Practice mode](Practice-mode#a-recorded-partner)) the partner never
-waits, so only the meeting points show. Like every HUD
-element, you can move it or hide it in the [HUD editor](The-HUD-and-the-HUD-editor).
-
-![The Recorded partner element: early at an airlock, late after a wait, and a catch up](images/partner-sync-hud.png)
-
-The waiting lines, for a portal, a door, you at an airlock, you to come through, and a missed wait:
-
-![The Recorded partner element waiting for your portal, the door, you, and you to come through, and a missed wait](images/partner-sync-waits.png)
-
-When the chamber is done, the run-finished panel's **Splits** tab lists the meeting points under
-your splits. Each has your time, the recording's time and the delta. The partner's waits before
-each point show as pills in its colour, such as "Portal 0.50" (Door, Fizzler, Press, Object, Join, Position, Hold, Pass, Bridge, Funnel and Gel are the others) (see
-[Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost#splits)).
-
 The PB, the golds and the sum of best count these checkpoints, and each player also keeps best
 segments of their own, from the last checkpoint both had passed.
 
 A guest's run-finished panel shows "Your host's time", since the host's game times the chamber,
 and says the host picks the next chamber. Its **Restart** works for you too, as the Restart key does.
+
+## With a recorded partner
+
+When you practise a coop chamber with a [recorded partner](Practice-mode#a-recorded-partner), the
+**Recorded partner** HUD element at the top of the screen says what the partner waits for. It
+shows only in Practice mode, and only while it has something to say. Each line fades in and out on
+its own. The dot before a line is the colour of the partner's robot.
+
+| Line | What it means |
+|---|---|
+| **Partner waits for your portals** | The portals its run went through here aren't there |
+| **Partner waits at a shut door** | It goes on when the door opens. Some doors need both of you |
+| **You are in the partner's way** | Step aside and it goes on |
+| **A bridge is in the partner's way** | A light bridge blocks its path |
+| **Partner has nothing to stand on** | What its run stood on (a bridge, a lift, a cube or you) isn't there |
+| **Partner waits for the funnel** | The funnel its run rode isn't there |
+| **Partner waits for you to be in place** | It jumps or throws once you are where the run's player was |
+| **Partner keeps this for you** | You still need its portals, bridge, funnel, door, cube or the partner itself |
+| **Partner waits for your jump** | It does its part during your flight |
+| **Partner waiting for your press** | Something else its run needed: your press, the cube, the fizzler or the gel. It shows after 10 seconds |
+| **Partner fell. It comes back.** | Its jump broke. It goes back to where it jumped off |
+
+The partner stands until what it needs is there; nothing moves it on. When it goes on, **Waited 0.50
+for your portal** says how long that took ("to let you through" when it kept something for you),
+for 3 seconds. Waits under 0.10 aren't shown.
+
+![The Recorded partner element after a wait for your portal](images/partner-sync-hud.png)
+
+In **Exact** the partner never waits, so the element doesn't show. Like every HUD element, you can
+move it or hide it in the [HUD editor](The-HUD-and-the-HUD-editor).
+
+When the chamber is done, the run-finished panel's **Splits** tab lists the partner's waits under
+your splits (see
+[Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost#splits)).

@@ -43,13 +43,12 @@ in decides for the whole attempt: switching mid-attempt changes it from the next
 In coop, each player also gets a pill on the split's row with their own delta against the same
 player in the comparison ([Coop](Coop#in-the-hud-and-the-finish-panel)).
 
-With a recorded partner, the run-finished panel's **Splits** tab also lists the chamber's
-**Meeting points** (its airlocks and the exit). Each shows your **Time** there, the **Recording**
-runner's time there, and the **Delta** between them, coloured like a split's. The partner's waits
-before each point show as pills under its name ("Portal 0.50"). During the chamber the same
-deltas show on the HUD ([Coop](Coop#with-a-recorded-partner)).
+With a recorded partner, the run-finished panel's **Splits** tab also lists the partner's waits
+under your splits, in order: what each was for (such as Portal, Door or Press), your **Time** when it
+was over and how long the partner **Waited**. Waits under 0.10 aren't listed. During the chamber
+the HUD shows them as they happen ([Coop](Coop#with-a-recorded-partner)).
 
-![Meeting points on the Splits tab](images/partner-sync-finish.png)
+![The partner's waits on the Splits tab](images/partner-sync-finish.png)
 
 The **Attempt** HUD element counts the attempt, your session best, your finished attempts and
 the segments your resets happened in.
