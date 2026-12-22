@@ -78,8 +78,7 @@ The partner plays its run with a body, like a player beside you.
   to be the same part. On another route the partner stands and says what it needs.
 
 If you do your part when the run's player did, you won't notice it wait: it goes on within a few
-hundredths of a second. Only on Catapult Catch does it stand for about two seconds. If you're faster,
-it doesn't hurry: you wait for it. When the chamber is done, the run-finished panel shows how long
+hundredths of a second. If you're faster, it doesn't hurry: you wait for it. When the chamber is done, the run-finished panel shows how long
 it waited, and its **Splits** tab lists each wait (see
 [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost#splits)).
 
@@ -96,6 +95,10 @@ goes back to its run as soon as you're out of the way.
   through portals look as they did in the run. It looks, shoots portals and presses use with the
   same keys as in the run, from the same spot, so its portals land where the run's did, unless the
   world has changed (your own portals in the way, for example).
+- The chamber goes as in its run too: the run starts as long after the load as that one did, so
+  droppers, lasers and moving panels are where they were then. The wait for it, up to about two
+  seconds, passes faster than normal. A cube or ball from a dropper falls, lands and rolls as it did
+  in the run.
 - It can't be killed: turrets, crushers and goo don't stop it. If its runner died in the run, it
   comes back at the respawn as they did.
 - If the game can't place it on its run, there is no recorded partner: the chamber plays without
