@@ -119,8 +119,7 @@ goes back to its run as soon as you're out of the way.
   default) lists the orange partner under its runner's name. Playing Orange, the blue partner keeps
   your Steam name there, as it does in any Solo Co-op game.
 - It pings, counts down and taunts where its runner did in the run, at the same moment. A ping
-  its runner aimed without a countdown lands where the run's view pointed. Turn them off with
-  **Partner pings and taunts**.
+  its runner aimed without a countdown lands where the run's view pointed.
 
 ## The tools
 
