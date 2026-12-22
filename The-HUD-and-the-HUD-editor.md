@@ -183,9 +183,9 @@ And each one has its own:
 | **Speed** | **Meter**, **Horizontal speed**, **Vertical speed**, **Meter full at** (the speed that fills the meter, 500 u/s by default) |
 | **Attempt** | **Attempt number**, **Session best**, **Finished**, **Resets**, **Reset segments** |
 | **Fullgame timer** | **Sum of best**, **Gold highlight** |
-| **Position** | **X**, **Y**, **Z**, **Decimal places** (0 to 3, 2 by default; Run mode shows at most 2, as the speedrun rules allow), **Point** (**Origin (feet)**, the default, or **Eye**: your view's height above your feet added, 64 units standing and 28 crouched), **Title**, **Axis labels**, **Layout** (**Column** or **Row**, all on one line) |
-| **Velocity** | **X**, **Y**, **Z**, and the same **Decimal places**, **Title**, **Axis labels** and **Layout** |
-| **Angles** | **Pitch**, **Yaw**, **Roll** (off by default), and the same **Decimal places**, **Title**, **Axis labels** and **Layout** |
+| **Position** | **X**, **Y**, **Z**, **Decimals** (0 to 9, the game's own full precision, 2 by default; Run mode shows at most 2, as the speedrun rules allow), **Point** (**Origin (feet)**, the default, or **Eye**: your view's height above your feet added, 64 units standing and 28 crouched), **Title**, **Axis labels**, **Layout** (**Column** or **Row**, all on one line) |
+| **Velocity** | **X**, **Y**, **Z**, and the same **Decimals**, **Title**, **Axis labels** and **Layout** |
+| **Angles** | **Pitch**, **Yaw**, **Roll** (off by default), and the same **Decimals**, **Title**, **Axis labels** and **Layout** |
 | **Performance** | **FPS** (on by default), **Frame time**, **1% low**, **Min / max**, **Input delay** (**Off**, **Average** or **With 1% high**; off by default), **Render time**, **Frame time graph**, **FPS graph**, **Input delay graph**, **Graph length** (2 to 10 s, 5 by default), **Frame time graph top** (20 ms by default), **FPS graph top** (300 by default), **Input delay graph top** (40 ms by default), **Title**, **Labels**, **Layout** |
 | **Jump stats** | **Speed gain**, **Takeoff speed**, **Distance**, **Height**, **Title**, **Labels**, **Layout** |
 | **Strafe sync** | **Title** |
