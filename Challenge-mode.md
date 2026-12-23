@@ -69,8 +69,8 @@ Under every tab, just above **Play**, are the run settings, always in view:
 | **Auto-restart when behind** | Restarts once you fall behind PB pace |
 | **Record demo** | Saves every attempt, keeps PBs forever |
 
-They are the same switches as in *Settings* (*Challenge mode* and *Demos & boards*) ("Ghost", "Restart when behind", "Record every attempt",
-"Compare against").
+They are the same switches as under **Run** in [Session settings](Settings#session-settings-panel), which also has how
+far behind **Restart when behind** waits for. **Record every attempt** is in *Settings > Demos & boards* too.
 
 **Buttons.**
 
@@ -99,7 +99,7 @@ The timer starts and stops by itself, from the game's ticks. Press your **Restar
 PBs are kept forever.
 
 If **Restart when behind** is on, the client restarts for you once you are behind your PB by the
-**How far behind** (0.5 seconds by default, set in *Settings > Challenge mode > Restarts*).
+**How far behind** (0.5 seconds by default, set in *Session settings > Run*).
 
 ## When you finish
 

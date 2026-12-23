@@ -18,7 +18,7 @@ this order, and so do the search results.
 | Group | Pages |
 |---|---|
 | **Game** | [Video](#video), [Audio](#audio), [Keys & mouse](#keys--mouse), [HUD & crosshair](#hud--crosshair) |
-| **Runs & practice** | [Challenge mode](#challenge-mode), [Full game](#full-game), [Coop](#coop), [Practice](#practice), [Viewsnaps](#viewsnaps), [Split triggers](#split-triggers), [Demos & boards](#demos--boards) |
+| **Runs & practice** | [Challenge mode](#challenge-mode), [Full game](#full-game), [Coop](#coop), [Viewsnaps](#viewsnaps), [Split triggers](#split-triggers), [Demos & boards](#demos--boards) |
 | **Client** | [Performance](#performance), [Mods & modpacks](#mods--modpacks), [Import](#import), [General](#general) |
 
 A page is one list of all its sections, with a heading over each, and the sections are listed
@@ -32,6 +32,10 @@ reading stays highlighted.
   included. It looks at a row's name, its old names, its description and its section, and every word
   you type has to appear somewhere ("hud scale" and "scale hud" find the same row). Matches are
   grouped by page, then by section; "No settings match your search." means nothing matched.
+- **What belongs to a map or a session is not in Settings**: the ghost, what you compare against, the takeover, the
+  recorded partner, the practice tools, Prevent EHM and the full game category. They are on the Practice screen, the
+  chamber's page in Challenge mode, the Full game screen and the [Session settings panel](#session-settings-panel). The
+  search finds them too, says where they are, and a click opens that screen from the main menu.
 - Click a match, or move to it with Tab or the arrow keys and press Enter, to open its page at its
   section. The row stays highlighted until you pick another section or page. Enter in the search
   box opens the first match. **Esc** clears the search; with no search, it goes back.
@@ -318,9 +322,7 @@ Every gameplay key, then **Your keys**, every bound key in one list.
 **Mouse sensitivity**, **Raw input** and **Invert mouse**.
 
 ### Movement
-**Slow walk speed** and **Funnel into portals**. **Funnel into portals** is the game's help that eases
-you into a portal you walk toward (on by default). A challenge mode run and Practice mode can switch
-it off; a full game run keeps it on (see [What counts as a legal run](What-counts-as-a-legal-run)).
+**Slow walk speed**.
 
 ### Custom actions
 Your own actions, made of settings, game options and one game action, each with its own key.
@@ -393,26 +395,14 @@ Under **Advanced**:
 | Row | What it does |
 |---|---|
 | **Timer** | Times challenge mode runs from the game's ticks, with splits and comparisons |
-| **Compare against** | What the splits and final time are measured against: **Personal best**, **Best segments**, **World record** or **Board run** ([details](Timer,-splits,-comparisons-and-the-ghost#comparisons)) |
 | **Game's own timer** | Shows the game's own Portals and Time panel in challenge mode chambers, next to the client's timer. Off by default |
 
-### Ghost
-| Row | What it does |
-|---|---|
-| **Ghost** | Races the run your splits compare against. Off by default |
-
-### Restarts
-| Row | What it does |
-|---|---|
-| **Restart when behind** | Restarts the chamber once you fall behind PB pace. Off by default |
-| **How far behind** | How many seconds behind your PB you must be for that restart (0 to 60, 0.5 by default). Shows only while **Restart when behind** is on |
-
 ## Full game
+The **Category** and how a **Single player** run starts are on the [Full game screen](Fullgame).
 
 ### Timer
 | Row | What it does |
 |---|---|
-| **Category** | The category runs are timed and kept under ([Fullgame](Fullgame)) |
 | **Autosplitter** | Splits fullgame runs automatically on map changes |
 | **Split per chapter** | Splits once per chapter instead of on every map change |
 | **Load removal** | Pauses the fullgame timer while the game loads |
@@ -420,7 +410,6 @@ Under **Advanced**:
 ### Where a run starts
 | Row | What it does |
 |---|---|
-| **Single player** | How Single Player and chapter 1 runs start: **New game**, **Container Ride save** or **Vault save** |
 | **Chapters start with betsrighter** | Chapters 2 to 9 start as they would in the middle of a full game run: the player takes no damage. A board variable on speedrun.com. On by default |
 | **Chapter 9 starts with crouch fly** | Chapter 9 starts with the funnel crouch fly a full game run carries over from Repulsion Polarity. A board variable on speedrun.com. On by default |
 
@@ -449,57 +438,7 @@ Under **Advanced**:
 |---|---|
 | **Seconds a chat line stays** | How long a chat line stays in the feed before it fades (1 to 60 seconds, 12 by default) |
 
-## Practice
-
-The practice rows. They are grey in Run mode, with a **Switch to Practice** button on their
-headings. The tools you use while playing are on the
-[Session settings panel](#session-settings-panel). See [Practice mode](Practice-mode).
-
-### Savestates and restarts
-| Row | What it does |
-|---|---|
-| **Instant savestates** | Whether the game runs with [instant savestates](Practice-mode#instant-savestates). Changing it restarts the game, with **Restart to change** on the row. A game started with them can't count for runs |
-| **Instant restarts** | In Practice, the Restart key puts you back at the level's start without a loading screen. Single player, with **Instant savestates** and about 400 MB of memory. On by default ([details](Practice-mode#instant-restarts)) |
-| **Time before the start** | How long before the door or elevator lets you go an instant restart puts you, for a prewalk: 1 to 15 seconds, 3 by default |
-
-### Tools
-| Row | What it does |
-|---|---|
-| **Route line** | A soft line shows where the run you compare against goes next, from where you are. It works in challenge mode with the ghost on or off, and is off in Run mode |
-| **Practice timescale** | The game's speed while **Timescale** is on (0.1 to 10, 0.5 by default). Saved |
-| **Show triggers** | Draws triggers and split zones in the world. Off at first |
-| **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
-
-### Takeover
-Play on from any point of the run you compare with ([Practice mode](Practice-mode#takeover)).
-
-| Row | What it does |
-|---|---|
-| **Take over at** | Where you take over: **Your point**, or one of the run's moments |
-| **Lead-in** | How many seconds of the run you see before the point (2 by default) |
-
-### Recorded partner
-| Row | What it does |
-|---|---|
-| **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one. Changing it while a partner is on starts the chamber again with you as the other robot |
-| **Partner timing** | How the recorded partner plays. **Adaptive** (the default): it has a body. It waits for what it needs from you and keeps what you still need, and you can block it. **Exact**: its recording, tick for tick, for timing drills. A change takes effect at the next level start. Also on the Practice screen |
-
-### Entity handles (EHM)
-**Prevent EHM** is a fix for the game's server, from SourceAutoRecord, which the rules recommend
-and allow in runs; setting up EHM on purpose is still practice only.
-
-| Row | What it does |
-|---|---|
-| **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen |
-
-Under **Advanced**:
-
-| Row | What it does |
-|---|---|
-| **Entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
-| **Serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM) |
-
-### Session settings panel
+## Session settings panel
 What you change while playing is not in Settings. Open **Session settings** in the pause menu (Esc
 in a level). The rows work as they do everywhere else: Enter switches a row, the arrows change a
 number, **Del** resets it, **Shift+Enter** opens its key and conditions, and **Esc** or **Back**
@@ -516,9 +455,7 @@ Run mode the practice sections are hidden**, and one line at the top says the pr
 Practice mode, with a **Switch to Practice** button. That button switches at once, never asks, and
 keeps the panel open, and the practice sections fade in.
 
-A row tagged **This session** lasts until the game restarts. The rows that are also in Settings and
-the preferences that belong to a tool (**Practice timescale**, the loop splits, the recorded
-partner's options, **Guest bookmarks**) are saved and keep their value.
+A row tagged **This session** lasts until the game restarts. Every other row is saved and keeps its value.
 
 The tools that act when you use them have rows too, so you can use them with no key bound. A tool's
 row shows what the tool is doing now and does exactly what its key does: press the key and the row
@@ -526,28 +463,37 @@ follows.
 
 ![Session settings in Practice mode: savestates and restarts, tools, takeover and loops](images/session-settings-tools.png)
 
-#### Savestates and restarts
+### Savestates and restarts
 | Row | What it does |
 |---|---|
 | **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate |
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use. The two buttons beside it save and load that bookmark |
-| **Instant savestates**, **Instant restarts**, **Time before the start** | As on the [Practice page](#savestates-and-restarts) |
+| **Instant savestates** | Whether the game runs with [instant savestates](Practice-mode#instant-savestates). Changing it restarts the game, with **Restart to change** on the row. A game started with them can't count for runs |
+| **Time before the start** | How long before the door or elevator lets you go an [instant restart](Practice-mode#instant-restarts) puts you, for a prewalk: 1 to 15 seconds, 3 by default. Also on the Practice screen |
 | **Guest bookmarks** | Only while you host online coop: lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
 | **Guest savestates** | Only while you host online coop: the same for your guest's savestates |
 
-#### Tools
+### Tools
 | Row | What it does |
 |---|---|
 | **Noclip** | Flies through walls while on, the same as the **Noclip** key |
 | **Timescale** | Plays at the practice timescale while on, the same as the **Timescale** key |
-| **Practice timescale**, **Route line**, **Show triggers**, **Show every map trigger** | As on the [Practice page](#tools) |
+| **Route line** | A soft line shows where the run you compare against goes next, from where you are. It works in challenge mode with the ghost on or off, and is off in Run mode |
+| **Practice timescale** | The game's speed while **Timescale** is on (0.1 to 10, 0.5 by default). Saved |
+| **Show triggers** | Draws triggers and split zones in the world. Off at first |
+| **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
 | **Editors** | **Triggers** and **Viewsnaps** open the [trigger editor](Practice-mode#trigger-view-and-trigger-editor) and the [route editor](Viewsnaps#your-own-routes) for the map you are playing |
 
-#### Takeover
-**Take over at** and **Lead-in**, as on the [Practice page](#takeover). The **Start** button on the
-heading starts a takeover.
+### Takeover
+Play on from any point of the run you compare with ([Practice mode](Practice-mode#takeover)). The **Start** button on
+the heading starts a takeover. Both rows are on the Practice screen too.
 
-#### Loops
+| Row | What it does |
+|---|---|
+| **Take over at** | Where you take over: **Your point**, or one of the run's moments |
+| **Lead-in** | How many seconds of the run you see before the point (2 by default) |
+
+### Loops
 The **Restart segment** button on this section starts the segment you are looping again.
 
 | Row | What it does |
@@ -557,38 +503,40 @@ The **Restart segment** button on this section starts the segment you are loopin
 | **Loop end split** | The split zone that ends a pass of **Loop between splits** |
 | **Loop between bookmarks** | Loops between two bookmarks while on, the same as its key |
 
-#### Recorded partner
+### Recorded partner
 In a coop chamber. Outside challenge mode the **Recorded partner** switch is locked, since a recorded
 partner needs challenge mode. See [Practice mode](Practice-mode#a-recorded-partner).
 
 | Row | What it does |
 |---|---|
 | **Recorded partner** | Starts the chamber again with a board run's partner as the other robot; off stops the partner |
-| **You play**, **Partner timing** | As on the [Practice page](#recorded-partner) |
+| **You play** | Your robot with a recorded partner: Blue (Atlas, the default) or Orange (P-body); the partner plays the other one. Changing it while a partner is on starts the chamber again with you as the other robot |
+| **Partner timing** | How the recorded partner plays. **Adaptive** (the default): it has a body. It waits for what it needs from you and keeps what you still need, and you can block it. **Exact**: its recording, tick for tick, for timing drills. A change takes effect at the next level start. Also on the Practice screen |
 
-#### Run
+### Run
 The run options of a chamber's panel (the CM browser's and the pause menu's *Select chamber*), so
 you can change them mid-session. A change in one place shows in the others.
 
 | Row | What it does |
 |---|---|
-| **Compare against** | As on the [Challenge mode page](#challenge-mode) |
-| **Ghost** | Races the run your splits compare against |
-| **Restart when behind**, **How far behind** | As on the [Challenge mode page](#challenge-mode). The seconds show only while the switch is on |
+| **Compare against** | What the splits and final time are measured against: **Personal best**, **Best segments**, **World record** or **Board run** ([details](Timer,-splits,-comparisons-and-the-ghost#comparisons)) |
+| **Ghost** | Races the run your splits compare against. Off by default |
+| **Restart when behind** | Restarts the chamber once you fall behind PB pace. Off by default |
+| **How far behind** | How many seconds behind your PB you must be for that restart (0 to 60, 0.5 by default). Shows only while **Restart when behind** is on |
 | **Record every attempt** | Records every attempt to a demo (the chamber panel's **Record demo**) |
 
-#### Viewsnaps
+### Viewsnaps
 **Viewsnaps**, **Arm when the map loads**, **Show the hint**, **Automatic divider** and **Count
 divider**, as on the [Viewsnaps page](#viewsnaps), then one row for the map you're on, if it has
 more than one route, to choose the route it arms. The keys are on [Controls](Controls).
 
-#### View
+### View
 | Row | What it does |
 |---|---|
 | **Fullbright**, **Fullbright brightness** | As on the [Video page](#picture). The brightness shows only while **Fullbright** is on |
-| **Funnel into portals** | The same as on [Keys & mouse](#movement), for this session |
+| **Funnel into portals** | The game's help that eases you into a portal you walk toward (on by default). A challenge mode run and Practice mode can switch it off; a full game run keeps it on (see [What counts as a legal run](What-counts-as-a-legal-run)) |
 
-#### Coop
+### Coop
 In coop: online coop and Solo Co-op. Load delay goes back to 0 when the coop session ends (leaving
 for the menu, or the partner going back to the lobby); a level change or restart keeps it.
 
@@ -597,9 +545,15 @@ for the menu, or the partner going back to the lobby); a level change or restart
 | **Always show partner's view** | The same setting as on the Coop page: keeps your partner's view on screen in coop |
 | **Load delay** | Waits this many milliseconds (0 to 5000) at the end of every coop load, as SourceAutoRecord's `sar_load_delay` does. Coop runners use it to choose where Bridge Testing's ball cycle is when they start. 0, the default, adds no wait; single player never waits. It is this session's only: the client never saves it, so it has no values by place or keys. It is allowed in runs |
 
-#### Entity handles (EHM)
-**Prevent EHM**, **Entity slot** and **Serial**, as on the [Practice page](#entity-handles-ehm), under
-one **Advanced** row. The check button beside **Serial** is **Set slot serial**.
+### Entity handles (EHM)
+**Prevent EHM** is a fix for the game's server, from SourceAutoRecord, which the rules recommend and allow in runs;
+setting up EHM on purpose is still practice only, so the slot and the serial show in Practice mode only.
+
+| Row | What it does |
+|---|---|
+| **Prevent EHM** | Keeps every entity slot's serial off 16384, so entity handle misinterpretation (EHM) can't happen. On by default |
+| **Entity slot** | The entity slot, 0 to 8191, that **Set slot serial** changes (0 by default) |
+| **Serial** | The serial, 0 to 32767, that **Set slot serial** gives the slot (16384 by default, the one that causes EHM). The check button beside it is **Set slot serial** |
 
 ## Viewsnaps
 
@@ -624,10 +578,15 @@ See [Viewsnaps](Viewsnaps). The first five rows are also in
 |---|---|
 | **Keep community routes up to date** | Once a day, downloads newer viewsnap routes from p2sr/srconfigs. Your own routes are never changed. On by default |
 
-Under it is one list of every map's routes, yours first; **Community** marks the routes that come
-with the client. **Use** picks the route a map arms. **Edit** opens the route editor on the map you
-are playing. **Make it yours** copies the community's file for a map so you can edit it, and
-**Revert** goes back to the community's (**Delete** on a map the community has none for).
+Under it are two lists, and the line at the top of the page counts both:
+
+- **Your routes** are the routes you made or changed. They replace the community's for their map.
+- **Community routes** come with the client, for every map you have no routes of your own for.
+
+The map you are playing comes first in its list and says **Loaded now**; **In use** marks the route a
+map arms. **Use** picks another one. **Edit** opens the route editor on the map you are playing. **Make it
+yours** copies the community's file for a map so you can edit it, and **Revert** goes back to the
+community's (**Delete** on a map the community has none for).
 
 ![The Viewsnaps page](images/viewsnaps-page.png)
 
@@ -646,11 +605,11 @@ Under the switches are two lists of maps with their sets:
 - **Your sets** are the sets you made or changed in the trigger editor. Each one replaces its
   map's community set, and always wins over it.
 - **Community sets** are from portal2-mtriggers, for every map you haven't made your own set for.
-- The set in use now says **Loaded now**.
+- Each set is tagged **Your set** or **Community set**. The map you are playing comes first in its list and says **Loaded now**. The line at the top of the page counts both lists.
 - **Edit** opens the [trigger editor](Practice-mode#trigger-view-and-trigger-editor) on that set
   when its map is the one you are playing (Practice mode); for another map it says to load it
-  first. While you play a map that has no set yet, **Make a set for this map** at the top does the
-  same.
+  first. While you play a map that has no set yet, it is listed under Your sets with **Make a set**,
+  which does the same.
 - **Make it yours** copies the community's file for a map so you can edit it. **Revert** deletes
   only your own file for that map, and the community's is back. It asks first. For a map with no
   community set it is **Delete**.

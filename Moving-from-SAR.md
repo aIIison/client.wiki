@@ -66,7 +66,7 @@ The review lists every change before you press **Apply**:
   |---|---|
   | `sar_force_fov` | Video > View: Field of view (the number, kept from 45 to 140) |
   | `sar_force_viewmodel_fov` | Video > View: Portal gun field of view (kept from 40 to 90) |
-  | `sar_prevent_ehm`, `sar_frametime_uncap`, `sar_disable_no_focus_sleep`, `sar_prevent_steam_logon_disconnect` | Practice > Entity handles: Prevent EHM; Performance > Game fixes: Real frame time above 1000 fps, Full speed in the background; Coop > Partner: Keep partner when Steam fails |
+  | `sar_prevent_ehm`, `sar_frametime_uncap`, `sar_disable_no_focus_sleep`, `sar_prevent_steam_logon_disconnect` | Session settings > Entity handles (EHM): Prevent EHM; Performance > Game fixes: Real frame time above 1000 fps, Full speed in the background; Coop > Partner: Keep partner when Steam fails |
   | `sar_disable_weapon_sway`, `sar_disable_viewmodel_shadows` | Video > View: No weapon sway; Video > Graphics quality: No shadows on the portal gun |
   | `sar_fast_load_preset`, `sar_loads_uncap` | Performance > Speed: Faster loads |
   | `sar_autorecord` | Demos & boards > Demos: Record every attempt |

@@ -90,10 +90,11 @@ is only for changing routes.
 
 ## The Viewsnaps page
 
-The Settings page **Viewsnaps** has the viewsnap rows, then one list of every map's routes, yours
-first ([Settings](Settings#viewsnaps)). A map uses your own routes when you have a file for it, else
-the community's. Each route shows under its map's name by its own name (Pancake, Syrup) and where it
-is for (Orange, Challenge mode); **In use** marks the route the map arms, or every route of one
+The Settings page **Viewsnaps** has the viewsnap rows, then **Your routes**
+and **Community routes** ([Settings](Settings#viewsnaps)), with the map you are playing first in its
+list, marked **Loaded now**. A map uses your own routes when you have a file for it, else the
+community's. Each route shows its map's name, its own name (Pancake, Syrup), the map's file name and
+where it is for (Orange, Challenge mode); **In use** marks the route the map arms, or every route of one
 choice that arms in its own place (Blue and Orange, for example). **Use** picks the route a map arms
 and **Edit** opens the route editor on the map you are playing. **Make it yours** copies the
 community's file for a map so you can edit it; **Revert** deletes only your file for the map, after a

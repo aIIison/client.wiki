@@ -53,9 +53,6 @@ your own save or make one, and no download button. If a save's file is missing (
 them), its button is greyed out and a note says "The Vault save is missing from this client:
 reinstall it to add it", or the same for the Container Ride.
 
-The same choice is in *Settings > Full game > Where a run starts > Single player*, and the category is in
-*Settings > Full game > Timer > Category*.
-
 ### Chapter runs
 
 A chapter run from chapter 2 on starts the way that chapter starts in the middle of a full game

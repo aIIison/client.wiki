@@ -56,7 +56,7 @@ the segments your resets happened in.
 ## Comparisons
 
 *Compare against* decides what your splits and your final time are measured against. Set it in
-the chamber browser or in *Settings > Challenge mode > Timer > Compare against*:
+the chamber browser or in *Session settings > Run > Compare against*:
 
 | Choice | What it is |
 |---|---|
@@ -95,8 +95,8 @@ flat figure in the same colour with an outline instead. With
 **Board run** it is that run, built from its demo. It stays that run through restarts and finishes,
 until you pick another comparison.
 
-- Switch it with **Ghost** in the chamber browser (or press **G** there), or *Settings > Challenge mode >
-  Ghost > Ghost*. It starts off.
+- Switch it with **Ghost** in the chamber browser (or press **G** there), or *Session settings >
+  Run > Ghost*. It starts off.
 - It stands, runs, crouches and jumps as the run did. A ghost from a board run's demo only stands and
   runs, as demos don't say more.
 - A ghost is saved from your PB attempt. A very long attempt keeps its first 30 minutes.
@@ -111,5 +111,5 @@ until you pick another comparison.
 
 ## Auto-restart
 
-*Settings > Challenge mode > Restarts > Restart when behind* restarts the chamber once you fall
+**Restart when behind**, in the chamber browser or in *Session settings > Run*, restarts the chamber once you fall
 behind your PB's pace by the **How far behind** (0.5 seconds by default). It starts off.

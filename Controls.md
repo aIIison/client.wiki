@@ -5,20 +5,27 @@ included: **Key map**, then **Mouse**, **Movement** and **Custom actions**.
 
 ## The key map
 
-**Key map** shows what every key and mouse button does, coloured by kind. Press a key to go to it, then
-**Enter** to choose what it does.
+**Key map** shows what every key and mouse button does, coloured by kind. There are two ways to change a key:
 
-- **Drag** an action onto a key to give it that job, or a key onto another to swap them. Without the
-  mouse: the arrows move, **Enter** changes, **Del** clears and **Ctrl+Z** undoes.
+- **Key first**: click a key or press it, then click an action. The key does that now, instead of what it did.
+- **Action first**: click the box beside an action, which shows its keys or **No key**. It says **Press a key**: press
+  one, or click one on the picture. The action keeps the keys it had.
+
+The key lights up and a bar at the top says what changed, with **Undo**.
+
+- You can also **drag** an action onto a key, or a key onto another to swap them. Without the mouse: the arrows move,
+  **Enter** goes to the actions and picks one, **Del** empties the key and **Ctrl+Z** undoes.
 - **The tabs pick a place** (**Tab** goes to the next): **Everywhere**, **Single player**, **Coop**,
-  **Challenge mode**, **Full game** and **Practice**. What you set in a place works only there. The key's
-  usual job stays off there, unless you pick **Runs too**. In a place, the keys that differ are lit
-  and the others faded.
+  **Challenge mode**, **Full game** and **Practice**. What you set in a place works only there, in place of what the
+  key does everywhere else. In a place, the keys that differ are lit and the others faded.
 - **Everything a key can do** lists every action with its keys. **No key yet** and **In use twice**
   shorten it.
-- The key you are on shows its jobs, with **Change**, **Remove**, **Add another**, **Move to another key**
-  and **Clear the key**. When one press would do two of the game's actions, it warns you: in a run, one
-  press may only do one.
+- **Search a key or an action** shortens that list too, and dims the keys that have nothing to do with it. **Enter**
+  picks the first match.
+- The key you are on shows what it does. The **x** removes an action from it, and **Add another** lets the key do one
+  more thing. When one press would do two of the game's actions, it warns you: in a run, one press may only do one.
+- **More** on an action has the rest: a toggle or only while held, only for **Blue**, **Orange** or some maps, whether
+  the key's usual action **Runs too**, and **Swap with another key**.
 - **Mouse** and **Number pad** switch the picture on the right.
 - **List** shows the keys as rows instead, as described below.
 

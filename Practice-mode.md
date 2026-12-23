@@ -167,8 +167,8 @@ That is why only a new start changes them:
 
 - **Restart with instant savestates** starts the game again with them, for that game only. In
   Practice mode it is at the top of the main menu, the pause menu and the Practice screen. **Restart to
-  change** on the **Instant savestates** row does the same (*Settings > Practice > Savestates and restarts*,
-  and *Session settings*).
+  change** on the **Instant savestates** row does the same (*Session settings >
+  Savestates and restarts*).
 - **Restart for runs** starts the game again without them. It is beside the **Run** /
   **Practice** switch and in the pre-run check while the game has them.
 - **The next time you start P2SR Client** after a game with them, it asks before the game starts:
@@ -210,15 +210,14 @@ running. The section's **Restart segment** button starts the looped segment agai
 
 ## Instant restarts
 
-With **Instant restarts** on (the default), the Restart key in Practice puts you back at the level's
-start without a loading screen. The first restart loads the level and prepares it. It needs
+In Practice the Restart key puts you back at the level's start without a loading screen. The first restart loads the level and prepares it. It needs
 **Instant savestates** and about 400 MB of memory. It works in single player and in Solo Co-op, with or
 without a recorded partner; in online coop a restart loads the level as always.
 
 **Time before the start** (1 to 15 seconds, 3 at first) is how long before the door or elevator lets
 you go you land, for a prewalk. In Solo Co-op it counts back from the drop. Restarting after a death, or **Reload level**, loads the level once.
-A key bound to **Reload level** (*Settings > Keys & mouse > Key map*) always loads it. Both rows are
-under *Settings > Practice > Savestates and restarts*.
+A key bound to **Reload level** (*Settings > Keys & mouse > Key map*) always loads it. The time is on
+the Practice screen and in *Session settings > Savestates and restarts*.
 
 ## Takeover
 
