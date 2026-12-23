@@ -164,9 +164,9 @@ badge says **Run · not legal** even in Run mode (see [What counts as a legal ru
 That is why only a new start changes them:
 
 - **Restart with instant savestates** starts the game again with them, for that game only. In
-  Practice mode it is at the top of the main menu, the pause menu and the Practice screen, and on
-  with **Restart to change** on the **Instant savestates** row (*Settings > Practice > Savestates and
-  restarts*, and *Session settings*).
+  Practice mode it is at the top of the main menu, the pause menu and the Practice screen. **Restart to
+  change** on the **Instant savestates** row does the same (*Settings > Practice > Savestates and restarts*,
+  and *Session settings*).
 - **Restart for runs** starts the game again without them. It is beside the **Run** /
   **Practice** switch and in the pre-run check while the game has them.
 - **The next time you start P2SR Client** after a game with them, it asks before the game starts:
@@ -187,10 +187,13 @@ and tells you why. Without instant savestates, the savestate keys only say what
 they need. On Linux the game can't restart itself yet, so instant savestates aren't available
 there for now.
 
-In Solo Co-op (split screen) a savestate holds both robots, so it works there too. In online coop
-it doesn't: your partner's game keeps going and couldn't follow a load.
+In Solo Co-op (split screen) a savestate holds both robots, so it works there too. It also works in
+online coop, when both players run this version of P2SR: a load takes both of you back, with the timer
+and the splits. A guest uses the same keys, and the savestate is made in the host's game. The host can
+refuse them with **Guest savestates** (*Session settings > Savestates and restarts*, shown while hosting;
+on by default). A savestate from before your partner joined the level doesn't load.
 
-In online coop the host's mode is both players' mode, and a guest has noclip and bookmarks only
+In online coop the host's mode is both players' mode, and a guest has noclip, bookmarks and savestates only
 ([Coop](Coop#run-or-practice-mode)). A guest's bookmark loads through the host's game: the host
 needs the same P2SR version, and its **Guest bookmarks** row (*Session settings > Savestates
 and restarts*, shown while hosting; on by default) can refuse them.

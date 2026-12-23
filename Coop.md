@@ -78,11 +78,12 @@ The host's Run or Practice mode is the mode for both of you, when you both play 
 host switches, your game switches with it. As a guest you can't switch on your own: the switch and
 its bind show "In coop, the host picks Run or Practice mode".
 
-While the host is in Practice, a guest can use **noclip** and **bookmarks**. A guest's bookmarks
+While the host is in Practice, a guest can use **noclip**, **bookmarks** and **savestates**. A guest's bookmarks
 are kept in its own game; loading one asks the host's game to move you back, so it needs a host
 who plays with the same P2SR version, and the host can refuse with **Guest bookmarks** in
-*Session settings > Savestates and restarts*. When a bookmark can't load, you see why. The other
-practice tools (savestates, timescale, segment loops) need the server, which runs in the host's
+*Session settings > Savestates and restarts*. When a bookmark can't load, you see why.
+A [savestate](Practice-mode) takes both of you back, whoever loads it; the host can refuse a guest's
+with **Guest savestates**, in the same place. The other practice tools (timescale, segment loops) need the server, which runs in the host's
 game, so a guest sees why they're unavailable. When the host goes back to Run, your noclip turns
 off first.
 
