@@ -224,7 +224,11 @@ Play on from any point of the run you compare with. In *Session settings > Takeo
 **Take over at** and **Lead-in**, then press **Start** or your **Take over** key (*Settings > Keys &
 mouse*, under **Practice**). With **Your point**, press the key while the run plays. Restart goes
 back to the point; **Stop**, the pause menu's Restart or another map ends it. It never counts as a
-run. Takeover is for single player chambers in challenge mode.
+run. Takeover is for chambers in challenge mode.
+
+It works in Solo Co-op too: beside a recorded partner, who keeps exactly in step until you have the
+controls, or with both robots playing the run and both yours after the handover. That needs a run
+from the boards with both players' demos. It doesn't work in online coop.
 
 In a game with **Instant savestates**, **Take over** or Restart brings you straight back to the lead-in.
 From the second try on, the line shows which try it is and your best gap to the run at the finish. After
