@@ -663,7 +663,7 @@ the client couldn't find stays off, and says "Unavailable:" and why.
 |---|---|
 | **Faster rendering** | One switch for six fixes that skip shadow and lighting work that wouldn't change the picture, and keep the game's multicore rendering on: unchanged shadows aren't drawn again, rooms with many lights draw faster, the hidden-object pass is skipped on maps with nothing to hide behind, in-world screens stay out of shadows in the coop hub, and shadow work another view already did this frame is reused. A higher frame rate in lit rooms, with the same picture |
 | **Faster loads** | Skips the loading screen's fade-in and minimum time, and lifts the frame cap while a level loads, so map changes and restarts are quicker. Your cap comes back after |
-| **Mouse on its own thread** | Reads the mouse on a thread of its own, so a 4000 or 8000 Hz mouse no longer lowers the frame rate. Aiming, clicks and the wheel stay the same, on the same frames. It acts while **Raw input** (Keys & mouse) is on. Windows only for now |
+| **Mouse on its own thread** | Reads the mouse on a thread of its own, so a 4000 or 8000 Hz mouse no longer lowers the frame rate. Aiming, clicks and the wheel stay the same, on the same frames. It acts while **Raw input** (Keys & mouse) is on. |
 | **Newer DXVK** | Renders through DXVK 3.0.2, the tested build that comes with the client, instead of the game's older one. Takes effect at the next start. The game's own file stays as it is. Windows only for now |
 
 Under **Advanced**:
