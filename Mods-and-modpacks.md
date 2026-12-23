@@ -17,13 +17,15 @@ Each mod shows its name, version and author, a description, and tags:
 | Tag | Meaning |
 |---|---|
 | **Native** | It has its own program code and runs inside the game |
-| **Content** | Only data: a theme, HUD layout, element or screen. It cannot change gameplay and is always fine in runs |
+| **Content** | Only data: a theme, HUD layout, element or screen. It cannot change gameplay, but a run stays verified only if it is an approved one |
 | **Practice only** | It is switched off in Run mode and comes back in Practice mode |
 | **Built in** | Comes with the client (the **LiveSplit** mod), exactly as this version of the client built it. It can't be deleted |
-| **Unverified** | A native mod that isn't one of the client's own. It turns the run badge to "Run · unverified mods" ([What counts as a legal run](What-counts-as-a-legal-run)) |
+| **Unverified** | A native mod that isn't one of the client's own, or a content mod that isn't approved. It turns the run badge to "Run · unverified mods" ([What counts as a legal run](What-counts-as-a-legal-run)) |
 
 The client recognises its own mods by their contents, not by where they are: a changed copy of
-the LiveSplit mod, or any other native mod in the client's own `mods` folder, is **Unverified**.
+the LiveSplit mod, or any other native mod in the client's own `mods` folder, is **Unverified**. It checks a content mod by its files in
+the same way, once, when the game starts: a file you change while the game runs shows at the next
+start.
 
 Each mod has a switch. Mods load once, when the game starts, so a switch applies at the next
 start, and its note says "Loads at the next start" or "Stays off from the next start". The state

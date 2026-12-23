@@ -28,7 +28,7 @@ It reads:
 |---|---|
 | **Run · legal** | Nothing the client knows about is in the way |
 | **Run · fixes not verified** | Something the client does that verifiers haven't approved yet is on (see below) |
-| **Run · unverified mods** | A native mod other than the client's own is loaded |
+| **Run · unverified mods** | A native mod other than the client's own is loaded, or a content mod that isn't approved (see [Mods](#mods)) |
 | **Run · unverified modpack** | A modpack that isn't approved and holds more than allowed textures is loaded (see [Modpacks](#modpacks-in-run-mode)) |
 | **Run · unverified plugins** | A server plugin such as SourceAutoRecord runs in the game (see [Server plugins](#server-plugins)) |
 | **Run · unverified** | More than one of the reasons above, or the client can't read the game's `sv_cheats` or timescale and so can't vouch for the run |
@@ -117,9 +117,10 @@ Demos or the pause menu), or press **C** on the main menu or the pause menu, to 
 
 - **Keeps attempts from counting**: Practice mode, cheats, a changed game speed (now, or earlier in
   the attempt or run going on), game settings the client can't read, a server plugin, unverified
-  mods, a development command used in Run mode, instant savestates, a modpack Run mode doesn't
-  allow and each setting outside the rules.
-- **Counts, but shows as not verified**: test mode in a scripted test, and a development build.
+  native mods, a development command used in Run mode, instant savestates and each
+  setting outside the rules.
+- **Counts, but shows as not verified**: a content mod or modpack that isn't approved, test mode in a
+  scripted test, and a development build.
 
 Each line has a button that fixes it: **Switch to Run**, **Turn cheats off**, **Set to 1**, **Turn
 off**, **Turn them off**, **Restart for runs**, or for a setting outside the rules **Set to** its nearest allowed value
@@ -166,7 +167,7 @@ run, so there the check still comes up.
 
 An attempt is saved, counts as a PB and may be submitted only when the badge had none of these at
 any point from its start to its end: Practice mode, cheats, a changed timescale, an unknown game
-setup, unverified plugins, unverified mods, a development command or a setting outside the rules. Fullgame runs work the same way: a run that had one
+setup, unverified plugins, unverified native mods, a development command or a setting outside the rules. Fullgame runs work the same way: a run that had one
 of them isn't saved, so it never becomes your PB or sets a gold.
 The **run-finished panel** says "Saved" or "Not saved", with the reason. A run that doesn't count
 is also held back from the game's own leaderboard upload, and the panel says "Not submitted to the
@@ -256,11 +257,20 @@ off.
 
 ### Mods
 
-Content mods are always fine. The client's own mods (the built-in LiveSplit mod) are fine as long
-as they are exactly what the client shipped; the client checks their contents. Any other native
-mod, or a changed copy of a built-in one, turns the badge to "Run · unverified mods" unless
-verifiers approve it later. A mod that declares itself practice only is off in Run mode. See [Mods
-and modpacks](Mods-and-modpacks).
+The client's own mods (the built-in LiveSplit mod) are fine as long as they are exactly what the
+client shipped; the client checks their contents. Any other native mod, or a changed copy of a
+built-in one, turns the badge to "Run · unverified mods" unless verifiers approve it later, and no
+attempt counts while it is loaded.
+
+A **content mod** can't change gameplay, but it can change what you and a verifier see. It leaves the
+run verified only if it is on the client's approved list, by its exact files: change, add or remove a
+file and it is no longer the approved one. Any other content mod stays loaded and turns the badge to
+"Run · unverified mods" too, also when it was loaded in Practice before you switched to Run. The run
+still counts and is submitted, shown as unverified. Your demos record every content mod that was
+loaded and where its HUD elements were.
+
+A mod that declares itself practice only is off in Run mode. See [Mods and
+modpacks](Mods-and-modpacks).
 
 ## Demos carry the proof
 
