@@ -12,16 +12,16 @@ doesn't come back, so if you skip it, use Settings.
 
 ![The first start's import card on the main menu](images/guide-import-offer.png)
 
-**Any time later.** Both imports are in *Settings > General > Import*, one row each. **Import…**
+**Any time later.** Both imports are on *Settings > Import*, one row each. **Import…**
 starts the import. **Undo** shows only while there is an import to undo, and the note under the
 row says when it was imported, in your local time.
 
 | Row | What it does |
 |---|---|
-| **Import SAR setup** | **Import…** opens the review of your SAR setup; **Undo** puts everything the import changed back |
-| **Import LiveSplit splits** | **Import…** opens the review, where you choose `.lss` files or find the ones LiveSplit opened lately; **Undo** takes every LiveSplit import out again |
+| **SourceAutoRecord or srconfigs** | **Import…** opens the review of your SAR setup; **Undo** puts everything the import changed back |
+| **LiveSplit** | **Import…** opens the review, where you choose `.lss` files or find the ones LiveSplit opened lately; **Undo** takes every LiveSplit import out again |
 
-![The Import section under Settings > General](images/settings-import.png)
+![The Import page](images/settings-import.png)
 
 ## The SAR setup
 
@@ -64,19 +64,19 @@ The review lists every change before you press **Apply**:
 
   | SAR | Client |
   |---|---|
-  | `sar_force_fov` | Video > Display: Field of view (the number, kept from 45 to 140) |
-  | `sar_force_viewmodel_fov` | Video > Portal gun: Portal gun field of view (kept from 40 to 90) |
-  | `sar_prevent_ehm`, `sar_frametime_uncap`, `sar_disable_no_focus_sleep`, `sar_prevent_steam_logon_disconnect` | Performance > Fixes: Prevent EHM, Real frame time above 1000 fps, Don't sleep when unfocused, Keep partners when Steam logon fails |
-  | `sar_disable_weapon_sway`, `sar_disable_viewmodel_shadows` | Video > Portal gun: No weapon sway, No shadows on the portal gun |
-  | `sar_fast_load_preset`, `sar_loads_uncap` | Performance > Loading: Faster loads |
-  | `sar_autorecord` | Demos & boards > Demos: Auto demos |
+  | `sar_force_fov` | Video > View: Field of view (the number, kept from 45 to 140) |
+  | `sar_force_viewmodel_fov` | Video > View: Portal gun field of view (kept from 40 to 90) |
+  | `sar_prevent_ehm`, `sar_frametime_uncap`, `sar_disable_no_focus_sleep`, `sar_prevent_steam_logon_disconnect` | Practice > Entity handles: Prevent EHM; Performance > Game fixes: Real frame time above 1000 fps, Full speed in the background; Coop > Partner: Keep partner when Steam fails |
+  | `sar_disable_weapon_sway`, `sar_disable_viewmodel_shadows` | Video > View: No weapon sway; Video > Graphics quality: No shadows on the portal gun |
+  | `sar_fast_load_preset`, `sar_loads_uncap` | Performance > Speed: Faster loads |
+  | `sar_autorecord` | Demos & boards > Demos: Record every attempt |
   | `sar_demo_blacklist_all` | Demos & boards > Demos: Block demo commands (All commands) |
 
   SAR's HUD settings (`sar_hud_*`, `sar_ihud`, `sar_sr_hud`, `sar_strafesync`) don't come over:
   the skipped line names the client's element to show in the HUD editor instead (Position,
   Velocity, Inputs, Timer, Strafe sync and so on). SAR's crosshair and portal indicator settings
   don't come over either: set up your own in *HUD & crosshair > Crosshair*.
-- **Trigger sets**: your `sar_speedrun_cc` splits, on the [Triggers page](Settings#triggers-page).
+- **Trigger sets**: your `sar_speedrun_cc` splits, on the [Split triggers page](Settings#split-triggers).
 - **Changed by place**: settings your `sar_on_load` lines change only on some maps or in some
   places (coop, challenge mode, ...) become that setting's
   [values by place](Settings#a-rows-menu-values-by-place-and-its-keys): it has that value there and
@@ -111,7 +111,7 @@ When your cfg files bind those keys again (at every start, or when you run one b
 client puts your imported binds back, so you don't need to edit them. A key you change yourself
 afterwards stays as you set it.
 
-**Undo** on the **Import SAR setup** row puts your binds, settings, custom actions and
+**Undo** on the **SourceAutoRecord or srconfigs** row puts your binds, settings, custom actions and
 trigger sets back as they were before the import, and the values by place it added with them.
 
 ## LiveSplit splits
@@ -127,11 +127,11 @@ sessions, so your reset statistics start with your whole history.
 - Your own times are never replaced by slower ones: the faster PB and the faster best segment
   count.
 - Individual level categories aren't imported: the client has no place for them.
-- **Undo** on the **Import LiveSplit splits** row takes every LiveSplit import out; your own runs
+- **Undo** on the **LiveSplit** row takes every LiveSplit import out; your own runs
   stay.
 
 ## Your times from the boards
 
 Your challenge mode PBs, PB history and golds come from the boards by themselves on the first
-start, and *Settings > Demos & boards > Leaderboards > Import my times* reads them again
+start, and **Import…** on the **Leaderboards** row (*Settings > Import > Your times*) reads them again
 ([Challenge mode](Challenge-mode#your-times-from-the-boards)).

@@ -17,8 +17,8 @@ run](What-counts-as-a-legal-run).
   mode, with the challenge mode timer; it stays as you leave it. Off, the chamber starts as in
   the story, without the challenge mode timer on the HUD. **Edit triggers** starts the chamber the same way and opens its
   [trigger editor](#trigger-view-and-trigger-editor) once you are in. The
-  [viewsnap route editor](Viewsnaps#your-own-routes) opens from **Edit viewsnaps** on the Practice
-  tools heading of Session settings. Going back to a chamber
+  [viewsnap route editor](Viewsnaps#your-own-routes) opens from **Viewsnaps** on the **Editors**
+  row of Session settings. Going back to a chamber
   list from a chamber you started here, with **Chamber list** on the
   [finish panel](Challenge-mode) or **Select chamber** in the
   [pause menu](The-menus#select-chamber), brings you back to this screen.
@@ -136,8 +136,8 @@ Each tool is a key. Set the keys on the [Controls page](Controls) under **Practi
 bound, use the tool from the pause menu's *Session settings*: each tool has a row or button there that
 does exactly what its key does (noclip, timescale and the segment loop are switches that show whether
 the tool is on; the bookmark and savestate slots have Save and Load buttons; the EHM serial has a Set
-button). In a game started without instant savestates, the **Savestates & bookmarks** heading
-has **Restart with instant savestates** (see below). The tools work only in Practice mode; in Run mode the panel
+button). The **Instant savestates** row under **Savestates and restarts** has **Restart to change**
+(see below). The tools work only in Practice mode; in Run mode the panel
 hides their sections and offers **Switch to Practice**.
 
 | Tool | Controls row | What it does |
@@ -161,11 +161,12 @@ spot. Keys you held when you saved it aren't pressed again. Your options and key
 They only exist in a game started with them. To keep a copy of the game's memory, they replace
 the game's memory allocator as it starts, so **no run counts in a game started with them**: the
 badge says **Run · not legal** even in Run mode (see [What counts as a legal run](What-counts-as-a-legal-run)).
-That is why they aren't a setting, and why only a new start changes them:
+That is why only a new start changes them:
 
 - **Restart with instant savestates** starts the game again with them, for that game only. In
   Practice mode it is at the top of the main menu, the pause menu and the Practice screen, and on
-  the **Savestates & bookmarks** heading in *Session settings*, while the game has none.
+  with **Restart to change** on the **Instant savestates** row (*Settings > Practice > Savestates and
+  restarts*, and *Session settings*).
 - **Restart for runs** starts the game again without them. It is beside the **Run** /
   **Practice** switch and in the pre-run check while the game has them.
 - **The next time you start P2SR Client** after a game with them, it asks before the game starts:
@@ -191,30 +192,49 @@ it doesn't: your partner's game keeps going and couldn't follow a load.
 
 In online coop the host's mode is both players' mode, and a guest has noclip and bookmarks only
 ([Coop](Coop#run-or-practice-mode)). A guest's bookmark loads through the host's game: the host
-needs the same P2SR version, and its **Guest bookmarks** row (*Session settings > Savestates &
-bookmarks*, shown while hosting; on by default) can refuse them.
+needs the same P2SR version, and its **Guest bookmarks** row (*Session settings > Savestates
+and restarts*, shown while hosting; on by default) can refuse them.
 If a load doesn't happen, the guest sees why, for example "your host isn't in Practice mode".
 
 Savestates only work in Practice mode. A game started with instant savestates is never legal, in
 either mode, until you restart for runs.
 
-**Loop between splits** uses the two split zones named in *Session settings > Segment loops*:
+**Loop between splits** uses the two split zones named in *Session settings > Loops*:
 **Loop start split** (**First split zone** by default) and **Loop end split** (**Next split zone**
 by default). The lists show the current map's splits. The key starts the loop, or ends one that is
 running. The section's **Restart segment** button starts the looped segment again.
+
+## Instant restarts
+
+With **Instant restarts** on (the default), the Restart key in Practice puts you back at the level's
+start without a loading screen. The first restart loads the level and prepares it. It needs
+**Instant savestates** and about 400 MB of memory, and works in single player.
+
+**Time before the start** (1 to 15 seconds, 3 at first) is how long before the door or elevator lets
+you go you land, for a prewalk. Restarting after a death, or **Reload level**, loads the level once.
+A key bound to **Reload level** (*Settings > Keys & mouse > Key map*) always loads it. Both rows are
+under *Settings > Practice > Savestates and restarts*.
+
+## Takeover
+
+Play on from any point of the run you compare with. In *Session settings > Takeover* pick
+**Take over at** and **Lead-in**, then press **Start** or your **Take over** key (*Settings > Keys &
+mouse*, under **Practice**). With **Your point**, press the key while the run plays. Restart goes
+back to the point; **Stop**, the pause menu's Restart or another map ends it. It never counts as a
+run. Takeover is for single player chambers in challenge mode.
 
 ## Trigger view and trigger editor
 
 Split triggers are the zones that time your splits. In Practice mode you can see and edit them.
 
-**Trigger view** (*Pause menu > Session settings > Trigger tools > Show triggers*, off at first) draws the zones in the world.
+**Trigger view** (*Pause menu > Session settings > Tools > Show triggers*, off at first) draws the zones in the world.
 The ones your splits are tied to are drawn in the accent blue with their name, and the part of a
 zone that lies behind a wall is dimmed with dashed edges. **Show every map trigger** also draws
 every other trigger of the map in grey. (Linux draws zones only, for now.)
 
 **Trigger editor** opens with **Edit triggers** in the [pause menu](The-menus#pause-menu) or on the
-Practice screen, with **Edit** on the [Triggers page](Settings#triggers-page) (*Settings >
-Triggers*, for the map you are playing), or with the **Trigger editor** key (Controls > Triggers, F7
+Practice screen, with **Edit** on the [Split triggers page](Settings#split-triggers) (*Settings >
+Split triggers*, for the map you are playing), or with the **Trigger editor** key (Controls > Triggers, F7
 by default). The game shows beside the panel:
 
 ![The trigger editor](images/guide-trigger-editor.png)
@@ -252,10 +272,12 @@ the screen.
   as your own set for this map, the same as **Save and test**, and the next attempt uses it.
   **Close** puts back the set you were editing.
 
-An imported set is your own set from then on: it is listed on the Triggers page, **Revert to
-base** removes it, and it times your runs in Run mode like a set you made yourself. Importing is
+An imported set is your own set from then on: it is listed on the Split triggers page, **Revert**
+removes it, and it times your runs in Run mode like a set you made yourself. Importing is
 part of the trigger editor, so it works in Practice mode only. A code that is cut short or
 changed, one for another map or for a HUD layout, or one made by a newer version of the client
 is refused with a line saying why, and your set stays as it was.
 
-Your own sets for a map are listed in *Settings > Triggers*, see [Settings](Settings#triggers-page).
+Your own sets for a map are listed in *Settings > Split triggers*, see [Settings](Settings#split-triggers).
+**Make it yours** there copies the community's file for a map so you can edit it; **Revert** goes back
+to the community's.

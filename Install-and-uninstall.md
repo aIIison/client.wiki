@@ -69,7 +69,7 @@ applications menu), starts the game with every mod off. See
 | Your data: settings, history, demos, logs, mods | `%APPDATA%\P2SR Client` | `$XDG_DATA_HOME/p2sr-client`, or `~/.local/share/p2sr-client` |
 
 On Linux the two are the same folder unless you install the client somewhere else. *Settings >
-About* shows the client's version and the folder it runs from.
+General > About* shows the client's version and the folder it runs from.
 
 ## Uninstall
 

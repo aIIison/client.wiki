@@ -187,34 +187,33 @@ through loads. The game's own challenge mode popups are hidden, the game's coop 
 hidden, the game's own challenge mode timer panel is hidden unless you turn it on, SourceAutoRecord's sync chat lines are kept out of the chat, the game's background
 workshop downloads are paused while the client runs, a portal gun that went missing in single
 player comes back when the level starts, a coop host (blue) sends heavy props to the partner all
-the time so they don't arrive in one stalling burst. **Keep partners when Steam logon fails**
-(*Settings > Performance > Fixes*, on by default) keeps a coop partner connected when the connection
+the time so they don't arrive in one stalling burst. **Keep partner when Steam fails**
+(*Settings > Coop > Partner*, on by default) keeps a coop partner connected when the connection
 to Steam fails or Steam answers too late; a partner who isn't logged on to Steam is still dropped. **Render scale** and **Intensity** (*Settings > Video*) are allowed at
-any value, like **Brightness**. **Don't sleep when unfocused** (*Settings > Performance > Fixes*) is allowed
+any value, like **Brightness**. **Full speed in the background** (*Settings > Performance > Game fixes*) is allowed
 too: it only keeps the game at full speed while its window isn't focused. None of these change
 gameplay.
 
 Above 1000 fps the stock game counts every frame as at least a millisecond, so game time and
 physics run ahead of real time. The client takes that floor out while a level runs, so game time
 follows real time at any frame rate; below 1000 fps nothing changes. It is on by default, is
-**Real frame time above 1000 fps** in *Settings > Performance > Fixes*, and is allowed in runs on or
+**Real frame time above 1000 fps** in *Settings > Performance > Game fixes*, and is allowed in runs on or
 off.
 
 Every row on *Settings > Performance* is allowed too, on or off:
 
-- **Frame rate & latency**: **Steadier frame limiter**, **Low latency** (on by default) and **Render
-  queue depth**.
-- **Rendering**: **Faster rendering**, **Shadow depth refresh rate**, **Partner view rate** and
-  **Newer DXVK**.
-- **Input**: **Mouse on its own thread** (on by default) and **Fewer controller probes**.
-- **Loading**: **Faster loads**.
-- **Fixes**: the three rows above.
+- **Speed**: **Faster rendering**, **Faster loads**, **Mouse on its own thread**, **Newer DXVK**,
+  **Shadow refresh rate**, **Partner view rate**, **Render queue depth** and **Fewer controller
+  probes**.
+- **Game fixes**: **No small angle decay**, **No minor angle decay**, **Real frame time above 1000
+  fps** and **Full speed in the background**.
+- **Video > Frame rate & latency**: **Low latency** and **Steadier frame limiter**.
 
-**NVIDIA Reflex** and **AMD Anti-Lag 2** (*Settings > Video > Display*) are allowed at any value.
+**NVIDIA Reflex** and **AMD Anti-Lag 2** (*Settings > Video > Frame rate & latency*) are allowed at any value.
 These rows change when a frame starts or how fast it is drawn, never game time: each was measured
 against wall time ([the verification pass](https://github.com/aIIison/client/blob/main/docs/verification.md)).
 The shadow, flashlight, occlusion, frame limiter, loading and render-queue fixes and **Newer DXVK**
-were approved by verifiers on conditions the client meets: Run mode counts **Shadow depth refresh
+were approved by verifiers on conditions the client meets: Run mode counts **Shadow refresh
 rate** and **Partner view rate** as off below 30 a second, and **Faster rendering**'s in-world
 screen fix acts only in the coop hub. The client counts **Low latency**, **Mouse on its own
 thread**, **NVIDIA Reflex** and **AMD Anti-Lag 2** as allowed on that same proof; like the rest of

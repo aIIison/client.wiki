@@ -7,7 +7,7 @@ client: its status and its log.
 
 This is the one place the guide asks you to use the console.
 
-1. Open the console with the key you set for **Console** (*Settings > Controls > Game*).
+1. Open the console with the key you set for **Console** (*Settings > Keys & mouse > Key map*).
 2. Type `p2sr_status` and press Enter.
 3. Select the lines it prints (or press Ctrl A) and press Ctrl C, or use the **Copy** button.
    Paste them into your report.
@@ -30,7 +30,7 @@ Your data folder is `%APPDATA%\P2SR Client` on Windows and `~/.local/share/p2sr-
 `$XDG_DATA_HOME/p2sr-client`) on Linux ([Install](Install-and-uninstall#where-things-are)). Don't edit or
 delete the logs before sending them.
 
-Please also say your version (*Settings > About*), your operating system and whether you were in
+Please also say your version (*Settings > General > About*), your operating system and whether you were in
 **Run** or **Practice** mode.
 
 ## Common problems
@@ -66,16 +66,16 @@ back. See [What counts as a legal run](What-counts-as-a-legal-run#the-run-badge)
 It takes effect at the next start, and is Windows only for now.
 
 **There is no NVIDIA Reflex or AMD Anti-Lag 2 row, or it changed nothing.**
-Each row shows only on a graphics card that has it, under *Settings > Video > Display*. A change
+Each row shows only on a graphics card that has it, under *Settings > Video > Frame rate & latency*. A change
 applies the next time you start the game.
 
 **A mod or modpack seems to break the game.**
 Start the game with **P2SR Client (safe mode)** (Start menu, or the applications menu on Linux) to
-have every mod off, then switch the mod off on the Mods page. See [Mods and modpacks](Mods-and-modpacks#safe-mode). For a modpack, switch it off on the Modpacks page
+have every mod off, then switch the mod off on the Mods & modpacks page. See [Mods and modpacks](Mods-and-modpacks#safe-mode). For a modpack, switch it off in its Modpacks section
 and press **Reload** (the circling arrows icon at the top).
 
 **The leaderboards show nothing.**
-The boards need an internet connection. Check *Settings > Demos & boards > Leaderboards*: **Leaderboards**
+The boards need an internet connection. Check *Settings > Demos & boards > Boards*: **Leaderboards**
 is on, and **Use the old boards when offline** can fall back to board.portal2.sr for single
 player times.
 

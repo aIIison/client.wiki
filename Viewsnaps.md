@@ -12,10 +12,10 @@ does the turning.
 
 ## Using them
 
-1. **Viewsnaps** and **Show the snap hint** are on by default; both are in Session settings (pause menu, Run section) and on the Settings page **Viewsnaps**: the same rows are in both places, with the count divider.
+1. **Viewsnaps** and **Show the hint** are on by default; both are in Session settings (pause menu) and on the Settings page **Viewsnaps**: the same rows are in both places, with the count divider.
 2. Bind **Arm next snap**, **Previous snap** and **Reset mouse** on the [Controls](Controls) page
    (the **Viewsnaps** section).
-3. On a map with a route, press **Arm next snap**. With **Show the snap hint** on, the hint on the
+3. On a map with a route, press **Arm next snap**. With **Show the hint** on, the hint on the
    HUD, a card in the bottom left corner, says which snap is armed ("Snap" and "1 / 2") and, a row
    each, which way to move ("1 up 1 right"), the axis it locks and any warning. You can move it in
    the [HUD editor](The-HUD-and-the-HUD-editor).
@@ -43,7 +43,7 @@ line while a snap is armed, but nothing changes them.
 
 ## At a load
 
-With Viewsnaps and **Arm at a challenge mode load** on (both on by default), a challenge mode map's
+With Viewsnaps and **Arm when the map loads** on (both on by default), a challenge mode map's
 first snap is armed as the map loads (the rules allow automatic changes of your mouse settings at a
 load only there). Turn that row off to arm it yourself. Nothing else arms at a load, in Practice
 mode or a fullgame run: press **Arm next snap**, which works in every run.
@@ -66,9 +66,9 @@ A locked pitch turns only a ten-thousandth of the usual amount per step, with th
 slowing it further, so a stray movement up or down can't throw the angle off. The routes that come
 with the client lock the axis a snap doesn't turn, as srconfigs does (a mini-snap leaves pitch free).
 
-## Auto count divider
+## Automatic divider
 
-With **Auto count divider** on (the default), each snap picks its own divider, separately for left-right and
+With **Automatic divider** on (the default), each snap picks its own divider, separately for left-right and
 up-down, so the snap lands after the same hand movement you would make to turn that far with your
 own sensitivity. A 90 degree turn takes as much mouse travel as it always does; a direction the
 snap doesn't turn moves as usual. Aiming between snaps is never divided and your sensitivity is
@@ -90,28 +90,26 @@ is only for changing routes.
 
 ## The Viewsnaps page
 
-The Settings page **Viewsnaps** is laid out like the [Triggers page](Settings#triggers-page): the
-viewsnap rows first, then the routes of every map in two sub-sections, **Your routes** and **Base
-routes**. A map uses your own routes when you have a file for it, else the base routes; the base
-routes of a map you have your own for show as replaced. Each route shows under its map's name by its
-own name (Pancake, Syrup) and where it is for (Orange, Challenge mode); **In use** marks the route
-the map arms, or every route of one choice that arms in its own place (Blue and Orange, for example).
-**Use** picks the route a map arms, **Edit**
-opens the route editor on the map you are playing, and the reset button (**Revert to base**) deletes
-only your file for the map, after a second press.
+The Settings page **Viewsnaps** has the viewsnap rows, then one list of every map's routes, yours
+first ([Settings](Settings#viewsnaps)). A map uses your own routes when you have a file for it, else
+the community's. Each route shows under its map's name by its own name (Pancake, Syrup) and where it
+is for (Orange, Challenge mode); **In use** marks the route the map arms, or every route of one
+choice that arms in its own place (Blue and Orange, for example). **Use** picks the route a map arms
+and **Edit** opens the route editor on the map you are playing. **Make it yours** copies the
+community's file for a map so you can edit it; **Revert** deletes only your file for the map, after a
+second press, and goes back to the community's.
 
 The base routes stay current on their own, as the community trigger sets do: once a day the client
 checks [srconfigs](https://github.com/p2sr/srconfigs) for newer routes and, when there are some,
 converts them and uses them from the next start. Your own routes are never changed. To keep the
-routes that came with the client, turn off **Update the community viewsnap routes** on this page.
+routes that came with the client, turn off **Keep community routes up to date** on this page.
 
 ![The Viewsnaps page in Settings](images/viewsnaps-page.png)
 
 ## Your own routes
 
-The route editor is a panel over the game, like the trigger editor's. Open it with **Edit viewsnaps**
-on the **Practice tools** heading of Session settings (Practice mode, like **Edit triggers** on the
-Trigger tools heading), with **Edit routes for this map** on the Settings page **Viewsnaps**, or
+The route editor is a panel over the game, like the trigger editor's. Open it with **Viewsnaps**
+on the **Editors** row of Session settings (Practice mode, next to **Triggers**), with **Edit** on the Settings page **Viewsnaps**, or
 with the **Route editor** key on [Controls](Controls) (the **Viewsnaps** section). It works in Run mode as well as Practice mode. **Hide** or Escape closes it; **Move
 left** and **Collapse** keep it out of the way.
 
@@ -125,7 +123,7 @@ routes the button says **Delete all**.
 
 Open a route with its edit button to rename it and change its snaps: where each starts and lands
 (pitch and yaw), its kind (**Snap** or **Mini-snap**), its axis lock (**Both axes**, **Yaw only** or
-**Pitch only**) and the hint the HUD shows. Every snap uses the **Auto count divider**, or the
+**Pitch only**) and the hint the HUD shows. Every snap uses the **Automatic divider**, or the
 **Count divider** row when that is off. **New route** adds an empty route for
 the map, and the bin button deletes one (press it again to confirm).
 

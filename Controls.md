@@ -1,8 +1,8 @@
-![The Controls page](images/guide-controls.png)
+![The Keys & mouse page](images/guide-controls.png)
 
-*Settings > Controls* is the one page for the mouse and every gameplay key, the client's actions
-included. It is one list: **Mouse** first, then the key sections below, then **Your keys**, every
-key you have bound in one place.
+*Settings > Keys & mouse* is the one page for the mouse and every gameplay key, the client's actions
+included. It is one list: **Key map** (the key sections below, then **Your keys**, every key you have bound
+in one place), then **Mouse**, **Movement** and **Custom actions**.
 
 ## The mouse
 
@@ -47,7 +47,7 @@ The search box at the top finds an action by name, and every other setting too. 
 list of all the groups below: click a section on the left to scroll to it, and the highlight
 follows as you scroll.
 
-The keyboard works as on the rest of Settings ([Settings](Settings#keys-reset-and-undo-on-video-audio-and-controls)):
+The keyboard works as on the rest of Settings ([Settings](Settings#reset-restore-defaults-and-undo)):
 Up and Down move between rows, Enter waits for a key to add, Delete clears the action, Page Up
 and Page Down scroll to the previous or next section, and Ctrl+Z undoes a Clear, a Reset or Restore
 defaults.
@@ -93,7 +93,7 @@ Each line has:
   row, or the custom action in its editor. For a key with several jobs, the first one.
 
 When you pick a bind in a setting's key menu, or **Choose a key** in a number's **Key & conditions**
-bar, or **Set key** on a custom action, Controls scrolls down to **Your keys**, where a line at the
+bar, or **Set key** on a custom action, Keys & mouse scrolls to **Your keys**, where a line at the
 top waits for the key (**Not bound**, or **Another key** when it has keys already) and stays in
 view until you press one or cancel. A setting's key is named by the row and what it does: "Console
 height: 40 / 60" toggles between two values, "Console height: 60 while held, else 40" holds one of
@@ -103,9 +103,9 @@ Practice keys that are not bound do nothing. They are unbound until you pick the
 
 ## Movement options
 
-The game's **Movement** section ends with the client's movement rows.
+**Slow walk** is a key in the key map's **Movement** group; its speed is in the **Movement** section.
 
-![Controls, with the movement rows at the end of Movement](images/controls-movement-options.png)
+![The Mouse, Movement and Custom actions sections](images/controls-movement-options.png)
 
 | Row | What it does |
 |---|---|

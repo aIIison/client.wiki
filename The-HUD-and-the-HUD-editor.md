@@ -52,7 +52,7 @@ Both read the game a tick at a time, so they need a frame rate of at least 60 to
 The Inputs element's **Shortest press shown** option, in the HUD editor, keeps every press lit
 for at least that many milliseconds (0 to 1000, 100 by default; 0 shows the game's ticks exactly),
 so a one-tick press such as a scroll-wheel jump stays visible. Like the element's other options it
-is kept per layout. A value set before it moved there (Settings > HUD) carries over.
+is kept per layout. A value set before it moved there (Settings > HUD & crosshair > HUD) carries over.
 
 In coop the HUD works for both players, host and guest.
 

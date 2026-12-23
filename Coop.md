@@ -2,8 +2,8 @@
 
 The client has its own coop lobby in place of the game's. You host, invite a friend, and start
 together. Your partner does not need the client: you can play with someone on the stock game. When
-they have the client too, you also share the timer and splits (*Settings > Timer & splits > Challenge
-mode > Coop link*).
+they have the client too, you also share the timer and splits (*Settings > Coop >
+Partner > Share timer and splits*).
 
 Coop loads show the client's loading screen only: the game's coop loading videos (the robots
 shown while you wait for your partner, while you join and between levels) don't play.
@@ -81,7 +81,7 @@ its bind show "In coop, the host picks Run or Practice mode".
 While the host is in Practice, a guest can use **noclip** and **bookmarks**. A guest's bookmarks
 are kept in its own game; loading one asks the host's game to move you back, so it needs a host
 who plays with the same P2SR version, and the host can refuse with **Guest bookmarks** in
-*Settings > Practice > Practice tools*. When a bookmark can't load, you see why. The other
+*Session settings > Savestates and restarts*. When a bookmark can't load, you see why. The other
 practice tools (savestates, timescale, segment loops) need the server, which runs in the host's
 game, so a guest sees why they're unavailable. When the host goes back to Run, your noclip turns
 off first.
@@ -161,10 +161,10 @@ Once both of you pressed it:
    own the session and play Atlas, as if they had started from the main menu and invited you.
 
 The swap works when both players are on the client (a version with the host swap), in an online
-session from the coop lobby or **Play with a friend**, in campaign or challenge mode, with **Coop
-link** on (Settings, Challenge mode). While something is missing the entry is greyed with an
+session from the coop lobby or **Play with a friend**, in campaign or challenge mode, with **Share
+timer and splits** on (*Settings > Coop > Partner*). While something is missing the entry is greyed with an
 **Unavailable** tag, and pressing it says why: your partner's client is still being checked or is
-too old, your partner isn't in the map yet, Coop link is off, or the session didn't come from the
+too old, your partner isn't in the map yet, that switch is off, or the session didn't come from the
 lobby. It doesn't show at all with a partner on the stock game or in splitscreen, where a swap
 can't happen.
 
@@ -203,14 +203,14 @@ counts in runs. With a partner who doesn't use the client, coop plays as the sto
 ## Your partner's view
 
 The Remote view key (*Controls > Coop*) shows your partner's view while you hold it. To keep it
-open all the time, turn on *Settings > Timer & splits > Coop > Always show partner's view*: the
+open all the time, turn on *Settings > Coop > Partner > Always show partner's view*: the
 view stays up through level changes, restarts and respawns, with no bind to hold it down. Your
 Remote view key still works next to it. It counts in runs, since it is the game's own view.
 
 ## Chat
 
 The client draws coop chat itself, in place of the game's chat. New lines fade in at the bottom
-left and push the older ones up. Each line stays 12 seconds by default (*Settings > General >
+left and push the older ones up. Each line stays 12 seconds by default (*Settings > Coop >
 Chat > Seconds a chat line stays*), and at most eight show at once.
 
 ![The chat feed](images/chat-feed.png)

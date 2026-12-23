@@ -1,9 +1,9 @@
 Make your own actions out of the client's settings, the game's options and one game action, then
 give them a key like any other. An example is a zoom that lowers your field of view and mouse
-sensitivity together while a key is held. Open **Settings**, then **Custom actions** in the list
-on the left.
+sensitivity together while a key is held. They are at the end of
+*Settings > Keys & mouse > Custom actions*.
 
-![The Custom actions page](images/custom-actions-list.png)
+![The Custom actions section of Keys & mouse](images/custom-actions-list.png)
 
 ## Your actions
 
@@ -25,7 +25,7 @@ A row's buttons are small icons; hold the mouse over one to see its name.
 | **Name** | The action's name. Renaming it keeps its keys |
 | **When its key is pressed** | **Each press** sets the steps every time you press the key. **Toggle** sets them, and the next press puts back the values from before. **While held** sets them while the key is down and puts the values back when you let go |
 | **Only in** | Where a press of the key does anything: single player or coop, blue or orange, challenge mode, fullgame or Practice mode. The same choices as a setting's places ([Settings](Settings#a-rows-menu-values-by-place-and-its-keys)). A held action you let go of somewhere else still puts its values back |
-| **Key** | The keys the action is on. **Set key** opens [Controls](Controls) at the action's row, waiting for a key |
+| **Key** | The keys the action is on. **Set key** opens [Keys & mouse](Controls) at the action's row, waiting for a key |
 
 **Steps** lists what the action does. Each step sets one setting or game option to the value you
 give it, with the same control the setting has: a switch, a number with **-** and **+** (or type

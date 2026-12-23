@@ -4,11 +4,10 @@ logic. Modpacks replace game files, like materials and models. Both live in your
 
 ## Mods
 
-![The Mods page](images/guide-mods.png)
+![The Mods & modpacks page](images/guide-mods.png)
 
-*Settings > Mods* lists every mod in one list, and the navigation on the left names each one with
-a dot for its state (blue loaded, orange off in Run mode, a ring off, red error); click a name to
-open that mod's settings, or, for a mod without settings, to jump to it in the list. To add a mod, put its folder in `mods` inside your data folder and restart the game.
+*Settings > Mods & modpacks > Mods* lists every mod in one list, each with a dot for its state (blue
+loaded, orange off in Run mode, a ring off, red error). To add a mod, put its folder in `mods` inside your data folder and restart the game.
 **Open mods folder** (the folder icon) at the top shows that folder in your file manager. The page names the folder
 if you have none yet ("No mods yet. To add one, put its folder in ..."). The search at the top
 searches every Settings page, mods included.
@@ -44,7 +43,7 @@ closes the page.
 ![A mod's settings on the Mods page](images/guide-mod-settings.png)
 
 A mod that has settings has a **Settings** button (the sliders icon) beside its switch; a mod
-without settings has none. The button, the mod's name in the navigation, or **Shift+Enter** opens
+without settings has none. The button, or **Shift+Enter**, opens
 its settings in place of the list, under the mod's name and version. They work like any other
 Settings rows: change them with the mouse or the keyboard (**Up** and **Down** move, **Left** and
 **Right** change a value, **Enter** switches or binds, **Del** resets, **Shift+Enter** or a right
@@ -63,15 +62,13 @@ client's challenge mode and fullgame times. It only sends times and is allowed i
    retrying quietly until LiveSplit is up.
 
 On Linux, or for LiveSplit One, switch on **Use LiveSplit One** in the mod's settings (*Settings >
-Mods*, click **LiveSplit**), open
+Mods & modpacks > Mods*, **LiveSplit**'s **Settings** button), open
 **Connect to Server** in LiveSplit One and enter `ws://localhost:16834`, with timing set to
 **Game Time**. The default port is 16834 for both.
 
 ## Modpacks
 
-![The Modpacks page](images/guide-modpacks.png)
-
-*Settings > Modpacks* lists the modpacks in their load order. A modpack is a folder in the
+*Settings > Mods & modpacks > Modpacks* lists the modpacks in their load order. A modpack is a folder in the
 `modpacks` folder of your data folder, with loose files in the game's layout (`materials/...`,
 `models/...`) or VPK files. A VPK put straight into the `modpacks` folder is a modpack too, named
 after its file: one `.vpk` on its own, or a `name_dir.vpk` with its `name_000.vpk` and so on next
@@ -87,8 +84,7 @@ shows the `modpacks` folder in your file manager, and the page names it if you h
 - Each row has a switch to turn the modpack on or off, and up and down arrow buttons (**Up** and **Down**) to change its place.
   By keyboard: **Up** and **Down** move between the rows, **Left**, **Right** or **Enter** switch
   one, **Shift+Up** and **Shift+Down** move a modpack in the order, and **Page Up** and **Page
-  Down** scroll between *Load order* and *How they load*, which are one list, and on to the pages
-  around.
+  Down** scroll between the **Mods** and **Modpacks** sections.
 - **Apply changes on their own** reloads a modpack a moment after a file in its folder changes,
   as **Reload** does.
 - **Load order**: the first modpack in the list wins where two hold the same file, and every

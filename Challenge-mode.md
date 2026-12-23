@@ -13,7 +13,7 @@ and the next start tries again.
 Imported times are marked as from the boards: the chamber browser says **From the boards** under
 such a PB, and the PB history lists them with your local ones. A run you play that is faster still
 becomes your PB and your gold, as always. To read your data from the boards again, for example
-after a new PB on another computer, use **Import my times** in *Settings > Demos & boards > Leaderboards*.
+after a new PB on another computer, press **Import…** on the **Leaderboards** row in *Settings > Import > Your times*.
 Switching **Leaderboards** off stops an import that is running.
 
 ## The chamber browser
@@ -73,7 +73,7 @@ Under every tab, just above **Play**, are the run settings, always in view:
 | **Auto-restart when behind** | Restarts once you fall behind PB pace |
 | **Record demo** | Saves every attempt, keeps PBs forever |
 
-They are the same switches as in *Settings* (*Timer & splits* and *Demos & boards*) ("Ghost", "Restart behind PB pace", "Auto demos",
+They are the same switches as in *Settings* (*Challenge mode* and *Demos & boards*) ("Ghost", "Restart when behind", "Record every attempt",
 "Compare against").
 
 **Buttons.**
@@ -99,11 +99,11 @@ keys while you are in the panel.
 
 The timer starts and stops by itself, from the game's ticks. Press your **Restart** key
 (Controls > Run; R by default) for an instant new attempt, or use **Restart chamber** in the
-[pause menu](The-menus#pause-menu). Every attempt records a demo while **Auto demos** is on; your
+[pause menu](The-menus#pause-menu). Every attempt records a demo while **Record every attempt** is on; your
 PBs are kept forever.
 
-If **Restart behind PB pace** is on, the client restarts for you once you are behind your PB by the
-**Auto-restart margin** (0.5 seconds by default, set in *Settings > Timer & splits > Challenge mode*).
+If **Restart when behind** is on, the client restarts for you once you are behind your PB by the
+**How far behind** (0.5 seconds by default, set in *Settings > Challenge mode > Restarts*).
 
 ## When you finish
 
@@ -137,7 +137,7 @@ See [What counts as a legal run](What-counts-as-a-legal-run).
   against your golds added up. After a practice attempt it shows no golds or sum of best.
 
 The board opens around your PB by default, or at the top if you have no PB. Choose a different
-**Leaderboard starting position** in [Settings > Demos & boards > Leaderboards](Settings#leaderboards).
+**Open the board at** in [Settings > Demos & boards > Boards](Settings#boards).
 The buttons on the finish screen only affect the current visit.
 
 **R** restarts, **N** loads the next chamber, **W** plays your demo and **M** goes to the

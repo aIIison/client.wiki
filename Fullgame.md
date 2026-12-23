@@ -14,7 +14,7 @@ Pick a category with the up and down arrows. Each row shows your PB or "No PB ye
 | **Chapters** | **Chapter 1: The Courtesy Call** to **Chapter 9: The Part Where He Kills You** |
 | **Courses** | **Course 1: Team Building** to **Course 6: Art Therapy**, and the **Solo Co-op Course 1** to **6** versions |
 
-*Settings > Timer & splits > Fullgame > Experimental categories* adds **Single Player: SLA** and the
+*Settings > Full game > Where a run starts > Experimental categories* (under **Advanced**) adds **Single Player: SLA** and the
 **Chapter 1 SLA** to **Chapter 9 SLA** categories. SLA times menuing, and the client's own menu
 makes those times differ from the stock game's.
 
@@ -53,16 +53,16 @@ your own save or make one, and no download button. If a save's file is missing (
 them), its button is greyed out and a note says "The Vault save is missing from this client:
 reinstall it to add it", or the same for the Container Ride.
 
-The same choice is in *Settings > Timer & splits > Fullgame > Single player start*, and the category is in
-*Settings > Timer & splits > Fullgame > Category*.
+The same choice is in *Settings > Full game > Where a run starts > Single player*, and the category is in
+*Settings > Full game > Timer > Category*.
 
 ### Chapter runs
 
 A chapter run from chapter 2 on starts the way that chapter starts in the middle of a full game
-run, as speedrun.com's board variables have it. Two rows in *Settings > Timer & splits > Fullgame*,
+run, as speedrun.com's board variables have it. Two rows in *Settings > Full game > Where a run starts*,
 both on by default, set this up:
 
-- **Chapter runs start with betsrighter**: in chapters 2 to 9 the player takes no damage.
+- **Chapters start with betsrighter**: in chapters 2 to 9 the player takes no damage.
 - **Chapter 9 starts with crouch fly**: chapter 9 starts with the funnel crouch fly carried over
   from Repulsion Polarity.
 
@@ -103,8 +103,8 @@ Watching a run is allowed in Run and Practice mode, like the challenge mode boar
 ## Timing
 
 - The fullgame timer counts the game's ticks from the start rule, on map changes, and **Load
-  removal** pauses it while the game loads. Both can be switched off in Settings (**Fullgame
-  autosplitter**, **Load removal**).
+  removal** pauses it while the game loads. Both can be switched off in Settings (**Autosplitter**,
+  **Load removal**).
 - Pausing doesn't add time, except on **Wakeup** (sp_a1_wakeup) in a single player run: the rules
   time a pause there, so the timer counts it too. `p2sr_status` and the client's log show those
   paused ticks for verifiers.
@@ -123,7 +123,7 @@ One. See [Mods and modpacks](Mods-and-modpacks).
 ### Importing your LiveSplit splits
 
 Coming from LiveSplit? Bring your fullgame, chapter and course history along: in *Settings >
-General > Import*, the **Import LiveSplit splits** row's **Import…** button opens the review (the
+Import > Your times*, the **LiveSplit** row's **Import…** button opens the review (the
 main menu offers it once on the first start too, see [Moving from SAR](Moving-from-SAR)). Bring
 your files in one of two ways:
 

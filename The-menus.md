@@ -37,7 +37,7 @@ Keys: the arrow keys move, **Enter** selects, **Tab** switches between Run and P
 opens the [pre-run check](What-counts-as-a-legal-run#the-pre-run-check), **F1** opens Settings.
 
 The menu's background drifts through the chambers' pictures, and the bottom right names the one
-showing ("Background"). *Settings > General > Menu > Cycle
+showing ("Background"). *Settings > General > Menus > Moving
 chamber pictures* turns that off for one still picture.
 
 ## Run mode and Practice mode
@@ -142,7 +142,7 @@ To make it taller or shorter, drag its bottom edge (the bar in the middle of tha
 under the mouse). It keeps room for the input line and a few lines of output, and always leaves a
 strip of the game below it. The height is kept for the next start, and a double click on the edge
 puts the default back. *Settings > General > Console > Console height* sets the same height;
-**Lines at the top left** and **Seconds at the top left** set how many recent lines show at the
+**Lines at the top left** and **Seconds they stay** set how many recent lines show at the
 top left of the screen during play, and for how long (see [Settings](Settings#console)).
 
 ![The console with the mouse on its bottom edge](images/console-edge.png)
