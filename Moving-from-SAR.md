@@ -85,6 +85,9 @@ The review lists every change before you press **Apply**:
   becomes its place: `sp_cm` and `coop_cm` are challenge mode, `fullgame` and `anypc` are single
   player's full game, and `amc`, `ac` and `solocoop` are coop's full game. A rule for another
   game option, or one that runs game commands, is skipped with the reason.
+- **Binds that work in one place**: a key behind srconfigs' `cm_only`, `non_cm_only` or `cat_only`
+  becomes a custom action that works only there, such as a crouch key for challenge mode. What
+  can't be limited to a place is listed under what is skipped.
 
 **Viewsnaps.** srconfigs' viewsnap routes are built into the client: turn on
 [Viewsnaps](Viewsnaps) and bind **Arm next snap**, **Previous snap** and **Reset mouse**. Your
