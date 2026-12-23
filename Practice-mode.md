@@ -23,6 +23,8 @@ run](What-counts-as-a-legal-run).
   [finish panel](Challenge-mode) or **Select chamber** in the
   [pause menu](The-menus#select-chamber), brings you back to this screen.
 
+The **Takeover** block on the same screen starts the chamber in a [takeover](#takeover).
+
 ## A recorded partner
 
 A coop chamber on the **Practice** screen also has a **Start** choice: **Alone** or **With
@@ -33,8 +35,9 @@ With a partner online, it starts for both of you.
 A recorded partner needs the **Challenge mode** switch on: with it off, **With recorded partner**
 can't be picked and the chamber starts alone. Your choice comes back when you switch it on.
 
-With a recorded partner, the chamber starts as Solo Co-op in challenge mode, and the other robot replays the partner of a board run: the world record, or the run you
-picked with **Compare** (below). Its demo downloads from the boards, so you
+With a recorded partner, the chamber starts as Solo Co-op in challenge mode, and the other robot replays the partner of the run your
+splits compare against: your personal best, the world record, or the run you picked with **Compare**
+(below). When your personal best has no demo of both robots, the world record's partner plays. The demo downloads from the boards, so you
 need to be online the first time.
 
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
@@ -225,6 +228,11 @@ Play on from any point of the run you compare with. In *Session settings > Takeo
 mouse*, under **Practice**). With **Your point**, press the key while the run plays. Restart goes
 back to the point; **Stop**, the pause menu's Restart or another map ends it. It never counts as a
 run. Takeover is for chambers in challenge mode.
+
+You can also set it up before the level starts: on the **Practice** screen, choose **Take over**, the
+run (your personal best, the world record or the run you picked on the board), the point and the
+lead-in, then **Start**. The run plays up to that point and you go on from there. Your splits and a
+recorded partner use the same run.
 
 It works in Solo Co-op too: beside a recorded partner, who keeps exactly in step until you have the
 controls, or with both robots playing the run and both yours after the handover. That needs a run
