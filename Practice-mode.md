@@ -146,7 +146,7 @@ hides their sections and offers **Switch to Practice**.
 |---|---|---|
 | Bookmarks | **Save bookmark**, **Load bookmark** | Saves your position, and takes you back to it. The **Bookmark slot** setting (1 to 9) picks which of nine |
 | Savestates | **Save savestate**, **Load savestate** | Saves the game, and loads it on the map it was saved on. The **Savestate slot** setting (1 to 9) picks which |
-| Noclip | **Noclip** | Fly through walls, or stop |
+| Noclip | **Noclip** | Fly through walls, or stop. It turns off when you leave Practice |
 | Timescale | **Timescale** | Switches between normal speed and the **Practice timescale** setting (0.5 by default, from 0.1 to 10) |
 | Segment loops | **Restart segment**, **Loop between bookmarks**, **Loop between splits** | Go back to the start of the looping segment; loop from bookmark 1 to bookmark 2; or loop between two split zones |
 | Custom EHM | **Set slot serial** | The next time the entity in the **EHM entity slot** setting is removed, its slot gets the **EHM serial** setting's serial (16384 by default, the one that causes entity handle misinterpretation). The game says which slot changed |

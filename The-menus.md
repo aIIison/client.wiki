@@ -134,8 +134,10 @@ walk the history, Ctrl A selects all, Ctrl C copies, Ctrl F filters, Esc closes.
 line offers **Copy** and **Select all**.
 
 Completion lists 8 matches at a time. Tab goes through all of them, and the list scrolls along;
-Shift Tab goes back. After a command and a space it offers what the game itself offers for that
-command, such as map names after `map` or demos after `playdemo`. The game's developer messages
+Shift Tab goes back. After a command and a space it offers what can follow it, such as map names
+after `map`, demos after `playdemo` or the slots after `p2sr_save`. A bind completes from start to
+end: the key, with what it does now, then the command and its own words, with quotes added where
+they are needed. After a `;` the next command completes too. The game's developer messages
 are on.
 
 To make it taller or shorter, drag its bottom edge (the bar in the middle of that edge lights up
