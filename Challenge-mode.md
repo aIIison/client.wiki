@@ -109,6 +109,8 @@ If **Restart behind PB pace** is on, the client restarts for you once you are be
 
 ![The run-finished screen](images/guide-run-finished.png)
 
+A run ends at the end flags. The few single player chambers without flags end when you leave the level.
+
 The game pauses when you finish. Your time, gap to PB, world record and board rank stay
 at the top while you look at other chambers. Select the save status under the chamber name
 or press **I** to see what happens to the submission and why a run didn't count.
