@@ -227,6 +227,11 @@ mouse*, under **Practice**). With **Your point**, press the key while the run pl
 back to the point; **Stop**, the pause menu's Restart or another map ends it. It never counts as a
 run. Takeover is for single player chambers in challenge mode.
 
+In a game with **Instant savestates**, **Take over** or Restart brings you straight back to the lead-in.
+From the second try on, the line shows which try it is and your best gap to the run at the finish. After
+a death the chamber loads and the run plays again up to your point. An attempt you took over records no
+demo.
+
 ## Trigger view and trigger editor
 
 Split triggers are the zones that time your splits. In Practice mode you can see and edit them.
