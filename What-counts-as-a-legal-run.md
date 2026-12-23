@@ -42,10 +42,11 @@ start a new attempt, when a map loads outside a run, or when you switch between 
 After a finish it stays until the next start, so it agrees with the run-finished panel. The game's
 loading screens don't count, and Solo Co-op runs, which may keep `sv_cheats` on, are never marked.
 
-The client's development commands (the ones that draw in the world, move or drive a player, or
-change how a coop partner spawns) only work in Practice mode. Trying one in Run mode does nothing,
-but marks the attempt or run going on as not legal, as does one left on from Practice when you
-switch to Run. A new attempt clears it once nothing of the kind is on.
+The client's development commands (the ones that draw in the world, move or drive a player, force
+the frame pacing, change how a coop partner spawns, or print what the game is doing) only work in
+Practice mode. Trying one in Run mode does nothing, but marks the attempt or run going on as not
+legal. Switching to Run turns off what they left on from Practice. If one that changes something was
+on, the attempt going on is marked too, and the next attempt starts clean.
 
 A game started for one of the client's scripted tests says **Run · not legal** with the reason
 "Test mode" for the whole session. You won't see it when you start the game the usual way.
