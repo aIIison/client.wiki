@@ -114,7 +114,7 @@ that. In *Settings > Demos & boards > Demos*, under **Advanced**:
   `showconsole`, `con_enable` and `sv_cheats`. **Reset** brings it back.
 
 This works for every demo, also ones the game plays itself, and only while a demo plays, so it's
-fine during runs. On Linux it isn't there yet: it comes with the aligned start.
+fine during runs.
 
 ## The timer while you watch
 

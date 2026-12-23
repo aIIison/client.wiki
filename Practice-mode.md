@@ -186,8 +186,7 @@ In exclusive fullscreen the display may blink once while the game swaps. Online 
 over: the game comes back to the main menu and says so, and you start the session with your
 partner again. If the game can't put you back where you were, it starts the map from its start
 and tells you why. Without instant savestates, the savestate keys only say what
-they need. On Linux the game can't restart itself yet, so instant savestates aren't available
-there for now.
+they need.
 
 In Solo Co-op (split screen) a savestate holds both robots, so it works there too. It also works in
 online coop, when both players run this version of P2SR: a load takes both of you back, with the timer
@@ -250,7 +249,7 @@ Split triggers are the zones that time your splits. In Practice mode you can see
 **Trigger view** (*Pause menu > Session settings > Tools > Show triggers*, off at first) draws the zones in the world.
 The ones your splits are tied to are drawn in the accent blue with their name, and the part of a
 zone that lies behind a wall is dimmed with dashed edges. **Show every map trigger** also draws
-every other trigger of the map in grey. (Linux draws zones only, for now.)
+every other trigger of the map in grey.
 
 **Trigger editor** opens with **Edit triggers** in the [pause menu](The-menus#pause-menu) or on the
 Practice screen, with **Edit** on the [Split triggers page](Settings#split-triggers) (*Settings >
