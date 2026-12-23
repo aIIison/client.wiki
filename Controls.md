@@ -1,8 +1,26 @@
-![The Keys & mouse page](images/guide-controls.png)
+![The key map, with a key that works differently in challenge mode](images/key-map.png)
 
 *Settings > Keys & mouse* is the one page for the mouse and every gameplay key, the client's actions
-included. It is one list: **Key map** (the key sections below, then **Your keys**, every key you have bound
-in one place), then **Mouse**, **Movement** and **Custom actions**.
+included: **Key map**, then **Mouse**, **Movement** and **Custom actions**.
+
+## The key map
+
+**Key map** shows what every key and mouse button does, coloured by kind. Press a key to go to it, then
+**Enter** to choose what it does.
+
+- **Drag** an action onto a key to give it that job, or a key onto another to swap them. Without the
+  mouse: the arrows move, **Enter** changes, **Del** clears and **Ctrl+Z** undoes.
+- **The tabs pick a place** (**Tab** goes to the next): **Everywhere**, **Single player**, **Coop**,
+  **Challenge mode**, **Full game** and **Practice**. What you set in a place works only there. The key's
+  usual job stays off there, unless you pick **Runs too**. In a place, the keys that differ are lit
+  and the others faded.
+- **Everything a key can do** lists every action with its keys. **No key yet** and **In use twice**
+  shorten it.
+- The key you are on shows its jobs, with **Change**, **Remove**, **Add another**, **Move to another key**
+  and **Clear the key**. When one press would do two of the game's actions, it warns you: in a run, one
+  press may only do one.
+- **Mouse** and **Number pad** switch the picture on the right.
+- **List** shows the keys as rows instead, as described below.
 
 ## The mouse
 
@@ -13,7 +31,7 @@ directly, without the system's acceleration). Each has **Reset**, and **Mouse se
 
 ## How the keys are saved
 
-Each key you set here is the **game's own bind** for that action. The game keeps it in its own
+Each key you set here for **Everywhere** is the **game's own bind** for that action. The game keeps it in its own
 configuration, like a key you set in the stock options, and the client writes nothing of its own
 for it. That means the keys work the same with or without the client's screens, and a key you set
 here also shows up if you look at the game's binds some other way.
@@ -21,7 +39,11 @@ here also shows up if you look at the game's binds some other way.
 Keys used inside the client's own screens (arrows, Enter, Esc, a screen's shortcut letters) are
 fixed and are not on this page.
 
-## Changing a key
+A key for one place is kept by the client, as a [custom action](Custom-actions) that works only there.
+
+## Changing a key in the list
+
+Pick **List** at the top right of the key map.
 
 Each action lists the keys it has. An action can have several.
 
