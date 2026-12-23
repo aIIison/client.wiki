@@ -500,6 +500,7 @@ there and in Settings (Timer, Challenge mode, Demos): a change in one place show
 | **Noclip** | Flies through walls while on, the same as the **Noclip** key |
 | **Timescale** | Plays at the practice timescale while on, the same as the **Timescale** key |
 | **Practice timescale** | The game's speed while **Timescale** is on (0.1 to 10, 0.5 by default). Saved |
+| **Route line** | A soft line shows where the run you compare against goes next, from where you are. It works in challenge mode with the ghost on or off, and is off in Run mode |
 
 #### Savestates & bookmarks
 In Practice mode the heading has a restart button: **Restart with instant savestates** in a game
