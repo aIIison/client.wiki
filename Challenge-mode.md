@@ -52,16 +52,12 @@ the one you had open, and the browser on the chamber you were last on:
   what your splits compare against, see [Timer, splits, comparisons and the
   ghost](Timer,-splits,-comparisons-and-the-ghost)), **Watch** (play its demo, see [Demos](Demos-and-the-demo-viewer)) and **Video**
   (opens its page in your browser). A coop run shows both players side by side, Atlas in blue and
-  P-body in orange, each with their own **Watch** (the demo from their side), **Video** (when that
-  player uploaded one) and **Practice with this partner**, and the run's one **Compare** beside its
+  P-body in orange, each with their own **Watch** (the demo from their side) and **Video** (when that
+  player uploaded one), and the run's one **Compare** beside its
   time. On older runs, where the boards don't know who hosted, the players have no colour.
-  **Practice with this partner** makes that run the one your splits compare against and starts the
-  chamber in Solo Co-op with that player as your recorded partner, you as the other robot (see
-  [Practice mode](Practice-mode)). On an older run the client first downloads that player's demo
-  to find out which robot they were, then starts.
-
-  ![A coop board with Practice with this partner](images/guide-board-practice-partner.png)
- A download shows its progress with a **Cancel** button. The
+  To practice with a run's player, press **Compare** on it, then **Practice**, and start **With
+  recorded partner** (see [Practice mode](Practice-mode)).
+  A download shows its progress with a **Cancel** button. The
   tab only appears when the boards know the chamber.
 
 Under every tab, just above **Play**, are the run settings, always in view:
@@ -80,7 +76,7 @@ They are the same switches as in *Settings* (*Challenge mode* and *Demos & board
 
 - **Play** (Enter) starts the chamber in Run mode, whichever mode you were in. For a coop chamber it opens the
   [coop lobby](Coop) to invite a partner.
-- **Practice** (P) starts the chamber in [Practice mode](Practice-mode).
+- **Practice** (P) opens the [Practice screen](Practice-mode) on this chamber.
 - **Watch PB demo** (W) plays your best run's demo: the one on the boards when that run is faster than
   the PB on this computer, which is downloaded first, else the one on this computer. The demo's title
   says which. Offline, you get the one on this computer.
@@ -124,8 +120,7 @@ See [What counts as a legal run](What-counts-as-a-legal-run).
   is relative to your PB for the selected chamber. Steam friends have a small friend icon on their picture. Turn on
   **Friends only** to rank just you and your friends. **WR** returns to the full board.
   Use the demo icon to watch a demo and the play icon to open a video. In coop, each player has
-  their own demo, video and **Practice with this partner**, which leaves the chamber and starts it
-  in Solo Co-op with that player as your recorded partner.
+  their own demo and video.
 - **Review the run.** **Splits** always shows the chamber you finished. Check your split
   times, golds, sum of best and PB history here. The table has four columns: **Split**,
   **Time**, **Compare** and **Delta**. **Compare against** next to

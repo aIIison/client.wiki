@@ -26,14 +26,15 @@ run](What-counts-as-a-legal-run).
 ## A recorded partner
 
 A coop chamber on the **Practice** screen also has a **Start** choice: **Alone** or **With
-recorded partner** (**Tab** switches it), and **Start in practice** (Enter) starts the one picked. The
-choice stays as you leave it.
+recorded partner** (**Tab** switches it), and **Start in practice** (Enter) starts the one picked. **With
+recorded partner** and **Challenge mode** are on until you change them, and stay as you leave them.
+With a partner online, it starts for both of you.
 
 A recorded partner needs the **Challenge mode** switch on: with it off, **With recorded partner**
 can't be picked and the chamber starts alone. Your choice comes back when you switch it on.
 
 With a recorded partner, the chamber starts as Solo Co-op in challenge mode, and the other robot replays the partner of a board run: the world record, or the run you
-picked with **Practice with this partner** (below). Its demo downloads from the boards, so you
+picked with **Compare** (below). Its demo downloads from the boards, so you
 need to be online the first time.
 
 ![The Practice screen on Doors, with a recorded partner](images/guide-practice-partner.png)
@@ -46,13 +47,11 @@ settings > Recorded partner*), the
 (its runners, and whether it's the world record or its place on the board), its **Time**, and how
 its **Demo** is doing: waiting for the board, downloading, ready, no demo of the partner's robot,
 or couldn't be downloaded. The download starts as soon as you pick the chamber, so the start is
-quicker. Without a demo, **With recorded partner** can't be picked. When the download failed,
+quicker. Without a demo, or offline, the chamber starts alone. When the download failed,
 **Retry download** tries again.
 
-To practise with another run's player, open the chamber's **Board** tab in the [chamber
-browser](Challenge-mode) (or the board on the finish screen) and press **Practice with this
-partner** next to that player's name. They become your recorded partner and **You play** switches
-to the other robot.
+To practise with another run's player, press **Compare** on that run in the chamber's **Board** tab
+in the [chamber browser](Challenge-mode), then **Practice**. **You play** picks your robot.
 
 **Partner timing** sets how it plays: **Adaptive** (the default) or **Exact**. A change takes effect
 at the next level start.
