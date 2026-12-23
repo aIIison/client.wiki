@@ -156,7 +156,7 @@ challenge mode: the timer and the splits go back too. Each one takes about 350 M
 lasts until you change the map or quit.
 
 Keys you hold while a savestate or a bookmark loads stay held, so you keep moving from the loaded
-spot. Keys you held when you saved it aren't pressed again.
+spot. Keys you held when you saved it aren't pressed again. Your options and key binds stay as they are now, too.
 
 They only exist in a game started with them. To keep a copy of the game's memory, they replace
 the game's memory allocator as it starts, so **no run counts in a game started with them**: the

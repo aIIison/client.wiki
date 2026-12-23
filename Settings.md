@@ -15,6 +15,9 @@ Every page with sections (the client's own pages, **Video**, **Audio**, **Contro
 sections, with a heading over each, and its sections are listed under the open page. Click a
 section to scroll the list to it. As you scroll, the section you are reading stays highlighted.
 
+- **Nothing needs saving.** Options and keys, the game's own included, are saved when you close a menu, survive a
+  crash, and stay as they are when you load a savestate. Only a key bound in the console while you play waits for the
+  next pause or the end of the level.
 - **Search all settings** at the top of the page finds rows on every page: the client's own
   sections, mods and their settings, **Video**, **Audio** and **Controls**. It looks at a row's name,
   its description and its section, and every word you type has to appear somewhere ("hud scale"
