@@ -330,7 +330,7 @@ Your own actions, made of settings, game options and one game action, each with 
 |---|---|
 | **HUD** | Draws the in-run HUD: timer, splits, speed, inputs and status |
 | **Edit layout** (button on the row) | Opens the [HUD editor](The-HUD-and-the-HUD-editor) |
-| **HUD scale** | The size of the whole HUD in percent (50 to 200, 100 by default), on top of each element's own size |
+| **HUD scale** | The size of the whole HUD (50% to 200%, 100% by default), on top of each element's own size |
 
 ### Crosshair
 Your own crosshair and portal indicator in place of the game's. Both are off by default and
@@ -736,7 +736,7 @@ stays as you set it.
 ### Console
 | Row | What it does |
 |---|---|
-| **Console height** | How far down the screen the client's console reaches, in percent (5 to 100, 40 by default). It always keeps room for its input line and a few lines of output, and a strip of the game below it. Dragging the console's bottom edge sets it too, and a double click there puts it back |
+| **Console height** | How far down the screen the client's console reaches (5% to 100%, 40% by default). It always keeps room for its input line and a few lines of output, and a strip of the game below it. Dragging the console's bottom edge sets it too, and a double click there puts it back |
 | **Lines at the top left** | How many recent console lines show at the top left of the screen (0 to 32, 0 by default, which shows none) |
 | **Seconds they stay** | How long a console line stays at the top left of the screen (1 to 60 seconds, 8 by default) |
 
