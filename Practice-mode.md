@@ -214,23 +214,22 @@ In Practice the Restart key puts you back at the level's start without a loading
 **Instant savestates** and about 400 MB of memory. It works in single player and in Solo Co-op, with or
 without a recorded partner; in online coop a restart loads the level as always.
 
-**Time before the start** (1 to 15 seconds, 3 at first) is how long before the door or elevator lets
-you go you land, for a prewalk. In Solo Co-op it counts back from the drop. Restarting after a death, or **Reload level**, loads the level once.
+**Wait after a restart** (0 to 15 seconds, 3 at first) is how long before the door or elevator lets
+you go you land, for a prewalk. In Solo Co-op you land where the run starts, 1.2 seconds before the robots drop. Restarting after a death, or **Reload level**, loads the level once.
 A key bound to **Reload level** (*Settings > Keys & mouse > Key map*) always loads it. The time is on
 the Practice screen and in *Session settings > Savestates and restarts*.
 
 ## Takeover
 
-Play on from any point of the run you compare with. In *Session settings > Takeover* pick
+Play on from any point of the world record. In *Session settings > Takeover* pick
 **Take over at** and **Lead-in**, then press **Start** or your **Take over** key (*Settings > Keys &
 mouse*, under **Practice**). With **Your point**, press the key while the run plays. Restart goes
 back to the point; **Stop**, the pause menu's Restart or another map ends it. It never counts as a
 run. Takeover is for chambers in challenge mode.
 
 You can also set it up before the level starts: on the **Practice** screen, choose **Take over**, the
-run (your personal best, the world record or the run you picked on the board), the point and the
-lead-in, then **Start**. The run plays up to that point and you go on from there. Your splits and a
-recorded partner use the same run.
+point and the lead-in, then **Start**. The world record plays up to that point and you go on from
+there. During a takeover your splits and a recorded partner use it too.
 
 It works in Solo Co-op too: beside a recorded partner, who keeps exactly in step until you have the
 controls, or with both robots playing the run and both yours after the handover. That needs a run

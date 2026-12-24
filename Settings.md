@@ -201,6 +201,16 @@ right click or **Shift+Enter** on a game option's number opens its **Key & condi
 | **Resolution** | The game's size in pixels |
 | **Render scale** | Draws the 3D view at 25% to 100% of the resolution and stretches it to fill the screen: lower is faster and blurrier. Allowed in runs at any value. The client keeps it across restarts |
 | **Vertical sync** | Waits for the display before each frame: no tearing, more input delay. It works the same in every display mode: a borderless or normal window follows it too, not only fullscreen |
+| **Brightness** | The display gamma, 1.6 to 2.6: lower is brighter. Works in every display mode |
+| **Intensity** | Multiplies every colour on the screen, 0.2 to 2.0: 1.0 leaves the picture as it is. Allowed in runs at any value. The client keeps it across restarts |
+| **Fullbright** | Lights every surface a little, so dark rooms are easier to see. Off by default. Allowed in runs |
+| **Fullbright brightness** | How much light it adds, 0 to 1, 0.05 by default. It acts only while **Fullbright** is on |
+
+Both Fullbright rows are also in the pause menu's [Session settings](#session-settings-panel), in the View section: the same settings, saved the same way. The brightness shows there only while **Fullbright** is on.
+
+**Fullbright** changes the game's lighting only while it is on. Switching it off, or quitting the game,
+puts your own lighting back, so the game's own config never keeps it. Like any switch it can be
+limited to where it acts and bound to a key (toggle, or on while held) from its menu.
 
 ### Frame rate & latency
 | Row | What it does |
@@ -234,20 +244,6 @@ frame cap and with vertical sync, and Anti-Lag 2 hasn't been measured yet.
 | **Field of view** | How wide the view is, 45 to 140 degrees. The client keeps it through every load |
 | **Portal gun field of view** | How wide the portal gun is drawn, 40 to 90 degrees. The client keeps it through every load |
 | **No weapon sway** | The portal gun stays fixed in view instead of trailing behind as you turn |
-
-### Picture
-| Row | What it does |
-|---|---|
-| **Brightness** | The display gamma, 1.6 to 2.6: lower is brighter. Works in every display mode |
-| **Intensity** | Multiplies every colour on the screen, 0.2 to 2.0: 1.0 leaves the picture as it is. Allowed in runs at any value. The client keeps it across restarts |
-| **Fullbright** | Lights every surface a little, so dark rooms are easier to see. Off by default. Allowed in runs |
-| **Fullbright brightness** | How much light it adds, 0 to 1, 0.05 by default. It acts only while **Fullbright** is on |
-
-Both rows are also in the pause menu's [Session settings](#session-settings-panel), in the View section: the same settings, saved the same way. The brightness shows there only while **Fullbright** is on.
-
-The row changes the game's lighting only while it is on. Switching it off, or quitting the game,
-puts your own lighting back, so the game's own config never keeps it. Like any switch it can be
-limited to where it acts and bound to a key (toggle, or on while held) from its menu.
 
 ### Graphics quality
 | Row | What it does |
@@ -372,7 +368,7 @@ half-pixel steps moves to the nearest one.
 | **Colour** | Picked from the swatch, or typed as `#RRGGBB`, white by default; `#00FF00` is green. Add two digits for the opacity, `#RRGGBBAA`: `#00FF0080` is half-seen green, `00` unseen, `FF` solid. Anything else keeps the default. It tints a crosshair picture too; white keeps the picture's own colours |
 | **Arm length**, **Gap** | In pixels: 6 and 3 by default, in steps of 0.5 |
 | **Thickness** | In pixels: 2 by default, 0.5 to 16 in steps of 0.5 |
-| **Outline** | A black border this many pixels wide (0 to 4, 1 by default, in steps of 0.25), so the crosshair shows on any wall. A picture gets it too; set 0 for a picture that has its own |
+| **Outline** | A black border this many pixels wide (0 to 4, 1 by default, in steps of 0.5), so the crosshair shows on any wall. A picture gets it too; set 0 for a picture that has its own |
 
 Under **Advanced**:
 
@@ -469,7 +465,7 @@ follows.
 | **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate |
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use. The two buttons beside it save and load that bookmark |
 | **Instant savestates** | Whether the game runs with [instant savestates](Practice-mode#instant-savestates). Changing it restarts the game, with **Restart to change** on the row. A game started with them can't count for runs |
-| **Time before the start** | How long before the door or elevator lets you go an [instant restart](Practice-mode#instant-restarts) puts you, for a prewalk: 1 to 15 seconds, 3 by default. Also on the Practice screen |
+| **Wait after a restart** | How long before the door or elevator lets you go an [instant restart](Practice-mode#instant-restarts) puts you, for a prewalk: 0 to 15 seconds, 3 by default. In Solo Co-op you start where the run does instead. Also on the Practice screen |
 | **Guest bookmarks** | Only while you host online coop: lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
 | **Guest savestates** | Only while you host online coop: the same for your guest's savestates |
 
@@ -491,7 +487,7 @@ the heading starts a takeover. Both rows are on the Practice screen too.
 | Row | What it does |
 |---|---|
 | **Take over at** | Where you take over: **Your point**, or one of the run's moments |
-| **Lead-in** | How many seconds of the run you see before the point (2 by default) |
+| **Lead-in** | How many seconds of the run you see before the point: 0 to 5, 2 by default |
 
 ### Loops
 The **Restart segment** button on this section starts the segment you are looping again.
@@ -533,7 +529,7 @@ more than one route, to choose the route it arms. The keys are on [Controls](Con
 ### View
 | Row | What it does |
 |---|---|
-| **Fullbright**, **Fullbright brightness** | As on the [Video page](#picture). The brightness shows only while **Fullbright** is on |
+| **Fullbright**, **Fullbright brightness** | As on the [Video page](#display). The brightness shows only while **Fullbright** is on |
 | **Funnel into portals** | The game's help that eases you into a portal you walk toward (on by default). A challenge mode run and Practice mode can switch it off; a full game run keeps it on (see [What counts as a legal run](What-counts-as-a-legal-run)) |
 
 ### Coop

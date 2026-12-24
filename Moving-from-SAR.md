@@ -59,7 +59,12 @@ The review lists every change before you press **Apply**:
 - **Key binds** become the client's own: a toggle alias switches the matching Settings row, a
   +/- pair holds it, a value flip switches between two values, and scroll redirects or binds that
   do several things become [custom actions](Custom-actions). A bind that only works in challenge
-  mode gets that row's value in challenge mode. Plain game binds stay as they are.
+  mode gets that row's value in challenge mode. Other game binds stay as they are.
+- **Commands the client has its own for**: a key that restarts the level (`restart_level`, `do_reset`,
+  `restart`, on its own or in an alias) becomes **Restart**. `sar_teleport_setpos` and `sar_teleport`
+  become **Save bookmark** and **Load bookmark**, `sar_chat` becomes **Chat**, a toggle of
+  `in_forceuser` becomes **Switch robot**, and a toggle of `host_timescale` between 1 and another speed
+  becomes **Timescale** with that speed.
 - **Settings**: every SAR setting the client has a row for, with its value:
 
   | SAR | Client |
