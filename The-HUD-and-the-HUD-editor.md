@@ -69,7 +69,8 @@ Open it from the pause menu with **HUD layout**, or from *Settings > HUD & cross
 layout** button.
 
 Every element the layout shows has a frame with its name; hidden elements aren't drawn. The coop
-connection is drawn in solo too, dimmed and marked **Coop only**, so you can place it. **Drag** an
+connection is drawn in solo too, dimmed and marked **Coop only**, so you can place it. An element with nothing to show right now, such as the
+viewsnap hint on a map without one, shows an example. **Drag** an
 element to move it; it snaps to the screen's
 edges, the centre lines, a safe margin and to other elements, with guides showing what it lines up
 with. Elements always stay on the screen: one dropped past an edge, or made bigger next to one, moves
