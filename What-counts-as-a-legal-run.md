@@ -51,7 +51,8 @@ on, the attempt going on is marked too, and the next attempt starts clean.
 A game started for one of the client's scripted tests says **Run · not legal** with the reason
 "Test mode" for the whole session. You won't see it when you start the game the usual way.
 
-A game started with instant savestates (**Restart with instant savestates** in Practice mode) says
+A game started with instant savestates (**Restart with instant savestates** in Practice mode, or
+**Start with instant savestates** when the client asks at the next start) says
 **Run · not legal** with the reason "Instant savestates" for the
 whole session: they replace the game's memory allocator as it starts, which runs can't have. The
 reason goes into the demos' signed data, and no time is uploaded to the boards. **Restart for

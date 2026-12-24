@@ -167,7 +167,10 @@ That is why only a new start changes them:
   Practice mode it is at the top right of the main menu, the pause menu and the Practice screen.
 - **Restart for runs** starts the game again without them. It is beside the **Run** /
   **Practice** switch and in the pre-run check while the game has them.
-- **The next time you start P2SR Client** the game starts for runs again, without them.
+- **The next time you start P2SR Client** after a game with them, it asks before the game starts:
+  **Start with instant savestates** or **Start for runs**. Start for runs is the default, so Enter,
+  Escape or closing the window gives a game where runs count. The answer is for that start only.
+  After a game without them it asks nothing.
 
 A restart closes the game and starts it again in a few seconds, back where you were: the same map
 (or menu screen) in Practice mode with instant savestates, standing where you stood and moving as
