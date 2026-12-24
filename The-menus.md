@@ -19,7 +19,7 @@ The left side lists where you can go:
 A blue line marks the selected entry. Press **Right** to move to **Resume** and **Left** to
 return to Challenge mode.
 
-The right side groups your times and session totals in one panel.
+Beside it, one panel groups your times and session totals.
 
 - **Continue** shows your last chamber, personal best, world record, gap to the record and
   number of attempts. Choose **Resume** to play it again. Before your first chamber, the panel
@@ -28,6 +28,20 @@ The right side groups your times and session totals in one panel.
   time itself and how much you improved. Click a row to open that chamber in the
   [chamber browser](Challenge-mode).
 - **This session** shows your attempts, new PBs and play time.
+
+On the right is your player card:
+
+- **Your name, picture and role** on the challenge mode boards. The role is the highest one your points
+  earn now.
+- **Challenge mode** shows your points and place overall, in single player and in coop, how many
+  world records and top 10 places you have, and how many chambers you have a time in. Points have
+  the colour of the role they earn. Click it to open [Challenge mode](Challenge-mode).
+- **Fullgame** shows your best time and place in each category on speedrun.com. Add your name there
+  once: choose **Add speedrun.com name**, or fill in *Settings > Demos & boards > Boards > Your
+  speedrun.com name*. Click a row to open that category's board on the [Fullgame screen](Fullgame).
+
+Places have the same colours as on the boards' website everywhere in the client, and first place is
+a trophy.
 
 The top right has the run badge (see [What counts as a legal run](What-counts-as-a-legal-run)) and the
 **Run** / **Practice** switch. The bottom line shows the client's version and status dots for

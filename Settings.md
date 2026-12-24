@@ -615,6 +615,7 @@ Under **Advanced**:
 |---|---|
 | **Leaderboards** | Shows the challenge mode boards and downloads runs to watch |
 | **Open the board at** | Opens the [finish screen](Challenge-mode#when-you-finish) at **Around my PB** (default), **World record** or **Friends only**. Without a PB, the list starts at the top. |
+| **Your speedrun.com name** | Shows your fullgame times and places on the [main menu](The-menus#main-menu). Empty by default |
 | **Use the old boards when offline** | When the boards can't be reached, reads single player times and demos from board.portal2.sr instead |
 
 Under **Advanced**:
