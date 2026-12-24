@@ -152,10 +152,12 @@ line offers **Copy** and **Select all**.
 
 Completion lists 8 matches at a time. Tab goes through all of them, and the list scrolls along;
 Shift Tab goes back. After a command and a space it offers what can follow it, such as map names
-after `map`, demos after `playdemo` or the slots after `p2sr_save`. A bind completes from start to
-end: the key, with what it does now, then the command and its own words, with quotes added where
-they are needed. After a `;` the next command completes too. The game's developer messages
-are on.
+after `map`, demos after `playdemo` or the slots after `p2sr_save`. After a variable it offers the
+value it has now and its default, after `toggle` and the other commands that take a variable the
+variables, and after `+p2sr_action` your custom actions by number, with their names beside them. A
+bind completes from start to end: the key, with what it does now, then the command and its own
+words, with quotes added where they are needed. After a `;` the next command completes too. The
+game's developer messages are on.
 
 To make it taller or shorter, drag its bottom edge (the bar in the middle of that edge lights up
 under the mouse). It keeps room for the input line and a few lines of output, and always leaves a
