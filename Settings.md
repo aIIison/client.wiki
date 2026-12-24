@@ -464,7 +464,7 @@ follows.
 |---|---|
 | **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate |
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use. The two buttons beside it save and load that bookmark |
-| **Wait after a restart** | How long before the door or elevator lets you go an [instant restart](Practice-mode#instant-restarts) puts you, for a prewalk: 0 to 15 seconds, 3 by default. In Solo Co-op you start where the run does instead. Also on the Practice screen |
+| **Wait after a restart** | How long before the door or elevator lets you go an [instant restart](Practice-mode#instant-restarts) puts you, for a prewalk: 0 to 15 seconds, 3 by default. Not in coop, where you start where the run does. Also on the Practice screen |
 | **Take over at** | Only during a [takeover](Practice-mode#takeover), in the place of the row above: the point you take over at, **Your point** or one of the run's moments |
 | **Lead-in** | Only during a takeover: how many seconds of the run you see before the point, 0 to 5, 2 by default |
 | **Guest bookmarks** | Only while you host online coop: lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
