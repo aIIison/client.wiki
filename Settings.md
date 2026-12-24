@@ -330,6 +330,7 @@ Your own actions, made of settings, game options and one game action, each with 
 |---|---|
 | **HUD** | Draws the in-run HUD: timer, splits, speed, inputs and status |
 | **Edit layout** (button on the row) | Opens the [HUD editor](The-HUD-and-the-HUD-editor) |
+| **HUD scale** | The size of the whole HUD in percent (50 to 200, 100 by default), on top of each element's own size |
 
 ### Crosshair
 Your own crosshair and portal indicator in place of the game's. Both are off by default and

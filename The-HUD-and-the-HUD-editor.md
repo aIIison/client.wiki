@@ -162,7 +162,7 @@ Every change shows at once and is saved with the layout you are editing, so an
 element can look different in each layout. **Cancel** puts the options back too.
 
 An element with many options, such as **Performance**, lists them under small headings
-(**Frame rate**, **Latency**, **Graphs**, **Display**). When they don't all fit on the screen, the
+(**Look**, **Frame rate**, **Latency**, **Graphs**). When they don't all fit on the screen, the
 list scrolls inside the panel with the mouse wheel; the option you click or type in always
 scrolls fully into view.
 
@@ -173,6 +173,11 @@ Every element has these, the fullgame timer and mods' elements included:
 | **Size** | Makes the element smaller or larger (50% to 200%). It grows from the corner or edge it is attached to. **−** and **+** go in steps of 10%; the corner square sets any whole percent |
 | **Opacity** | Makes the whole element see-through (20% to 100%) |
 | **Background** | Turns the dark panel behind the element on or off. Without it the text gets a soft shadow |
+
+These are under **Look**. An element that has **Title**, **Labels** or **Layout** lists them there too.
+
+To make the whole HUD larger or smaller, use **HUD scale** in [Settings](Settings#hud): it comes on top of each
+element's own **Size**. Elements stay where they are, so at a large scale you may want to move some apart.
 
 And each one has its own:
 
