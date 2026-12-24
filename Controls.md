@@ -89,7 +89,7 @@ defaults.
 | **Portal gun** | **Fire blue portal**, **Fire orange portal** |
 | **Interaction** | **Use**, **Zoom** |
 | **Run** | **Restart**: restarts the challenge mode chamber the way the game's own Restart does (R by default). In practice mode it restarts any map from its start, challenge mode or not. Outside challenge mode in run mode it restarts the fullgame run. In coop it works for either player and restarts for both, see [Coop](Coop#either-of-you-can-restart) |
-| **Practice** | **Save bookmark**, **Load bookmark**, **Save savestate**, **Load savestate**, **Noclip**, **Timescale**, **Restart segment**, **Loop between bookmarks**, **Loop between splits**, **Set slot serial**. Practice mode only, see [Practice mode](Practice-mode) |
+| **Practice** | **Save bookmark**, **Load bookmark**, **Save savestate**, **Load savestate**, **Noclip**, **Timescale**, **Take over**, **Set slot serial**. Practice mode only, see [Practice mode](Practice-mode) |
 | **Viewsnaps** | **Arm next snap**, **Previous snap**, **Reset mouse**, **Record snap from this view**, **Route editor**: see [Viewsnaps](Viewsnaps) |
 | **Triggers** | **Trigger editor** (F7 by default) and **Drop a split zone** (F8 by default). Practice mode only |
 | **Coop** | **Ping**, **Gestures**, **Remote view** (your partner's view), **Voice chat**, **Chat**, **Team chat** |

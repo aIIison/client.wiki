@@ -23,7 +23,7 @@ exception is sending a bug report, which asks you to copy the output of `p2sr_st
 | [Challenge mode](Challenge-mode) | The chamber browser, the board, the run-finished panel |
 | [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost) | What the timer measures and what it compares against |
 | [The HUD and the HUD editor](The-HUD-and-the-HUD-editor) | The on-screen elements and how to move them |
-| [Practice mode](Practice-mode) | Savestates, bookmarks, noclip, timescale, segment loops, trigger view and editor |
+| [Practice mode](Practice-mode) | Savestates, bookmarks, noclip, timescale, takeover, trigger view and editor |
 | [Controls](Controls) | The mouse and every key, and how the keys are saved |
 | [Settings](Settings) | Every Settings page and section, row by row |
 | [Custom actions](Custom-actions) | Your own bindable actions made of settings, game options and one game action |

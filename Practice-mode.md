@@ -136,10 +136,9 @@ goes back to its run as soon as you're out of the way.
 
 Each tool is a key. Set the keys on the [Controls page](Controls) under **Practice**. With no key
 bound, use the tool from the pause menu's *Session settings*: each tool has a row or button there that
-does exactly what its key does (noclip, timescale and the segment loop are switches that show whether
+does exactly what its key does (noclip and timescale are switches that show whether
 the tool is on; the bookmark and savestate slots have Save and Load buttons; the EHM serial has a Set
-button). The **Instant savestates** row under **Savestates and restarts** has **Restart to change**
-(see below). The tools work only in Practice mode; in Run mode the panel
+button). The tools work only in Practice mode; in Run mode the panel
 hides their sections and offers **Switch to Practice**.
 
 | Tool | Controls row | What it does |
@@ -148,7 +147,6 @@ hides their sections and offers **Switch to Practice**.
 | Savestates | **Save savestate**, **Load savestate** | Saves the game, and loads it on the map it was saved on. The **Savestate slot** setting (1 to 9) picks which |
 | Noclip | **Noclip** | Fly through walls, or stop. It turns off when you leave Practice |
 | Timescale | **Timescale** | Switches between normal speed and the **Practice timescale** setting (0.5 by default, from 0.1 to 10) |
-| Segment loops | **Restart segment**, **Loop between bookmarks**, **Loop between splits** | Go back to the start of the looping segment; loop from bookmark 1 to bookmark 2; or loop between two split zones |
 | Custom EHM | **Set slot serial** | The next time the entity in the **EHM entity slot** setting is removed, its slot gets the **EHM serial** setting's serial (16384 by default, the one that causes entity handle misinterpretation). The game says which slot changed |
 
 ### Instant savestates
@@ -166,15 +164,10 @@ badge says **Run · not legal** even in Run mode (see [What counts as a legal ru
 That is why only a new start changes them:
 
 - **Restart with instant savestates** starts the game again with them, for that game only. In
-  Practice mode it is at the top of the main menu, the pause menu and the Practice screen. **Restart to
-  change** on the **Instant savestates** row does the same (*Session settings >
-  Savestates and restarts*).
+  Practice mode it is at the top right of the main menu, the pause menu and the Practice screen.
 - **Restart for runs** starts the game again without them. It is beside the **Run** /
   **Practice** switch and in the pre-run check while the game has them.
-- **The next time you start P2SR Client** after a game with them, it asks before the game starts:
-  **Start with instant savestates** or **Start for runs**. Start for runs is the default, so Enter,
-  Escape or closing the window gives a game where runs count. The answer is for that start only.
-  After a game without them it asks nothing.
+- **The next time you start P2SR Client** the game starts for runs again, without them.
 
 A restart closes the game and starts it again in a few seconds, back where you were: the same map
 (or menu screen) in Practice mode with instant savestates, standing where you stood and moving as
@@ -203,15 +196,10 @@ If a load doesn't happen, the guest sees why, for example "your host isn't in Pr
 Savestates only work in Practice mode. A game started with instant savestates is never legal, in
 either mode, until you restart for runs.
 
-**Loop between splits** uses the two split zones named in *Session settings > Loops*:
-**Loop start split** (**First split zone** by default) and **Loop end split** (**Next split zone**
-by default). The lists show the current map's splits. The key starts the loop, or ends one that is
-running. The section's **Restart segment** button starts the looped segment again.
-
 ## Instant restarts
 
 In Practice the Restart key puts you back at the level's start without a loading screen. The first restart loads the level and prepares it. It needs
-**Instant savestates** and about 400 MB of memory. It works in single player and in Solo Co-op, with or
+[instant savestates](#instant-savestates) and about 400 MB of memory. It works in single player and in Solo Co-op, with or
 without a recorded partner; in online coop a restart loads the level as always.
 
 **Wait after a restart** (0 to 15 seconds, 3 at first) is how long before the door or elevator lets
@@ -221,21 +209,20 @@ the Practice screen and in *Session settings > Savestates and restarts*.
 
 ## Takeover
 
-Play on from any point of the world record. In *Session settings > Takeover* pick
-**Take over at** and **Lead-in**, then press **Start** or your **Take over** key (*Settings > Keys &
-mouse*, under **Practice**). With **Your point**, press the key while the run plays. Restart goes
-back to the point; **Stop**, the pause menu's Restart or another map ends it. It never counts as a
-run. Takeover is for chambers in challenge mode.
+Play on from any point of the world record, in challenge mode chambers. On the **Practice** screen choose
+**Take over**, then **Take over at** and **Lead-in**, and press **Start**: the world record plays up to that point
+and you go on from there. With **Your point**, press your **Take over** key (*Settings > Keys & mouse*, under
+**Practice**) while the run plays. During a takeover your splits and a recorded partner use the world record too.
 
-You can also set it up before the level starts: on the **Practice** screen, choose **Take over**, the
-point and the lead-in, then **Start**. The world record plays up to that point and you go on from
-there. During a takeover your splits and a recorded partner use it too.
+Restart goes back to the point, with exactly the lead-in you chose; at 0 you start on the point itself. While the
+takeover is on you can change both in *Session settings > Savestates and restarts*. The pause menu's Restart or another
+map ends it. It never counts as a run.
 
 It works in Solo Co-op too: beside a recorded partner, who keeps exactly in step until you have the
 controls, or with both robots playing the run and both yours after the handover. That needs a run
 from the boards with both players' demos. It doesn't work in online coop.
 
-In a game with **Instant savestates**, **Take over** or Restart brings you straight back to the lead-in.
+In a game with [instant savestates](#instant-savestates), **Take over** or Restart brings you straight back to the lead-in.
 From the second try on, the line shows which try it is and your best gap to the run at the finish. After
 a death the chamber loads and the run plays again up to your point. An attempt you took over records no
 demo.

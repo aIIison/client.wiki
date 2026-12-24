@@ -83,7 +83,7 @@ are kept in its own game; loading one asks the host's game to move you back, so 
 who plays with the same P2SR version, and the host can refuse with **Guest bookmarks** in
 *Session settings > Savestates and restarts*. When a bookmark can't load, you see why.
 A [savestate](Practice-mode) takes both of you back, whoever loads it; the host can refuse a guest's
-with **Guest savestates**, in the same place. The other practice tools (timescale, segment loops) need the server, which runs in the host's
+with **Guest savestates**, in the same place. The other practice tools, such as timescale, need the server, which runs in the host's
 game, so a guest sees why they're unavailable. When the host goes back to Run, your noclip turns
 off first.
 

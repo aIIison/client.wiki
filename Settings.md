@@ -457,15 +457,16 @@ The tools that act when you use them have rows too, so you can use them with no 
 row shows what the tool is doing now and does exactly what its key does: press the key and the row
 follows.
 
-![Session settings in Practice mode: savestates and restarts, tools, takeover and loops](images/session-settings-tools.png)
+![Session settings in Practice mode: savestates and restarts, and tools](images/session-settings-tools.png)
 
 ### Savestates and restarts
 | Row | What it does |
 |---|---|
 | **Savestate slot** | The savestate, 1 to 9, that **Save savestate** and **Load savestate** use. The two buttons beside it save and load that savestate |
 | **Bookmark slot** | The bookmark, 1 to 9, that **Save bookmark** and **Load bookmark** use. The two buttons beside it save and load that bookmark |
-| **Instant savestates** | Whether the game runs with [instant savestates](Practice-mode#instant-savestates). Changing it restarts the game, with **Restart to change** on the row. A game started with them can't count for runs |
 | **Wait after a restart** | How long before the door or elevator lets you go an [instant restart](Practice-mode#instant-restarts) puts you, for a prewalk: 0 to 15 seconds, 3 by default. In Solo Co-op you start where the run does instead. Also on the Practice screen |
+| **Take over at** | Only during a [takeover](Practice-mode#takeover), in the place of the row above: the point you take over at, **Your point** or one of the run's moments |
+| **Lead-in** | Only during a takeover: how many seconds of the run you see before the point, 0 to 5, 2 by default |
 | **Guest bookmarks** | Only while you host online coop: lets your guest load its bookmarks, which moves its player in your game; off refuses them (on by default). See [Coop](Coop#run-or-practice-mode) |
 | **Guest savestates** | Only while you host online coop: the same for your guest's savestates |
 
@@ -479,25 +480,6 @@ follows.
 | **Show triggers** | Draws triggers and split zones in the world. Off at first |
 | **Show every map trigger** | **Show triggers** also draws the map's other triggers, in grey |
 | **Editors** | **Triggers** and **Viewsnaps** open the [trigger editor](Practice-mode#trigger-view-and-trigger-editor) and the [route editor](Viewsnaps#your-own-routes) for the map you are playing |
-
-### Takeover
-Play on from any point of the run you compare with ([Practice mode](Practice-mode#takeover)). The **Start** button on
-the heading starts a takeover. Both rows are on the Practice screen too.
-
-| Row | What it does |
-|---|---|
-| **Take over at** | Where you take over: **Your point**, or one of the run's moments |
-| **Lead-in** | How many seconds of the run you see before the point: 0 to 5, 2 by default |
-
-### Loops
-The **Restart segment** button on this section starts the segment you are looping again.
-
-| Row | What it does |
-|---|---|
-| **Loop between splits** | Loops the segment between the **Loop start split** and **Loop end split** while on, the same as its key |
-| **Loop start split** | The split zone **Loop between splits** starts in |
-| **Loop end split** | The split zone that ends a pass of **Loop between splits** |
-| **Loop between bookmarks** | Loops between two bookmarks while on, the same as its key |
 
 ### Recorded partner
 In a coop chamber. Outside challenge mode the **Recorded partner** switch is locked, since a recorded
