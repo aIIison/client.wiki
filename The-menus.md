@@ -32,7 +32,7 @@ Beside it, one panel groups your times and session totals.
 On the right is your player card:
 
 - **Your name, picture and role** on the challenge mode boards. The role is the highest one your points
-  earn now.
+  earn now, and Legends stays once you reached it.
 - **Challenge mode** shows your points and place overall, in single player and in coop, how many
   world records and top 10 places you have, and how many chambers you have a time in. Points have
   the colour of the role they earn. Click it to open [Challenge mode](Challenge-mode).
@@ -40,8 +40,8 @@ On the right is your player card:
   once: choose **Add speedrun.com name**, or fill in *Settings > Demos & boards > Boards > Your
   speedrun.com name*. Click a row to open that category's board on the [Fullgame screen](Fullgame).
 
-Places have the same colours as on the boards' website everywhere in the client, and first place is
-a trophy.
+Places have the same colours as on the boards' website everywhere in the client. First place is
+a trophy, except for your places by points, which stay numbers.
 
 The top right has the run badge (see [What counts as a legal run](What-counts-as-a-legal-run)) and the
 **Run** / **Practice** switch. The bottom line shows the client's version and status dots for
