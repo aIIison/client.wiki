@@ -119,7 +119,7 @@ See [What counts as a legal run](What-counts-as-a-legal-run).
 - **Compare times.** Scroll the **Leaderboard** or jump to **My PB** or **WR**. Each gap
   is relative to your PB for the selected chamber. Steam friends have a small friend icon on their picture. Turn on
   **Friends only** to rank just you and your friends. **WR** returns to the full board.
-  Use the demo icon to watch a demo and the play icon to open a video. In coop, each player has
+  Use the play icon to watch a demo and the screen icon to open a video. In coop, each player has
   their own demo and video.
 - **Review the run.** **Splits** always shows the chamber you finished. Check your split
   times, golds, sum of best and PB history here. The table has four columns: **Split**,

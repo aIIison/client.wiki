@@ -40,6 +40,9 @@ On the right is your player card:
   once: choose **Add speedrun.com name**, or fill in *Settings > Demos & boards > Boards > Your
   speedrun.com name*. Click a row to open that category's board on the [Fullgame screen](Fullgame).
 
+On the other screens your picture, name and role are in a box at the top right. Point at it to see the
+same card.
+
 Places have the same colours as on the boards' website everywhere in the client. First place is
 a trophy, except for your places by points, which stay numbers.
 

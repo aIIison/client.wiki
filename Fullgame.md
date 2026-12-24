@@ -77,7 +77,9 @@ screen says "Solo Co-op runs can't start from the client yet."
 A category speedrun.com has a full game board for (**Single Player: No SLA** and **SLA**, the
 three **Cooperative** categories and **Solo Co-op**) has a **Board** tab on its card (B). Your PB,
 sum of best and attempts fold into one line above the board's runs: place, runners, time, date,
-and on the right each run's buttons. Esc goes back to **Your runs**.
+and on the right each run's buttons. With
+your speedrun.com name filled in (*Settings > Demos & boards > Boards*), your own runs are highlighted.
+Esc goes back to **Your runs**.
 
 The board shows its first 100 runs, and the rest come in as you scroll: near the end of the list the
 next 100 load, with a "Loading more runs…" line under the last run, until the whole board is there.
@@ -87,9 +89,8 @@ If a part can't load, that line says so with a **Retry** button.
 
 | Button | What it does |
 |---|---|
-| **Watch the run's demos** | Downloads the demos the run links (Google Drive, Dropbox or MediaFire) and plays them in order. The screen comes back on the board when they end or you leave them |
+| **Watch in-game** | Downloads the demos the run links (Google Drive, Dropbox or MediaFire) and plays them in order. The screen comes back on the board when they end or you leave them |
 | **Video** | Opens the run's video in your browser |
-| **The run on speedrun.com** | Opens the run's page |
 
 A run whose demos can't be watched says why on its row: "No demos linked", or "Demos on a site
 the client can't fetch" when they're on another host. While demos download, a bar shows how far
