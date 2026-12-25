@@ -201,12 +201,15 @@ either mode, until you restart for runs.
 
 ## Instant restarts
 
-In Practice the Restart key puts you back at the level's start without a loading screen. The first restart loads the level and prepares it. It needs
-[instant savestates](#instant-savestates) and about 400 MB of memory. It works in single player and in Solo Co-op, with or
+In Practice the Restart key puts you back at the level's start without a loading screen, from the
+first restart on. Only a level you loaded from a save or in Run mode loads once more first. It needs
+[instant savestates](#instant-savestates) and about 400 MB of memory, or 800 MB where the wait below skips a part of the
+level's start. It works in single player and in Solo Co-op, with or
 without a recorded partner; in online coop a restart loads the level as always.
 
 **Wait after a restart** (0 to 15 seconds, 3 at first) is how long before the door or elevator lets
-you go you land, for a prewalk. In Solo Co-op you land where the run starts, 1.2 seconds before the robots drop. Restarting after a death, or **Reload level**, loads the level once.
+you go you land, for a prewalk. In Solo Co-op you land where the run starts, 1.2 seconds before the robots drop. Until you could go once on a map, a restart puts you
+where the level starts.
 A key bound to **Reload level** (*Settings > Keys & mouse > Key map*) always loads it. The time is on
 the Practice screen and in *Session settings > Savestates and restarts*.
 
