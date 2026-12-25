@@ -208,8 +208,8 @@ level's start. It works in single player and in Solo Co-op, with or
 without a recorded partner; in online coop a restart loads the level as always.
 
 **Wait after a restart** (0 to 15 seconds, 3 at first) is how long before the door or elevator lets
-you go you land, for a prewalk. In Solo Co-op you land where the run starts, 1.2 seconds before the robots drop. Until you could go once on a map, a restart puts you
-where the level starts.
+you go you land, for a prewalk. In Solo Co-op there is no such wait: you land right where both robots drop, 1.2 seconds
+into the run's time. Until you could go once on a map, a restart puts you where the level starts.
 A key bound to **Reload level** (*Settings > Keys & mouse > Key map*) always loads it. The time is on
 the Practice screen and in *Session settings > Savestates and restarts*.
 
