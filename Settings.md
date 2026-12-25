@@ -18,7 +18,7 @@ this order, and so do the search results.
 | Group | Pages |
 |---|---|
 | **Game** | [Video](#video), [Audio](#audio), [Keys & mouse](#keys--mouse), [HUD & crosshair](#hud--crosshair) |
-| **Runs & practice** | [Challenge mode](#challenge-mode), [Full game](#full-game), [Coop](#coop), [Viewsnaps](#viewsnaps), [Split triggers](#split-triggers), [Demos & boards](#demos--boards) |
+| **Runs & practice** | [Full game](#full-game), [Coop](#coop), [Viewsnaps](#viewsnaps), [Split triggers](#split-triggers), [Demos & boards](#demos--boards) |
 | **Client** | [Performance](#performance), [Mods & modpacks](#mods--modpacks), [Import](#import), [General](#general) |
 
 A page is one list of all its sections, with a heading over each, and the sections are listed
@@ -331,6 +331,7 @@ Your own actions, made of settings, game options and one game action, each with 
 | **HUD** | Draws the in-run HUD: timer, splits, speed, inputs and status |
 | **Edit layout** (button on the row) | Opens the [HUD editor](The-HUD-and-the-HUD-editor) |
 | **HUD scale** | The size of the whole HUD (50% to 200%, 100% by default), on top of each element's own size |
+| **Game's own timer** | Also shows the game's own Portals and Time panel in challenge mode chambers, next to the client's timer. Off by default |
 
 ### Crosshair
 Your own crosshair and portal indicator in place of the game's. Both are off by default and
@@ -385,14 +386,6 @@ Under **Advanced**:
 | **Portal indicator** | Draws your portal indicator in place of the game's brackets: blue on the left, orange on the right, a side only for a portal your gun can fire. A side is solid while its portal is placed |
 | **Style** | Brackets like the game's (dim while the portal isn't placed), bars or squares (an outline while it isn't); a picture set, a folder in `crosshairs` holding four PNG files, `blue_placed`, `blue_empty`, `orange_placed` and `orange_empty`, drawn in place of the shapes, each side as far from the centre as the shapes' sides (a set missing a file isn't listed); or **Hidden**: no portal indicator at all, neither the game's brackets nor your own. It works only while **Portal indicator** is on; with it off the game's own brackets show whatever the style says |
 | **Blue portal colour**, **Orange portal colour** | Each side's colour, picked from the swatch or typed as `#RRGGBB`, or `#RRGGBBAA` with its opacity |
-
-## Challenge mode
-
-### Timer
-| Row | What it does |
-|---|---|
-| **Timer** | Times challenge mode runs from the game's ticks, with splits and comparisons |
-| **Game's own timer** | Shows the game's own Portals and Time panel in challenge mode chambers, next to the client's timer. Off by default |
 
 ## Full game
 The **Category** and how a **Single player** run starts are on the [Full game screen](Fullgame).

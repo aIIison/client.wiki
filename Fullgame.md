@@ -81,11 +81,7 @@ and on the right each run's buttons. With
 your speedrun.com name filled in (*Settings > Demos & boards > Boards*), your own runs are highlighted.
 Esc goes back to **Your runs**.
 
-The board shows its first 100 runs, and the rest come in as you scroll: near the end of the list the
-next 100 load, with a "Loading more runs…" line under the last run, until the whole board is there.
-If a part can't load, that line says so with a **Retry** button.
-
-![The next runs loading under the board's first 100](images/guide-fullgame-board-more.png)
+The list holds the whole board, and the line above it says how many runs that is.
 
 | Button | What it does |
 |---|---|
