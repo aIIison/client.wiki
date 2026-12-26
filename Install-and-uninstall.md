@@ -1,88 +1,49 @@
-The client never changes the Portal 2 folder or Portal 2's settings in Steam. It runs from a
-folder of its own and has its own shortcut: starting the client starts Portal 2 with the client
-loaded. Nothing is copied into the game, no file of the game is replaced and no game setting file
-is edited by the install. Starting Portal 2 from Steam as usual still starts the game without the
-client.
+You need Portal 2 on Steam. The client has its own folder and shortcut. Start Portal 2 from Steam and you play without it.
 
-You need Portal 2 on Steam.
+## Windows
 
-## From a release package (Windows)
+1. Download `p2sr-client-<version>-win32.zip` of the newest version from [Releases](https://github.com/aIIison/client/releases). *Source code*, `p2sr-sdk` and *Run saves* on the same page aren't the client.
+2. Extract the whole zip, then double-click `Install.cmd`, the *Windows Command Script*. It doesn't work from inside the zip.
+3. Start Steam, then **P2SR Client** from your desktop or the Start menu.
 
-1. Download `p2sr-client-<version>-win32.zip` from the
-   [Releases](https://github.com/aIIison/client/releases) page. `SHA256SUMS.txt` on the same page
-   lets you check the download.
-2. Extract it anywhere and double-click `Install.cmd`.
-3. It copies the client into `%LOCALAPPDATA%\Programs\P2SR Client` and adds a **P2SR Client**
-   shortcut to your desktop and a **P2SR Client** folder to the Start menu.
-4. Double-click **P2SR Client** to play. Steam needs to be running.
+Windows may block the installer: choose **More info**, then **Run anyway**.
 
-The client updates itself: it downloads a newer release in the background and installs it the
-next time you start it (*Settings > General > Updates*, [Settings](Settings)). To update by hand,
-run `Install.cmd` again from a newer package. Your settings, history and demos are in a separate
-folder and are not touched either way.
+## Linux
 
-## From a release package (Linux)
+You need the Linux version of Portal 2, not Proton. The client doesn't find a Steam from Flatpak or Snap.
 
-1. Extract `p2sr-client-<version>-linux-x86.tar.gz` anywhere.
-2. Run `install.sh` from the extracted folder (double-click it and choose *Run*, or
-   `sh install.sh` in a terminal).
-3. It copies the client into `~/.local/share/p2sr-client` and adds **P2SR Client** and
-   **P2SR Client (safe mode)** to your applications menu.
-4. Start **P2SR Client** from the applications menu. Steam needs to be running.
-
-The client updates itself as on Windows; to update by hand, run `install.sh` from a newer package.
+1. Download `p2sr-client-<version>-linux-x86.tar.gz` from the same [Releases](https://github.com/aIIison/client/releases) page.
+2. Extract it into a new, empty folder and run `sh install.sh` there. It copies everything in that folder.
+3. Start Steam, then **P2SR Client** from your applications menu.
 
 ## Add it to your Steam library (optional)
 
-The shortcut is all you need, but you can also start the client from Steam:
+1. In Steam, choose *Games > Add a Non-Steam Game to My Library*, then *Browse*.
+2. Pick `p2sr.exe` in `%LOCALAPPDATA%\Programs\P2SR Client`. On Linux pick `p2sr` in `~/.local/share/p2sr-client`, with the file type *All files*.
 
-1. In Steam, choose *Games > Add a Non-Steam Game to My Library*.
-2. Press *Browse* and pick `p2sr.exe` in `%LOCALAPPDATA%\Programs\P2SR Client` (on Linux, `p2sr`
-   in `~/.local/share/p2sr-client`). On Linux, set the file type to *All files* if it isn't listed.
-3. Tick it and press *Add Selected Programs*.
+**Portal 2's launch options in Steam don't reach the client.** Put the ones you want in this new entry, or on Windows behind the path in the shortcut's *Target*.
 
-**P2SR Client** then shows in your library next to Portal 2, which stays as it was. You can give
-it the client's icon (`p2sr.png` in the client's folder) from its *Properties*.
+## Updating
 
-## With the install script
+The client updates itself. Leave **Test versions too** on in *Settings > General > Updates*: there is no full release yet, so nothing arrives without it.
 
-If you build the client yourself, `scripts/install.ps1` does the same as `Install.cmd` (and, on
-Linux, `install.sh`): it copies the client into its own folder and adds the shortcuts. See the
-[README](https://github.com/aIIison/client/blob/main/README.md#building-it-yourself).
+- **By hand:** close the game and run the newer package's installer. Your data stays; options in the shortcut's *Target* don't.
+- **Back to an older version:** turn **Install by itself** off first, or the newer one comes back. Then run the older package's installer.
 
-## What the shortcut does
+## Where your data is
 
-The client finds Portal 2 through Steam's library files and starts the game itself, with its core
-loaded before the game's engine, so it can show its own menu from the first frame. It also picks
-the game's Vulkan renderer, which the client is built for, and skips the intro videos. There is
-nothing to add to Portal 2's launch options.
+- **Windows:** `%APPDATA%\P2SR Client`
+- **Linux:** `~/.local/share/p2sr-client`
 
-**P2SR Client (safe mode)**, in the Start menu's **P2SR Client** folder (on Linux, in the
-applications menu), starts the game with every mod off. See
-[Mods and modpacks](Mods-and-modpacks#safe-mode).
+Your settings, times, demos, mods and logs are in there, so back up that folder. Your keys and most game options aren't: Portal 2 keeps those.
 
-## Where things are
+**On Linux the client itself is in this folder too.** Don't delete it to reinstall: run `install.sh` from the package again.
 
-| What | Windows | Linux |
-|---|---|---|
-| The client (its program files) | `%LOCALAPPDATA%\Programs\P2SR Client` | `~/.local/share/p2sr-client` |
-| Your data: settings, history, demos, logs, mods | `%APPDATA%\P2SR Client` | `$XDG_DATA_HOME/p2sr-client`, or `~/.local/share/p2sr-client` |
+## Removing
 
-On Linux the two are the same folder unless you install the client somewhere else. *Settings >
-General > About* shows the client's version and the folder it runs from.
+- **Windows:** **Uninstall P2SR Client** in the Start menu.
+- **Linux:** `sh ~/.local/share/p2sr-client/install.sh --uninstall`
 
-## Uninstall
+Your data stays. Delete its folder yourself if you want your times and demos gone for good.
 
-On Windows, choose **Uninstall P2SR Client** in the Start menu's **P2SR Client** folder (or run
-`Uninstall.cmd` in the client's folder). It removes the shortcuts and the client's folder.
-
-On Linux, run `sh ~/.local/share/p2sr-client/install.sh --uninstall` in a terminal. It removes
-the applications menu entries and the client's files; your settings, runs, mods and triggers stay.
-
-If you added the client to Steam, right-click it in your library and choose *Manage > Remove
-non-Steam game from your library*.
-
-Optional: delete the data folder (the second row above) if you also want your settings, PBs,
-demos and logs gone. This cannot be undone.
-
-The game and its Steam settings were never changed, so there is nothing to repair.
+Portal 2 keeps the keys, mouse, sound and graphics options you changed in the client. If you had a key for `restart_level`, bind it again: the client's **Restart** took its place.

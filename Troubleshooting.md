@@ -1,94 +1,30 @@
-## Reporting a bug
+## It doesn't start
 
-A good report has what you did, what you expected, what happened, and two things from the
-client: its status and its log.
+- **You see Portal 2's own menu.** Start **P2SR Client**, not Portal 2 in Steam. If you did, [report it](#report-a-bug).
+- **On Linux nothing happens.** The reason is at the end of `logs/p2sr.log` in your [data folder](Install-and-uninstall#where-your-data-is). The client can't use the Proton version of Portal 2, or a Steam from Flatpak or Snap.
+- **It worked until you added a mod.** Start it in [safe mode](Mods-and-modpacks#safe-mode) and switch the mod off.
+- **It worked until you turned a modpack on.** Take the pack out of `modpacks` in your data folder.
 
-### 1. Copy the status
+## While you play
 
-This is the one place the guide asks you to use the console.
+- **Your mouse feels stuck.** A [viewsnap](Viewsnaps#your-mouse-feels-stuck) is armed.
+- **R threw you back to the start of the game.** Outside challenge mode it restarts your whole full game run; in Practice mode only the level.
+- **R doesn't restart, or F7 opens the trigger editor.** Give **Restart** or **Quick load** a key in *Settings > Keys & mouse*.
+- **No PB, or nothing on the boards.** Click the [run badge](What-counts-as-a-legal-run#the-run-badge): the check says what spoils your runs. If only the timer is missing, add it in **HUD layout**.
+- **No ghost, or an old one.** The client records your ghost only while **Ghost** is on, in coop one for each robot. Turn it on before you go for a PB.
+- **Your splits run against the WR, not your PB.** **Compare** on a board run switches every chamber to board runs: the WR where you picked none. Press **vs PB** in the chamber's panel.
+- **A demo is gone.** Only your PBs and the newest 100 others stay, resets included. Copy a demo out of the folder to keep it, or set *Settings > Demos & boards > Demos to keep* to 0 (all).
+- **Workshop maps don't download.** Get them on the **Workshop** page in the main menu.
+- **The demo bar is gone.** Press **C**, or **H** if everything is gone.
+- **A setting says "Unavailable".** Restart the game. After a Portal 2 update it may need a newer client.
+- **You want to start over.** Close the game and rename your data folder. On Linux the client is in it too: run `install.sh` from the package again.
 
-1. Open the console with the key you set for **Console** (*Settings > Keys & mouse > Key map*).
-2. Type `p2sr_status` and press Enter.
-3. Select the lines it prints (or press Ctrl A) and press Ctrl C, or use the **Copy** button.
-   Paste them into your report.
+## Report a bug
 
-The output starts with the client's version, your mode, the run status and your data folder, lists
-every feature and whether it is on, and ends with an **issues** list when something couldn't start. That list is
-usually what a developer needs.
+1. Sign in to [GitHub](https://github.com/aIIison/client/issues) and choose **New issue > Blank issue**.
+2. Write what you did, what you expected and what happened: the map, Run or Practice, alone or in coop.
+3. Zip the `logs` folder from your data folder and attach it. After a crash, do this before you start the client again: the next starts overwrite it.
+4. If the game starts, open the console with `` ` `` and press **Clear**. Type `p2sr_status`, press Enter, then **Copy**, and paste it into the issue.
+5. After a crash on Windows, add the newest `crash_p2sr.exe_….dmp` from the `dumps` folder in Steam's folder.
 
-### 2. Attach the log
-
-The client writes a log every time the game starts. It is in your data folder:
-
-| File | What it is |
-|---|---|
-| `logs/p2sr.log` | This run's log |
-| `logs/p2sr.previous.log` | The run before it, kept for bug reports. Attach this one if the game just crashed and you restarted it |
-| `logs/ui.log` | Messages from the client's screens |
-
-Your data folder is `%APPDATA%\P2SR Client` on Windows and `~/.local/share/p2sr-client` (or
-`$XDG_DATA_HOME/p2sr-client`) on Linux ([Install](Install-and-uninstall#where-things-are)). Don't edit or
-delete the logs before sending them.
-
-Please also say your version (*Settings > General > About*), your operating system and whether you were in
-**Run** or **Practice** mode.
-
-## Common problems
-
-**The game starts with its own menu, not the client's.**
-Portal 2 was started from its own Steam entry, which starts the game without the client. Start it
-with the **P2SR Client** shortcut instead (or the client's own entry, if you added it to Steam). If
-the shortcut is gone, run the installer again. See [Install](Install-and-uninstall).
-
-**A message box titled "P2SR Client" says the game can't start.**
-It names the reason and ends with the path of the log. Send that log.
-
-**A Settings row is grey and says "Unavailable".**
-That feature couldn't start in this game session. The row says why. Include `p2sr_status` in your
-report: the same reason is in its issues list.
-
-**A Settings row says "Practice mode only".**
-Switch to **Practice** with the Run / Practice switch in the pause menu or the main menu.
-
-**The badge says "Run · fixes not verified".**
-Something verifiers haven't approved yet is on. Every row on the Performance page, NVIDIA Reflex,
-AMD Anti-Lag 2, No shadows on the portal gun, Render scale and Intensity are approved and don't
-affect the badge. A modpack the moderators haven't approved shows as "Run · modpack not approved"
-instead. See [What counts as a legal run](What-counts-as-a-legal-run).
-
-**The badge says "Run · not legal" but cheats are off.**
-`sv_cheats` or the timescale was changed earlier in the attempt or run going on, so it can't count.
-Restart or start a new attempt and the badge clears. It can also be a game setting outside the
-rules, such as `fps_max` above 999: click the badge to see which, and its **Set to** button puts it
-back. See [What counts as a legal run](What-counts-as-a-legal-run#the-run-badge).
-
-**Newer DXVK changed nothing.**
-It takes effect at the next start, and is Windows only for now.
-
-**There is no NVIDIA Reflex or AMD Anti-Lag 2 row, or it changed nothing.**
-Each row shows only on a graphics card that has it, under *Settings > Video > Frame rate & latency*. A change
-applies the next time you start the game.
-
-**A mod or modpack seems to break the game.**
-Start the game with **P2SR Client (safe mode)** (Start menu, or the applications menu on Linux) to
-have every mod off, then switch the mod off on the Mods & modpacks page. See [Mods and modpacks](Mods-and-modpacks#safe-mode). For a modpack, switch it off in its Modpacks section
-and press **Reload** (the circling arrows icon at the top).
-
-**The leaderboards show nothing.**
-The boards need an internet connection. Check *Settings > Demos & boards > Boards*: **Leaderboards**
-is on, and **Use the old boards when offline** can fall back to board.portal2.sr for single
-player times.
-
-**The portal gun is gone, but you can still shoot portals.**
-The game sometimes loses the gun's view model in single player. The client
-puts it back each time a level starts: load a save or restart the map.
-
-**Workshop maps don't download.**
-The client pauses the game's background workshop downloads while it runs, on purpose.
-
-## Starting fresh
-
-To return a setting to its default, use its **Reset** button in Settings. To wipe everything
-(settings, PBs, history, demos, logs, mods), close the game and delete your data folder. This
-cannot be undone, so copy it somewhere first if you may want it back. The client folder itself
-needs nothing.
+**Issues are public.** The status shows your Steam ID and your computer's user name, and the files can too.

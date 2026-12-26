@@ -1,44 +1,36 @@
-# P2SR Client player guide
+The P2SR Client is Portal 2 with its own menus, timer, HUD and practice tools for speedrunning, in single player and coop, on Windows and Linux.
 
-![The P2SR Client main menu](images/main-menu.png)
+It is **not approved for speedrun submissions yet**, even when its badge says **Run · legal**. Don't use it for runs you might submit.
 
-This guide is for players and testers. It says what the client does and where to find each
-control; it assumes no programming knowledge. Developers, see the [plan](https://github.com/aIIison/client/blob/main/docs/plan.md) and
-[AGENTS.md](https://github.com/aIIison/client/blob/main/AGENTS.md) instead.
+![The main menu](images/main-menu.png)
 
-You never need the console to use the client: everything has a menu control or a key bind. The one
-exception is sending a bug report, which asks you to copy the output of `p2sr_status`
-([Troubleshooting](Troubleshooting)).
+## Your first run
 
-> The client is in development and **not yet approved for Portal 2 speedrun submissions**. Read
-> [What counts as a legal run](What-counts-as-a-legal-run) before you record anything you may want to submit.
+1. [Install](Install-and-uninstall) the client and start Steam.
+2. Start **P2SR Client** from your desktop or your applications menu.
+3. Coming from SAR or LiveSplit? The main menu offers to import your setup and your times. Later both are in *Settings > Import*.
+4. Choose **Challenge mode** and pick a chamber. **Play** sends your time to the boards, **Practice** doesn't.
+5. **R**, or the key you already restarted with, starts a new attempt at once.
 
-## Pages
+## All pages
 
-| Page | What it covers |
-|---|---|
-| [Install and uninstall](Install-and-uninstall) | Getting the client, its shortcut, adding it to Steam, updating, removing it |
-| [Moving from SAR](Moving-from-SAR) | Bringing your SAR setup and LiveSplit splits over, and undoing it |
-| [The menus](The-menus) | Main menu, pause menu, loading screen, console, Run and Practice mode |
-| [Challenge mode](Challenge-mode) | The chamber browser, the board, the run-finished panel |
-| [Timer, splits, comparisons and the ghost](Timer,-splits,-comparisons-and-the-ghost) | What the timer measures and what it compares against |
-| [The HUD and the HUD editor](The-HUD-and-the-HUD-editor) | The on-screen elements and how to move them |
-| [Practice mode](Practice-mode) | Savestates, bookmarks, noclip, timescale, takeover, trigger view and editor |
-| [Controls](Controls) | The mouse and every key, and how the keys are saved |
-| [Settings](Settings) | Every Settings page and section, row by row |
-| [Custom actions](Custom-actions) | Your own bindable actions made of settings, game options and one game action |
-| [Fullgame](Fullgame) | Categories, the Vault and Container Ride saves, chapter and course runs |
-| [Coop](Coop) | The lobby, picking a chamber, resetting coop progress |
-| [Demos and the demo viewer](Demos-and-the-demo-viewer) | Recorded runs, Watch demo, the playback bar |
-| [Mods and modpacks](Mods-and-modpacks) | Adding, switching and ordering them |
-| [What counts as a legal run](What-counts-as-a-legal-run) | The run badge, Run versus Practice, what is not yet approved |
-| [Troubleshooting](Troubleshooting) | Bug reports, logs, common problems |
+- [Install and uninstall](Install-and-uninstall): updates and your data too
+- [Moving from SAR](Moving-from-SAR): where everything is, and the imports
+- [Practice mode](Practice-mode): savestates, takeover, a recorded partner, your own split triggers
+- [Coop](Coop): hosting, Solo Co-op, resetting progress
+- [Viewsnaps](Viewsnaps): exact portal shots, and making a route
+- [Mods and modpacks](Mods-and-modpacks): adding them, what they do to a run, safe mode
+- [What counts as a legal run](What-counts-as-a-legal-run): the run badge, and what spoils a run
+- [Troubleshooting](Troubleshooting): known problems, and how to report a bug
 
-## Five-minute start
+## Good to know
 
-1. [Install](Install-and-uninstall) the client.
-2. Start it with the **P2SR Client** shortcut. The client's main menu appears instead of the game's.
-3. Pick **Challenge mode**, choose a chamber and press **Play**.
-4. Press the Restart key (R by default) for an instant restart. Your PB, splits and demos are
-   kept for you.
-5. Use **Settings** from the main menu or the pause menu to change anything.
+- **Right-click a row in Settings** to give it a key, or another value on one map or in one mode.
+- **Challenge mode, full game and Practice have separate HUD layouts**, in the pause menu. **Edit all layouts** changes all three. Speed, inputs and most other elements are off: **Add element** turns them on.
+- **Share** in an editor makes a code others can import: your HUD layout, split triggers or viewsnap route.
+- **One key can change several settings**, such as a zoom that also lowers your sensitivity: *Settings > Keys & mouse > Custom actions*.
+- **Race any board run with a demo:** press **Compare** on it in the chamber's **Board** tab and turn **Ghost** on. The client remembers your pick for each chamber.
+- **Outside challenge and Practice mode, R restarts your full game run** without asking, even if you only loaded a save.
+- **Only PB demos are kept for good.** Of the others, resets included, the newest 100 stay: *Settings > Demos & boards > Demos to keep*.
+- **Workshop** in the main menu lists, downloads and times single player maps. Maps in the Portal 2 folder can only be deleted by hand.
+- **For coop workshop maps, Extras and any save but your newest**, start Portal 2 from Steam.
