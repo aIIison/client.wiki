@@ -32,5 +32,5 @@ It is **not approved for speedrun submissions yet**, even when its badge says **
 - **Race any board run with a demo:** press **Compare** on it in the chamber's **Board** tab and turn **Ghost** on. The client remembers your pick for each chamber.
 - **Outside challenge and Practice mode, R restarts your full game run** without asking, even if you only loaded a save.
 - **Only PB demos are kept for good.** Of the others, resets included, the newest 100 stay: *Settings > Demos & boards > Demos to keep*.
-- **Workshop** in the main menu lists, downloads and times single player maps. Maps in the Portal 2 folder can only be deleted by hand.
-- **For coop workshop maps, Extras and any save but your newest**, start Portal 2 from Steam.
+- **Workshop** in the main menu lists, downloads and times single player and coop maps. Maps in the Portal 2 folder can only be deleted by hand.
+- **For Extras and any save but your newest**, start Portal 2 from Steam.
