@@ -2,19 +2,20 @@ You need Portal 2 on Steam. The client has its own folder and shortcut. Start Po
 
 ## Windows
 
-1. Download `p2sr-client-<version>-win32.zip` of the newest version from [Releases](https://github.com/aIIison/client/releases). *Source code*, `p2sr-sdk` and *Run saves* on the same page aren't the client.
-2. Extract the whole zip, then double-click `Install.cmd`, the *Windows Command Script*. It doesn't work from inside the zip.
-3. Start Steam, then **P2SR Client** from your desktop or the Start menu.
+1. Download `p2sr-client-<version>-setup.exe` of the newest version from [Releases](https://github.com/aIIison/client/releases) and run it.
+2. Start Steam, then **P2SR Client** from your desktop or the Start menu.
 
-Windows may block the installer: choose **More info**, then **Run anyway**.
+Windows may block it: choose **More info**, then **Run anyway**.
 
 ## Linux
 
 You need the Linux version of Portal 2, not Proton. The client doesn't find a Steam from Flatpak or Snap.
 
-1. Download `p2sr-client-<version>-linux-x86.tar.gz` from the same [Releases](https://github.com/aIIison/client/releases) page.
-2. Extract it into a new, empty folder and run `sh install.sh` there. It copies everything in that folder.
-3. Start Steam, then **P2SR Client** from your applications menu.
+1. Run this in a terminal. It installs the newest version:
+   ```
+   curl -fsSL https://raw.githubusercontent.com/aIIison/client/main/scripts/get.sh | sh
+   ```
+2. Start Steam, then **P2SR Client** from your applications menu.
 
 ## Add it to your Steam library (optional)
 
@@ -27,8 +28,8 @@ You need the Linux version of Portal 2, not Proton. The client doesn't find a St
 
 The client updates itself. Leave **Test versions too** on in *Settings > General > Updates*: there is no full release yet, so nothing arrives without it.
 
-- **By hand:** close the game and run the newer package's installer. Your data stays; options in the shortcut's *Target* don't.
-- **Back to an older version:** turn **Install by itself** off first, or the newer one comes back. Then run the older package's installer.
+- **By hand:** close the game and install the newer version as above. Your data stays; options in the shortcut's *Target* don't.
+- **Back to an older version:** turn **Install by itself** off first, or the newer one comes back. Then install the older one: extract its `win32.zip` or `linux-x86.tar.gz` and run `Install.cmd` or `sh install.sh`.
 
 ## Where your data is
 
@@ -37,7 +38,7 @@ The client updates itself. Leave **Test versions too** on in *Settings > General
 
 Your settings, times, demos, mods and logs are in there, so back up that folder. Your keys and most game options aren't: Portal 2 keeps those.
 
-**On Linux the client itself is in this folder too.** Don't delete it to reinstall: run `install.sh` from the package again.
+**On Linux the client itself is in this folder too.** Don't delete it to reinstall: run the command above again.
 
 ## Removing
 

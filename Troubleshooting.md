@@ -17,7 +17,7 @@
 - **Workshop maps don't download.** Get them on the **Workshop** page in the main menu.
 - **The demo bar is gone.** Press **C**, or **H** if everything is gone.
 - **A setting says "Unavailable".** Restart the game. After a Portal 2 update it may need a newer client.
-- **You want to start over.** Close the game and rename your data folder. On Linux the client is in it too: run `install.sh` from the package again.
+- **You want to start over.** Close the game and rename your data folder. On Linux the client is in it too: [install it](Install-and-uninstall) again.
 
 ## Report a bug
 
