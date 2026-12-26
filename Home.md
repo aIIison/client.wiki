@@ -25,7 +25,7 @@ It is **not approved for speedrun submissions yet**, even when its badge says **
 
 ## Good to know
 
-- **Right-click a row in Settings** to give it a key, or another value on one map or in one mode.
+- **Right-click a row in Settings** to give it a key, another value on one map or in one mode, or a place among your favourites.
 - **Challenge mode, full game and Practice have separate HUD layouts**, in the pause menu. **Edit all layouts** changes all three. Speed, inputs and most other elements are off: **Add element** turns them on.
 - **Share** in an editor makes a code others can import: your HUD layout, split triggers or viewsnap route.
 - **One key can change several settings**, such as a zoom that also lowers your sensitivity: *Settings > Keys & mouse > Custom actions*.

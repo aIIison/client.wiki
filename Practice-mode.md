@@ -30,7 +30,7 @@ On the **Practice** screen, a recorded run can be your coop partner.
 - **Adaptive** waits for your portals, doors and jumps: pick it to learn a route. It knows only the route of its run. On another one it stands still.
 - **Exact** plays its recording and goes on without you: pick it to drill your timing.
 
-The partner plays the run your splits compare against. For a PB the boards need both robots' demos, or you get the world record. For another run, first press **Compare** on it in the chamber's **Board** tab, under **Challenge mode**.
+The partner always plays the chamber's world record, whatever your splits compare against. Watch its demo first if you do the chamber another way.
 
 ![Recorded partner and takeover on the Practice screen](images/practice-partner.png)
 

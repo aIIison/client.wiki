@@ -18,11 +18,10 @@ To practise together, press **Play** in **Challenge mode**, **Play anyway** if t
 
 ## Swapping who hosts
 
-**Swap in challenge mode only.** Elsewhere a swap ends your run and goes on with the new host's own progress: leave instead, and let the other player press **Play**.
+**A swap ends a full game run.** Swap before it, or in challenge mode.
 
-1. In the chamber, both of you press **Swap host** in the pause menu within a minute.
-2. Wait until you're both in the new lobby. Nobody has to accept an invite.
-3. The new host presses **Start**: same chamber, robots swapped.
+1. Both of you press **Swap host** in the pause menu within a minute.
+2. Wait for the loading screen: the same map starts again, robots swapped. If the lobby opens instead, the new host presses **Start**.
 
 ## Solo Co-op
 
